@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Microsoft Store 패키지. Version은 store/pack.ps1이 Cargo.toml의 번호로 바꿉니다. Identity와 PublisherDisplayName은 파트너 센터의 "제품 ID 보기"와 같아야 합니다. -->
+<Package xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10" xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10" xmlns:uap3="http://schemas.microsoft.com/appx/manifest/uap/windows10/3" xmlns:com="http://schemas.microsoft.com/appx/manifest/com/windows10" xmlns:desktop="http://schemas.microsoft.com/appx/manifest/desktop/windows10" xmlns:desktop4="http://schemas.microsoft.com/appx/manifest/desktop/windows10/4" xmlns:desktop5="http://schemas.microsoft.com/appx/manifest/desktop/windows10/5" xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities" IgnorableNamespaces="uap uap3 com desktop desktop4 desktop5 rescap">
+  <Identity Name="SIK0121.Filebrook" Publisher="CN=69C60EB7-EEB5-42AD-A2F9-D4B3ED25CEAE" Version="0.0.0.0" ProcessorArchitecture="x64" />
+  <Properties><DisplayName>Filebrook</DisplayName><PublisherDisplayName>SIK0121</PublisherDisplayName><Logo>Assets\StoreLogo.png</Logo></Properties>
+  <Dependencies><TargetDeviceFamily Name="Windows.Desktop" MinVersion="10.0.19041.0" MaxVersionTested="10.0.26100.0" /></Dependencies>
+  <Resources><Resource Language="en-US" /><Resource Language="ko-KR" /><Resource Language="ja-JP" /><Resource Language="th-TH" /><Resource Language="es-ES" /><Resource Language="id-ID" /></Resources>
+  <Applications>
+    <Application Id="App" Executable="my-files.exe" EntryPoint="Windows.FullTrustApplication">
+      <uap:VisualElements DisplayName="Filebrook" Description="Filebrook" BackgroundColor="transparent" Square150x150Logo="Assets\Square150x150Logo.png" Square44x44Logo="Assets\Square44x44Logo.png" />
+      <Extensions>
+        <!-- 시험용 별칭 -->
+        <desktop:Extension Category="windows.startupTask" Executable="my-files.exe" EntryPoint="Windows.FullTrustApplication"><desktop:StartupTask TaskId="Startup" Enabled="false" DisplayName="Filebrook" /></desktop:Extension>
+        <com:Extension Category="windows.comServer"><com:ComServer><com:SurrogateServer DisplayName="Filebrook"><com:Class Id="7c0e4b52-3f1d-4c86-9a57-d2b18e6f40a3" Path="shell.dll" ThreadingModel="STA" /></com:SurrogateServer></com:ComServer></com:Extension>
+        <desktop4:Extension Category="windows.fileExplorerContextMenus"><desktop4:FileExplorerContextMenus>
+          <desktop5:ItemType Type="*"><desktop5:Verb Id="Filebrook" Clsid="7c0e4b52-3f1d-4c86-9a57-d2b18e6f40a3" /></desktop5:ItemType>
+          <desktop5:ItemType Type="Directory"><desktop5:Verb Id="Filebrook" Clsid="7c0e4b52-3f1d-4c86-9a57-d2b18e6f40a3" /></desktop5:ItemType>
+        </desktop4:FileExplorerContextMenus></desktop4:Extension>
+      </Extensions>
+    </Application>
+  </Applications>
+  <Capabilities><rescap:Capability Name="runFullTrust" /></Capabilities>
+</Package>

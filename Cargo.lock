@@ -2558,6 +2558,14 @@ dependencies = [
 ]
 
 [[package]]
+name = "myfiles-shell"
+version = "1.0.0"
+dependencies = [
+ "windows",
+ "windows-core",
+]
+
+[[package]]
 name = "native-tls"
 version = "0.2.18"
 source = "registry+https://github.com/rust-lang/crates.io-index"

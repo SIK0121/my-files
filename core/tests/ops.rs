@@ -20,6 +20,22 @@ fn ask(kind: Kind, items: &[PathBuf], to: Option<PathBuf>, name: &str, clash: Cl
 fn back(steps: Vec<Step>) -> Ask { Ask { steps, ..ask(Kind::Undo, &[], None, "", Clash::Both) } }
 fn whys(f: &[Fail]) -> Vec<&str> { f.iter().map(|f| f.why.as_str()).collect() }
 
+/// Store 버전: Windows가 전용 위치로 돌리는 폴더 바로 아래에는 만들지 않고, 원래 있던 폴더 안에서는 그대로 합니다.
+#[test]
+fn nothing_new_where_windows_hides_it() {
+    for cross in [false, true] {
+        let mut x = Box_::new(); let f = x.w("a/f.txt", "새것"); let d = x.w("a/폴더/1.txt", "하나").parent().unwrap().to_path_buf(); x.w("L/f.txt", "앞것"); x.w("L/있던 곳/2.txt", "둘"); x.w("L/Microsoft/있던 곳/3.txt", "셋"); x.w("L/숨은 곳/4.txt", "넷"); x.w("숨김/숨은 곳/4.txt", "넷");
+        let (gone, bin) = { let g = x.w("L/버린 것.txt", "버림"); let (s, f, _) = x.run(cross, ask(Kind::Trash, &[g], None, "", Clash::Both)); assert!(f.is_empty()); let Step::Trashed { bin, .. } = s[0].clone() else { panic!() }; (s, bin) };
+        x.guard.apart = vec![(x.p("L"), x.p("숨김")), (x.p("L/Microsoft"), x.p("숨김/Microsoft"))]; let (l, a) = (x.tree("L"), x.tree("a"));
+        for k in [Kind::Move, Kind::Copy] { for c in [Clash::Both, Clash::Over] { for to in ["L", "L/Microsoft", "L/숨은 곳"] { let (_, w, _) = x.run(cross, ask(k, &[f.clone(), d.clone()], Some(x.p(to)), "", c)); assert_eq!(whys(&w), ["appdata"; 2], "{k:?} {c:?} {to}") } } }
+        let mut deep = ask(Kind::Copy, &[f.clone()], Some(x.p("L/새 폴더/속")), "", Clash::Both); deep.make = true;
+        for a in [ask(Kind::Mkdir, &[x.p("L")], None, "새 폴더", Clash::Both), ask(Kind::Rename, &[x.p("L/있던 곳")], None, "다른 이름", Clash::Both), names_ask(&[(x.p("L/f.txt"), x.p("L/g.txt"))]), ask(Kind::Dup, &[x.p("L/f.txt")], None, " 복사본", Clash::Both), ask(Kind::Link, &[f.clone()], Some(x.p("L")), "", Clash::Both), ask(Kind::Zip, &[f.clone()], Some(x.p("L")), "z.zip", Clash::Both), ask(Kind::Restore, &[bin], None, "", Clash::Both), back(gone), deep] { let k = a.kind; let (_, w, _) = x.run(cross, a); assert_eq!(whys(&w), ["appdata"], "{k:?}") }
+        assert_eq!((x.tree("L"), x.tree("a")), (l, a));
+        for to in ["L/있던 곳", "L/Microsoft/있던 곳"] { let (s, w, _) = x.run(cross, ask(Kind::Move, &[f.clone(), d.clone()], Some(x.p(to)), "", Clash::Both)); assert!(w.is_empty(), "{w:?}"); assert!(x.p(to).join("폴더/1.txt").exists()); let (_, w, _) = x.run(cross, back(s)); assert!(w.is_empty(), "{w:?}"); }
+        let (_, w, _) = x.run(cross, ask(Kind::Move, &[x.p("L/있던 곳")], Some(x.p("b")), "", Clash::Both)); assert!(w.is_empty(), "{w:?}"); assert!(x.p("b/있던 곳/2.txt").exists());
+    }
+}
+
 /// 같은 드라이브와 다른 드라이브 모두: 옮기고, 되돌리고, 다시 하면 처음과 같아야 합니다.
 #[test]
 fn move_undo_redo() {
@@ -191,7 +207,7 @@ fn windows_only_parts() {
     use myfiles_core::sys; let _c = sys::Com::new(); let x = Box_::new(); let f = x.w("a/가나 다.txt", "1"); let g = x.w("a/b.txt", "2");
     for cut in [true, false] { sys::clip_set(&[f.clone(), g.clone()], cut).unwrap(); assert_eq!(sys::clip_get().unwrap(), (vec![f.clone(), g.clone()], cut)); }
     let (_, e, _) = x.run(false, ask(Kind::Link, &[f.clone()], Some(x.p("b")), " - 바로 가기", Clash::Both)); assert!(e.is_empty(), "{e:?}"); assert!(x.p("b/가나 다.txt - 바로 가기.lnk").exists());
-    assert!(sys::same_volume(&f, &g)); let (inner, own) = sys::system_dirs(); assert!(!inner.is_empty() && own.len() > 26); let gd = Guard { list: vec![], system: inner, fixed: own }; assert!(gd.blocks(Path::new("c:/windows/System32")) && gd.blocks(Path::new("C:\\")) && !gd.blocks(&f));
+    assert!(sys::same_volume(&f, &g)); let (inner, own) = sys::system_dirs(); assert!(!inner.is_empty() && own.len() > 26); let gd = Guard { list: vec![], system: inner, fixed: own, ..Default::default() }; assert!(gd.blocks(Path::new("c:/windows/System32")) && gd.blocks(Path::new("C:\\")) && !gd.blocks(&f));
     // 만든 날짜도 지켜야 합니다. 읽기 전용 파일도 옮길 수 있습니다.
     let was = fs::metadata(&f).unwrap().created().unwrap(); let mut r = fs::metadata(&f).unwrap().permissions(); r.set_readonly(true); fs::set_permissions(&f, r).unwrap(); std::thread::sleep(Duration::from_millis(50));
     let (_, e, _) = x.run(true, ask(Kind::Move, &[f.clone()], Some(x.p("b")), "", Clash::Both)); assert!(e.is_empty(), "{e:?}"); assert!(!f.exists()); assert_eq!(fs::metadata(x.p("b/가나 다.txt")).unwrap().created().unwrap(), was);

@@ -4,6 +4,10 @@ version.workspace = true
 edition.workspace = true
 license-file.workspace = true
 
+[features]
+# Microsoft Store 버전: npx @tauri-apps/cli@2 build --no-bundle --features store --config tauri.store.conf.json
+store = ["myfiles-core/store"]
+
 [build-dependencies]
 tauri-build = { version = "2", features = [] }
 

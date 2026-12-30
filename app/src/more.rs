@@ -62,7 +62,7 @@ pub fn before(app: AppHandle) -> Res<()> { let o = lock(&app.state::<More>().bef
 fn known() -> Vec<(String, PathBuf)> { sys::known().into_iter().map(|k| (k.0.to_string(), k.1)).collect() }
 fn make(app: &AppHandle, dir: &Path, name: &str, parts: &[String]) -> Res<PathBuf> { keep(app); let ids = lock(&app.state::<More>().links).ids.clone(); backup::write(&backup::pack(&own(app), &ids, parts, known(), sys::pc(), now()), dir, name) }
 #[tauri::command(async)]
-pub fn backup_make(app: AppHandle, to: PathBuf, name: String, parts: Vec<String>) -> Res<PathBuf> { make(&app, &to, &name, &parts) }
+pub fn backup_make(app: AppHandle, to: PathBuf, name: String, parts: Vec<String>) -> Res<PathBuf> { lock(&app.state::<App>().queue.guard).lands(&to.join(&name))?; make(&app, &to, &name, &parts) }
 fn head(p: &Path) -> Res<Value> { let b = backup::read(p)?; Ok(json!({ "path": p, "at": entry::when(b.at), "pc": b.pc, "mine": b.pc == sys::pc(), "n": b.counts() })) }
 /// 백업을 두던 폴더와 문서 폴더에 있는 백업. 새것이 앞에 옵니다.
 #[tauri::command(async)]

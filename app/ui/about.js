@@ -3,14 +3,16 @@
 function dlgAbout() {
   const b = (a, i, k) => `<button class="btn" data-a="${a}">${T(k, 0, i)}</button>`;
   dlg(t('c.about'), `<div class="row" style="gap:16px;padding:10px 0 16px">${logo(56)}<div><b style="font-size:18px;font-weight:680">My Files</b><div class="mute">${T('about.v', { v: S.version })}</div></div></div>${newsRow()}<p>${T('about.p')}</p><div class="acts">${b('issue', 'info', 'about.issue')}${b('repo', 'globe', 'about.repo')}${b('pcinfo', 'copy', 'about.sys')}</div>
-    <section><h2>${T('about.priv')}</h2><p>${T('about.privp')}</p><div class="acts"><button class="btn" data-a="netlog">${T('net.t', 0, 'net')}</button></div></section>
+    <section><h2>${T('about.priv')}</h2><p>${T(S.store ? 'store.priv' : 'about.privp')}</p>${S.store ? '' : `<div class="acts"><button class="btn" data-a="netlog">${T('net.t', 0, 'net')}</button></div>`}</section>
     <section><div class="row"><span class="grow">© 2026 SIK0121 by Jeff</span><button class="btn sm" data-a="lic" aria-expanded="false" aria-controls="licb">${T('about.lic')}</button></div><div id="licb" hidden></div></section>`);
 }
 /* 글이 길어서 펼칠 때만 읽고, 하나씩 누를 때 채웁니다 */
 let LIC = null;
+/* Store 버전에는 FFmpeg가 함께 들어 있으므로 그 라이선스도 목록에 넣습니다. ffmpeg.txt는 패키지를 만들 때 store/ffmpeg.js가 둡니다 */
+async function licFF() { const x = (await (await fetch('ffmpeg.txt')).text()).replace(/\r/g, ''), [head, ...l] = x.split('\n\n'), [v, home] = head.split('\n'); LIC.list.unshift(['FFmpeg', v, 'LGPL-3.0-or-later', home, [LIC.texts.push(l.join('\n\n')) - 1]]) }
 async function licShow(b) {
-  const e = $('#licb'), on = e.hidden; e.hidden = !on; b.setAttribute('aria-expanded', on); if (!on || e.children.length) return; LIC ||= await (await fetch('licenses.json')).json();
-  e.innerHTML = `<p class="help">${T('about.own')}</p><pre>${esc(LIC.mine[document.documentElement.lang] || LIC.mine.en)}</pre><h2>${T('about.oss', { n: num(LIC.list.length) })}</h2><div class="lics">${LIC.list.map(([n, v, l], i) => `<details data-i="${i}"><summary><b>${esc(n)}</b> <span class="mute">${esc(v)}</span><span class="mute">${esc(l)}</span></summary></details>`).join('')}</div><p class="help">${T('about.ff')}</p>`;
+  const e = $('#licb'), on = e.hidden; e.hidden = !on; b.setAttribute('aria-expanded', on); if (!on || e.children.length) return; if (!LIC) { LIC = await (await fetch('licenses.json')).json(); if (S.store) await licFF() }
+  e.innerHTML = `<p class="help">${T('about.own')}</p><pre>${esc(LIC.mine[document.documentElement.lang] || LIC.mine.en)}</pre><h2>${T('about.oss', { n: num(LIC.list.length) })}</h2><div class="lics">${LIC.list.map(([n, v, l], i) => `<details data-i="${i}"><summary><b>${esc(n)}</b> <span class="mute">${esc(v)}</span><span class="mute">${esc(l)}</span></summary></details>`).join('')}</div><p class="help">${T(S.store ? 'store.ff' : 'about.ff')}</p>`;
   e.querySelector('.lics').addEventListener('toggle', x => { const d = x.target; if (!d.open || d.children.length > 1) return; const [, , , home, l] = LIC.list[+d.dataset.i]; d.insertAdjacentHTML('beforeend', `${home ? `<p class="help">${esc(home)}</p>` : ''}${l.map(i => `<pre>${esc(LIC.texts[i])}</pre>`).join('')}`) }, true);
 }
 const GET = 'github.com<br>release-assets.githubusercontent.com', NETS = [['news', 'api.github.com'], ['update', GET], ['tool', GET]], SENT = ['ip', 'url', 'name', 'accept'];

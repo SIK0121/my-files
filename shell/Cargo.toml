@@ -1,0 +1,14 @@
+[package]
+name = "myfiles-shell"
+version.workspace = true
+edition.workspace = true
+license-file.workspace = true
+description = "Microsoft Store 버전의 파일 탐색기 우클릭 메뉴"
+
+[lib]
+name = "shell"
+crate-type = ["cdylib"]
+
+[target.'cfg(windows)'.dependencies]
+windows-core = "0.62"
+windows = { version = "0.62", features = ["Win32_Foundation", "Win32_Storage_Packaging_Appx", "Win32_System_Com", "Win32_System_LibraryLoader", "Win32_System_SystemServices", "Win32_UI_Shell", "Win32_UI_Shell_Common", "Win32_UI_WindowsAndMessaging"] }

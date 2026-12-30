@@ -45,3 +45,16 @@ mod win {
         Ok(webview2_com::wait_with_pump(rx)??)
     }
 }
+
+/// Store 버전: WebView2가 없으면 창을 만들 수 없으므로 내려받을 곳을 안내하고 끝냅니다. (GitHub 버전은 설치 프로그램이 설치합니다.)
+pub fn missing() {
+    let l = myfiles_core::sys::language(); let text = match l.split('-').next().unwrap_or("") {
+        "ko" => "이 프로그램을 실행하려면 Microsoft Edge WebView2 런타임이 필요합니다.\n\n확인을 누르면 Microsoft의 다운로드 페이지가 열립니다. 설치한 후 다시 실행하세요.",
+        "ja" => "このプログラムを実行するには Microsoft Edge WebView2 ランタイムが必要です。\n\n[OK] をクリックすると Microsoft のダウンロード ページが開きます。インストール後にもう一度実行してください。",
+        "th" => "ต้องมี Microsoft Edge WebView2 Runtime จึงจะเรียกใช้โปรแกรมนี้ได้\n\nคลิก ตกลง เพื่อเปิดหน้าดาวน์โหลดของ Microsoft แล้วเรียกใช้โปรแกรมอีกครั้งหลังจากติดตั้ง",
+        "es" => "Este programa necesita Microsoft Edge WebView2 Runtime.\n\nSeleccione Aceptar para abrir la página de descarga de Microsoft. Después de instalarlo, inicie el programa de nuevo.",
+        "id" => "Program ini memerlukan Microsoft Edge WebView2 Runtime.\n\nPilih OK untuk membuka halaman unduhan Microsoft. Setelah menginstalnya, jalankan program lagi.",
+        _ => "This program requires the Microsoft Edge WebView2 Runtime.\n\nSelect OK to open the Microsoft download page. After installing it, start the program again.",
+    };
+    if myfiles_core::store::warn("My Files", text) { let _ = myfiles_core::sys::open(std::path::Path::new("https://go.microsoft.com/fwlink/p/?LinkId=2124703")); }
+}

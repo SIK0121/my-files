@@ -4,6 +4,10 @@ version.workspace = true
 edition.workspace = true
 license-file.workspace = true
 
+[features]
+# Microsoft Store 버전. 켜지 않으면 GitHub 버전과 같습니다.
+store = ["windows/ApplicationModel", "windows/ApplicationModel_Activation", "windows/Foundation", "windows/Win32_Storage_Packaging_Appx"]
+
 [dependencies]
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"

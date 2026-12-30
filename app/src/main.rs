@@ -4,9 +4,10 @@ mod about;
 mod auto;
 mod drive;
 mod more;
+#[cfg_attr(feature = "store", path = "update_store.rs")]
 mod update;
 mod web;
-use myfiles_core::{archive, bin, clean, compare, convert, dupes::{self, Find, Group}, entry, history::{History, Summary}, index::{self, Index, Progress, Total}, info, jobs::{lock, Queue, Shown}, marks::{Group as FavGroup, Marks}, naming::{self, Plan, Rule}, ops::{self, Ask, Guard, Kind, Res, Step}, pdf, place, settings, sys, text::{self, Memo}, view::{Item, Row, Shots, View}};
+use myfiles_core::{archive, bin, clean, compare, convert, dupes::{self, Find, Group}, entry, history::{History, Summary}, index::{self, Index, Progress, Total}, info, jobs::{lock, Queue, Shown}, marks::{Group as FavGroup, Marks}, naming::{self, Plan, Rule}, ops::{self, Ask, Guard, Kind, Res, Step}, pdf, place, settings, store, sys, text::{self, Memo}, view::{Item, Row, Shots, View}};
 use serde::Serialize;
 use serde_json::{json, Value};
 use std::{collections::HashMap, io::ErrorKind, path::{Path, PathBuf}, sync::{atomic::{AtomicBool, Ordering::Relaxed}, Arc, Mutex}, thread, time::Duration};
@@ -54,7 +55,7 @@ fn boot(app: AppHandle, st: State<App>, cut: State<Cut>) -> Value {
         Some((id, v["_name"].as_str()?.to_string()))
     }).collect();
     langs.sort_by_key(|(id, _)| (LANGS.iter().position(|x| x == id).unwrap_or(LANGS.len()), id.clone()));
-    json!({ "settings": *lock(&st.set), "drives": sys::drives(), "known": sys::known(), "cloud": sys::cloud_roots(), "langs": langs, "system": sys::language(), "version": update::mine(&app), "scan": state(&st), "prot": *lock(&st.prot), "marks": *lock(&st.marks), "jobs": st.queue.show(), "cut": cut.0.swap(0, Relaxed) })
+    json!({ "settings": *lock(&st.set), "drives": sys::drives(), "known": sys::known(), "cloud": sys::cloud_roots(), "langs": langs, "system": sys::language(), "version": update::mine(&app), "store": store::ON, "scan": state(&st), "prot": *lock(&st.prot), "marks": *lock(&st.marks), "jobs": st.queue.show(), "cut": cut.0.swap(0, Relaxed) })
 }
 
 #[tauri::command(async)]
@@ -341,7 +342,7 @@ fn tool_state(st: State<App>) -> Value { json!({ "ready": convert::tool(&st.dir)
 /// 내려받기가 끝날 때까지 기다립니다.
 #[tauri::command(async)]
 fn tool_get(app: AppHandle, st: State<App>) -> Res<()> {
-    let f = Arc::new(Find::default()); { let mut t = lock(&st.tool); if t.is_some() { return Err("busy".into()) } *t = Some(f.clone()) } let mut last = std::time::Instant::now();
+    if store::ON { return Err("notool".into()) } let f = Arc::new(Find::default()); { let mut t = lock(&st.tool); if t.is_some() { return Err("busy".into()) } *t = Some(f.clone()) } let mut last = std::time::Instant::now();
     let r = std::panic::catch_unwind(std::panic::AssertUnwindSafe(|| convert::install(&st.dir, convert::TOOL_URL, convert::TOOL_SHA, &mut |n| { if last.elapsed() > Duration::from_millis(200) { last = std::time::Instant::now(); let _ = app.emit("tool", n); } !f.stop.load(Relaxed) }))).unwrap_or_else(|_| Err("other".into())); *lock(&st.tool) = None; r
 }
 #[tauri::command(async)]
@@ -407,11 +408,13 @@ fn thumb(uri: &str) -> Option<Vec<u8>> {
 
 fn main() {
     let hidden = std::env::args().any(|a| a == "--hidden"); sys::no_reports();
-    tauri::Builder::default()
+    if store::ON && tauri::webview_version().is_err() { return web::missing() }
+    let app = tauri::Builder::default()
         .plugin(tauri_plugin_single_instance::init(|app, l, _| if !auto::args(app, &l) { show(app) }))
         .plugin(tauri_plugin_window_state::Builder::default().with_state_flags(tauri_plugin_window_state::StateFlags::SIZE | tauri_plugin_window_state::StateFlags::POSITION | tauri_plugin_window_state::StateFlags::MAXIMIZED).with_denylist(&["quick"]).build())
-        .plugin(tauri_plugin_global_shortcut::Builder::new().build())
-        .plugin(tauri_plugin_updater::Builder::new().build())
+        .plugin(tauri_plugin_global_shortcut::Builder::new().build());
+    #[cfg(not(feature = "store"))] let app = app.plugin(tauri_plugin_updater::Builder::new().build());
+    app
         .register_asynchronous_uri_scheme_protocol("thumb", |_, req, res| {
             let p = req.uri().path().to_string();
             tauri::async_runtime::spawn_blocking(move || res.respond(match thumb(&p) {
@@ -428,7 +431,7 @@ fn main() {
             let history = History::new(dir.join("history")); let cut = history.recover();
             let prot: Vec<PathBuf> = match std::fs::read(dir.join("protect.json")) { Ok(b) => serde_json::from_slice(&b).unwrap_or_else(|_| { let _ = std::fs::rename(dir.join("protect.json"), dir.join("protect.bad")); vec![] }), Err(_) => vec![] };
             let queue = Arc::new(Queue::new(history, Arc::new(bin::Real))); let (system, fixed) = sys::system_dirs();
-            *lock(&queue.guard) = Guard { list: prot.clone(), system, fixed: fixed.into_iter().chain([dir.clone()]).collect() };
+            *lock(&queue.guard) = Guard { list: prot.clone(), system, fixed: fixed.into_iter().chain([dir.clone()]).collect(), apart: store::apart() };
             app.manage(Cut(cut.into()));
             let key = auto::key_of(&set); let at = dir.clone();
             app.manage(App { tool: Default::default(), cmp: Default::default(), text: Default::default(), memo: Default::default(), dups: Default::default(), marks: Mutex::new(Marks::load(&dir.join("marks.json"))), queue, prot: Mutex::new(prot), dirty: false.into(), dir, set: Mutex::new(set), now: Default::default(), shots: Default::default(), index: Default::default(), totals: Default::default(), scan: Default::default() });
@@ -437,7 +440,7 @@ fn main() {
                 .on_tray_icon_event(|t, e| if let TrayIconEvent::Click { button: MouseButton::Left, button_state: MouseButtonState::Up, .. } = e { show(t.app_handle()) })
                 .build(app)?;
             tray_menu(h, &o, &q)?;
-            auto::start(h, &at); more::start(h); drive::start(h); let hidden = update::start(h) || hidden; let _ = auto::hotkey(h, &key);
+            auto::start(h, &at); more::start(h); drive::start(h); let hidden = update::start(h) || hidden || (store::booted() && auto::boot_quiet(&at)); let _ = auto::hotkey(h, &key);
             if !auto::args(h, &std::env::args().collect::<Vec<_>>()) && !hidden { show(h) }
             Ok(())
         })
