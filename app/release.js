@@ -10,7 +10,7 @@ module.exports = { version, setup, keyId, latest };
 
 if (require.main === module) {
   const out = process.argv[2], v = version(), conf = JSON.parse(fs.readFileSync(path.join(__dirname, 'tauri.conf.json'), 'utf8')).plugins.updater, stop = m => { console.log(`::error::${m}`); process.exit(1) };
-  const tag = process.env.GITHUB_REF_NAME; if (tag && tag !== 'v' + v) stop(`태그(${tag})와 Cargo.toml의 버전(${v})이 다릅니다.`); if (!fs.readFileSync(path.join(root, 'docs/release-notes.md'), 'utf8').includes(`My Files ${v}`)) stop(`docs/release-notes.md가 ${v}의 내용이 아닙니다.`); if (!conf.pubkey) stop('app/tauri.conf.json에 공개 키가 없습니다.'); if (!process.env.TAURI_SIGNING_PRIVATE_KEY) stop('저장소의 비밀 칸(Actions secrets)에 TAURI_SIGNING_PRIVATE_KEY가 없습니다.');
+  if (!fs.readFileSync(path.join(root, 'docs/release-notes.md'), 'utf8').includes(`My Files ${v}`)) stop(`docs/release-notes.md가 ${v}의 내용이 아닙니다.`); if (!conf.pubkey) stop('app/tauri.conf.json에 공개 키가 없습니다.'); if (!process.env.TAURI_SIGNING_PRIVATE_KEY) stop('저장소의 비밀 칸(Actions secrets)에 TAURI_SIGNING_PRIVATE_KEY가 없습니다.');
   if (out) {
     const sig = fs.readFileSync(setup(v) + '.sig', 'utf8').trim(), name = `MyFiles-${v}-setup.exe`; if (keyId(sig) !== keyId(conf.pubkey)) stop('비밀 칸의 서명 키와 프로그램에 든 공개 키가 짝이 아닙니다.');
     fs.mkdirSync(out, { recursive: true }); fs.copyFileSync(setup(v), path.join(out, name)); fs.writeFileSync(path.join(out, 'latest.json'), JSON.stringify(latest(v, sig, conf.endpoints[0].replace('/latest/download/latest.json', `/download/v${v}/${name}`)), null, 1)); console.log(fs.readFileSync(path.join(out, 'latest.json'), 'utf8'));

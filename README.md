@@ -104,9 +104,9 @@ Windows 통합 테스트(`app/test/win/run.js`)는 `windows-test` 브랜치에 �
 
 ### 릴리스
 
-1. `Cargo.toml`의 `version`과 `docs/release-notes.md`의 내용을 변경하고, 같은 번호의 태그(예: `v1.0.1`)를 GitHub에 푸시합니다.
+1. `Cargo.toml`의 `version`과 `docs/release-notes.md`의 내용을 변경하고, `main` 브랜치의 커밋을 `release` 브랜치에 푸시합니다.
 2. `.github/workflows/release.yml`이 설치 파일을 빌드하고 서명한 후 릴리스 초안을 생성합니다.
-3. GitHub의 Releases 페이지에서 초안을 확인하고 **Publish release**를 선택합니다. 릴리스가 공개되면 사용자에게 새 버전 알림이 표시됩니다.
+3. GitHub의 Releases 페이지에서 초안을 확인하고 **Publish release**를 선택합니다. 릴리스가 공개되면 버전 번호의 태그(예: `v1.0.1`)가 생성되고, 사용자에게 새 버전 알림이 표시됩니다.
 
 새 버전 알림과 업데이트는 저장소가 공개된 상태에서만 작동합니다.
 

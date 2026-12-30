@@ -1,22 +1,25 @@
 name: release
-# v1.0.1 같은 태그를 올리면 설치 파일을 만들고 서명해서 릴리스 초안에 올립니다.
-# 초안은 아무에게도 보이지 않습니다. GitHub에서 내용을 확인하고 Publish release를 눌러야 사용자에게 새 버전이 알려집니다.
+# release 브랜치에 올리면 설치 파일을 만들고 서명해서 릴리스 초안에 올립니다. 번호는 Cargo.toml의 version입니다.
+# 초안은 아무에게도 보이지 않습니다. GitHub에서 내용을 확인하고 Publish release를 눌러야 태그(예: v1.0.1)가 생기고 사용자에게 새 버전이 알려집니다.
 on:
   push:
-    tags: ['v*']
+    branches: [release]
 permissions:
   contents: write
 jobs:
   release:
     runs-on: windows-latest
-    timeout-minutes: 45
+    timeout-minutes: 60
     env: { CARGO_TERM_COLOR: never }
     defaults: { run: { shell: bash } }
     steps:
       - uses: actions/checkout@v4
       - name: check
-        env: { TAURI_SIGNING_PRIVATE_KEY: '${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}' }
-        run: node app/release.js && node app/lang-check.js && node app/licenses.js --check
+        env: { GH_TOKEN: '${{ github.token }}', TAURI_SIGNING_PRIVATE_KEY: '${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}' }
+        run: |
+          node app/release.js && node app/lang-check.js && node app/licenses.js --check
+          V="v$(node -p 'require("./app/release.js").version()')"; echo "V=$V" >> "$GITHUB_ENV"
+          [ "$(gh release view "$V" --json isDraft --jq .isDraft 2>/dev/null)" != false ] || { echo "::error::${V}은 이미 공개된 버전입니다."; exit 1; }
       - name: core
         env: { TMP: 'D:\t', TEMP: 'D:\t' }
         run: mkdir -p /d/t && cargo test -p myfiles-core
@@ -28,4 +31,7 @@ jobs:
         run: echo '{"bundle":{"createUpdaterArtifacts":true}}' > ../u.json && npx --yes @tauri-apps/cli@2 build --config ../u.json
       - name: draft
         env: { GH_TOKEN: '${{ github.token }}', TAURI_SIGNING_PRIVATE_KEY: set }
-        run: node app/release.js out && gh release create "$GITHUB_REF_NAME" out/* --draft --title "My Files ${GITHUB_REF_NAME#v}" --notes-file docs/release-notes.md
+        run: |
+          node app/release.js out && sha256sum out/*
+          if [ "$(gh release view "$V" --json isDraft --jq .isDraft 2>/dev/null)" = true ]; then gh release delete "$V" --yes; fi
+          gh release create "$V" out/* --draft --target "$GITHUB_SHA" --title "My Files ${V#v}" --notes-file docs/release-notes.md
