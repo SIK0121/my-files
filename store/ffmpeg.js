@@ -9,7 +9,9 @@ const to = path.resolve(process.argv[2]), src = fs.readFileSync(path.join(__dirn
   const d = path.join(tmp, fs.readdirSync(tmp).find(x => x !== 'f.zip')); fs.mkdirSync(to, { recursive: true });
   for (const n of fs.readdirSync(path.join(d, 'bin'))) if (n === 'ffmpeg.exe' || n.endsWith('.dll')) fs.copyFileSync(path.join(d, 'bin', n), path.join(to, n)); // LGPL 3.0은 GPL 3.0에 조항을 더한 것이라 두 글을 함께 둡니다.
   const lic = fs.readFileSync(path.join(d, 'LICENSE.txt'), 'utf8').trimEnd() + '\n\n\n' + fs.readFileSync(path.join(__dirname, 'gpl-3.0.txt'), 'utf8'); fs.writeFileSync(path.join(to, 'LICENSE.txt'), lic);
+  // FFmpeg 안에 함께 빌드된 구성 요소의 이름을 빌드 설정에서 읽습니다.
+  const conf = fs.readFileSync(path.join(d, 'bin', fs.readdirSync(path.join(d, 'bin')).find(x => /^avutil-.*\.dll$/.test(x))), 'latin1').match(/--[\w-]+(?:[ =][^\0]*)?--enable-lib[^\0]*/)[0], libs = [...conf.matchAll(/--enable-((?:lib\w[\w-]*)|lcms2|gmp|openal|chromaprint|sdl2|lv2|lzma|zlib|iconv|fontconfig)/g)].map(m => m[1]).sort(); if (libs.length < 20) throw Error('구성 요소를 읽지 못함');
   // 첫 줄은 버전, 둘째 줄은 소스 코드가 있는 곳
-  const [, v, , commit] = url.match(/ffmpeg-(n[\d.]+(-\d+)?)-g(\w+)-/); fs.writeFileSync(path.join(__dirname, '../app/ui/ffmpeg.txt'), `${v}\nhttps://github.com/FFmpeg/FFmpeg/tree/${commit} , https://github.com/BtbN/FFmpeg-Builds\n\n${lic}`); fs.rmSync(tmp, { recursive: true });
+  const [, v, , commit] = url.match(/ffmpeg-(n[\d.]+(-\d+)?)-g(\w+)-/); fs.writeFileSync(path.join(__dirname, '../app/ui/ffmpeg.txt'), `${v}\nhttps://github.com/FFmpeg/FFmpeg/tree/${commit} , https://github.com/BtbN/FFmpeg-Builds\n\nThis FFmpeg build includes the following components, each under its own license. Their sources and licenses are listed in the build scripts at https://github.com/BtbN/FFmpeg-Builds/tree/master/scripts.d\n${libs.join(', ')}\n\n${lic}`); fs.rmSync(tmp, { recursive: true });
   console.log(`FFmpeg ${v}: ${fs.readdirSync(to).join(', ')}`);
 })().catch(e => { console.error(e); process.exit(1) });
