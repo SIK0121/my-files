@@ -1,4 +1,6 @@
-My Files 1.0.0은 첫 번째 정식 버전입니다.
+My Files 1.0.0은 첫 번째 정식 버전입니다. My Files는 Windows용 파일 관리 프로그램으로, 파일 관리, 중복 파일 찾기, 포맷 변환, 자동 정리, 저장 공간 분석 기능을 제공합니다.
+
+*The English version follows the Korean text.*
 
 ## 주요 기능
 
@@ -22,8 +24,26 @@ My Files는 [PolyForm Shield 1.0.0](https://github.com/SIK0121/my-files/blob/mai
 
 ---
 
-My Files 1.0.0 is the first stable release: a file manager for Windows with duplicate finding, format conversion, automatic cleanup rules, and storage analysis.
+# English
 
-Download `MyFiles-1.0.0-setup.exe` below and run it. The installer is not code-signed, so Windows SmartScreen may show a warning. Select **More info**, then **Run anyway**. Windows 10 and 11 (64-bit) are supported, in Korean, English, Japanese, Thai, Spanish, and Indonesian. Administrator rights are not required.
+My Files 1.0.0 is the first stable release. My Files is a file manager for Windows that provides file management, duplicate finding, format conversion, automatic organizing, and storage analysis.
 
-My Files is distributed under the [PolyForm Shield License 1.0.0](https://github.com/SIK0121/my-files/blob/main/LICENSE). Individuals and companies can use it free of charge. Providing a product that competes with My Files, such as a modified version of it, is not permitted.
+## Features
+
+- **File management:** Move, copy, duplicate, bulk rename, move to Recycle Bin, undo, history
+- **Search and grouping:** Search by file name and document text, tags, favorites and groups, combined view
+- **Cleanup:** Find duplicate files and similar photos, find empty folders and broken shortcuts, auto-organize rules, scheduled tasks
+- **Conversion:** Convert images, music, and videos, compress and extract, combine and split PDFs
+- **Storage:** File composition by drive, usage history, drive health, storage usage
+- **Protection and backup:** Protected items, folder comparison and sync, backup of settings and tags
+
+## Installation
+
+1. Download `MyFiles-1.0.0-setup.exe` below and run it.
+2. The installer is not code-signed, so a Windows SmartScreen warning may appear. Select **More info**, and then select **Run anyway** to start the installation.
+
+My Files supports Windows 10 and Windows 11 (64-bit), and is available in Korean, English, Japanese, Thai, Spanish, and Indonesian. Administrator rights are not required.
+
+## License
+
+My Files is distributed under the [PolyForm Shield License 1.0.0](https://github.com/SIK0121/my-files/blob/main/LICENSE). Individuals and companies can use it free of charge. Providing a product that competes with My Files, such as selling a modified version of it, is not permitted.

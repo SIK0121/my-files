@@ -1,12 +1,16 @@
 # My Files
 
+[한국어](#한국어) | [English](#english)
+
+## 한국어
+
 My Files는 Windows용 파일 관리 프로그램입니다. 파일 관리, 중복 파일 찾기, 포맷 변환, 자동 정리, 저장 공간 분석 기능을 제공합니다.
 
 - 지원 운영 체제: Windows 10, Windows 11(64비트)
 - 지원 언어: 한국어, 영어, 일본어, 태국어, 스페인어, 인도네시아어. 설치 화면과 프로그램은 Windows 표시 언어로 시작하며, 지원하지 않는 언어이면 영어로 표시됩니다.
 - 라이선스: PolyForm Shield 1.0.0. 개인과 회사 모두 무료로 사용할 수 있습니다. 자세한 내용은 [라이선스](#라이선스)를 참조하세요.
 
-## 주요 기능
+### 주요 기능
 
 | 구분 | 기능 |
 |---|---|
@@ -19,7 +23,7 @@ My Files는 Windows용 파일 관리 프로그램입니다. 파일 관리, 중�
 
 예약된 작업과 자동 정리 규칙은 파일을 완전히 삭제하지 않습니다. 삭제 대상은 휴지통으로 이동합니다.
 
-## 설치
+### 설치
 
 [Releases](https://github.com/SIK0121/my-files/releases/latest) 페이지에서 `MyFiles-<버전>-setup.exe` 파일을 다운로드하여 실행합니다.
 
@@ -27,7 +31,7 @@ My Files는 Windows용 파일 관리 프로그램입니다. 파일 관리, 중�
 - 설치 파일에 코드 서명이 없으므로 Windows SmartScreen 경고가 표시될 수 있습니다. **추가 정보**를 선택한 후 **실행**을 선택하면 설치가 시작됩니다.
 - WebView2가 설치되어 있지 않은 PC에서는 설치 중에 Microsoft에서 WebView2를 다운로드합니다.
 
-## 외부 전송 항목
+### 외부 전송 항목
 
 아래의 네트워크 연결 외에는 그 어떤 정보도 PC 외부로 보내지 않습니다. 수신처는 모두 GitHub입니다.
 
@@ -41,15 +45,15 @@ My Files는 Windows용 파일 관리 프로그램입니다. 파일 관리, 중�
 
 브라우저로 여는 페이지와 Windows 자체의 네트워크 연결은 기록되지 않습니다.
 
-## 개발
+### 개발
 
-### 요구 사항
+#### 요구 사항
 
 - Rust, Node.js
 - Tauri 2 CLI(`npx @tauri-apps/cli@2`)
 - 화면 테스트: Playwright
 
-### 빌드
+#### 빌드
 
 `app` 폴더에서 다음 명령을 실행합니다.
 
@@ -57,7 +61,7 @@ My Files는 Windows용 파일 관리 프로그램입니다. 파일 관리, 중�
 npx @tauri-apps/cli@2 build
 ```
 
-### 테스트
+#### 테스트
 
 ```
 cargo test -p myfiles-core      # 핵심 기능
@@ -78,7 +82,7 @@ node app/test/align.js          # 언어별 위치 (여섯 언어에서 항목�
 
 Windows 통합 테스트(`app/test/win/run.js`)는 `windows-test` 브랜치에 푸시하면 GitHub Actions에서 실행됩니다. 이 테스트는 프로그램을 설치하고 휴지통을 비우므로 사용 중인 PC에서 실행하지 마세요. 테스트 결과는 [Windows 테스트 현황](docs/check-on-windows.md)을 참조하세요.
 
-### 프로젝트 구조
+#### 프로젝트 구조
 
 `core`는 파일 처리와 데이터 관리를, `app`은 창과 화면을 담당합니다.
 
@@ -102,7 +106,7 @@ Windows 통합 테스트(`app/test/win/run.js`)는 `windows-test` 브랜치에 �
 
 `net.rs` 이외의 코드에서 네트워크에 연결하면 `core/tests/net.rs` 테스트가 실패합니다.
 
-### 릴리스
+#### 릴리스
 
 1. `Cargo.toml`의 `version`과 `docs/release-notes.md`의 내용을 변경하고, `main` 브랜치의 커밋을 `release` 브랜치에 푸시합니다.
 2. `.github/workflows/release.yml`이 설치 파일을 빌드하고 서명한 후 릴리스 초안을 생성합니다.
@@ -110,7 +114,7 @@ Windows 통합 테스트(`app/test/win/run.js`)는 `windows-test` 브랜치에 �
 
 새 버전 알림과 업데이트는 저장소가 공개된 상태에서만 작동합니다.
 
-#### 업데이트 서명 키
+##### 업데이트 서명 키
 
 | 항목 | 저장 위치 |
 |---|---|
@@ -120,7 +124,7 @@ Windows 통합 테스트(`app/test/win/run.js`)는 `windows-test` 브랜치에 �
 
 개인 키는 별도의 안전한 위치에도 보관하고 저장소에는 포함하지 마세요. **개인 키를 분실하면 이미 설치된 프로그램에 업데이트를 제공할 수 없습니다.** 공개 키가 비어 있으면 "지금 업데이트" 버튼은 다운로드 페이지를 엽니다.
 
-## 라이선스
+### 라이선스
 
 My Files의 소스는 공개되어 있으며, [PolyForm Shield 1.0.0](LICENSE) 라이선스로 배포됩니다. 이 라이선스는 오픈 소스 라이선스가 아닙니다.
 
@@ -132,3 +136,67 @@ My Files의 소스는 공개되어 있으며, [PolyForm Shield 1.0.0](LICENSE) �
 위의 표는 요약이며, 법적 효력은 [LICENSE](LICENSE)의 영어 원문에 있습니다. 프로그램에 포함된 오픈 소스에는 각각의 라이선스가 적용됩니다. 해당 라이선스는 정보 창에서 확인할 수 있습니다.
 
 음악 및 동영상 변환에는 [FFmpeg](https://ffmpeg.org)(LGPL 빌드)를 사용합니다. FFmpeg는 프로그램에 포함되어 있지 않으며, 처음 변환할 때 사용자의 확인을 받아 GitHub에서 다운로드한 후 별도의 프로그램으로 실행합니다. 다운로드한 파일은 SHA-256 해시 값이 일치하는 경우에만 사용합니다.
+
+## English
+
+My Files is a file manager for Windows. It provides file management, duplicate finding, format conversion, automatic organizing, and storage analysis.
+
+- Supported operating systems: Windows 10 and Windows 11 (64-bit)
+- Supported languages: Korean, English, Japanese, Thai, Spanish, and Indonesian. The installer and the program start in the Windows display language, or in English if that language is not supported.
+- License: PolyForm Shield 1.0.0. Individuals and companies can use My Files free of charge. For details, see [License](#license).
+
+### Features
+
+| Category | Features |
+|---|---|
+| File management | Move, copy, duplicate, bulk rename, move to Recycle Bin, permanently delete, undo, history |
+| Search and grouping | Search by file name and document text, tags, favorites and groups, combined view |
+| Cleanup | Find duplicate files and similar photos, find empty folders and broken shortcuts, auto-organize rules, scheduled tasks |
+| Conversion | Convert images, music, and videos, compress and extract, combine and split PDFs |
+| Storage | File composition by drive, usage history, drive health, storage usage (by folder, large files, by condition) |
+| Protection and backup | Protected items, folder comparison and sync, backup of settings and tags, individual and full reset |
+
+Scheduled tasks and auto-organize rules never permanently delete files. Files to be deleted are moved to the Recycle Bin.
+
+### Installation
+
+Download `MyFiles-<version>-setup.exe` from the [Releases](https://github.com/SIK0121/my-files/releases/latest) page and run it.
+
+- My Files is installed for the current user and does not require administrator rights.
+- The installer is not code-signed, so a Windows SmartScreen warning may appear. Select **More info**, and then select **Run anyway** to start the installation.
+- If WebView2 is not installed on the PC, the installer downloads it from Microsoft.
+
+### External connections
+
+Apart from the network connections below, no information is sent outside your PC. All connections are made to GitHub.
+
+| Purpose | When | Destination |
+|---|---|---|
+| Check for a new version | Once a day (can be turned off in Settings), or when you select "Check for updates" on the Tools menu | api.github.com |
+| Download an update | When you select "Update now" | github.com, release-assets.githubusercontent.com |
+| Download FFmpeg | When you select "Download" while converting a file | github.com, release-assets.githubusercontent.com |
+
+The information sent consists of the IP address, the requested address (URL), the program name (`MyFiles`), and the accepted data format. The names and contents of files and folders, usage records, the user name, device identifiers, and the current version are never sent outside your PC. My Files does not collect statistics or send error reports automatically. Every connection is recorded under "External connections" in the About window, and these records are kept only on your PC. Whether you have the latest version is determined on your PC by comparing the version number received from GitHub.
+
+Pages opened in a browser and network connections made by Windows itself are not recorded.
+
+### Development
+
+Building My Files requires Rust, Node.js, and the Tauri 2 CLI. To build the installer, run the following command in the `app` folder. Testing and release procedures are described in the Korean section.
+
+```
+npx @tauri-apps/cli@2 build
+```
+
+### License
+
+The source code of My Files is publicly available and is distributed under the [PolyForm Shield License 1.0.0](LICENSE). This license is not an open source license.
+
+| Category | Description |
+|---|---|
+| Permitted | Free use by individuals and companies, viewing and modifying the source code, distribution under the license terms |
+| Not permitted | Providing a product that competes with My Files, such as selling a modified version of it, including when it is provided free of charge |
+
+This table is a summary. Only the text of the [LICENSE](LICENSE) file is legally binding. Open source components included in the program are subject to their own licenses, which are listed in the About window.
+
+Music and video conversion uses [FFmpeg](https://ffmpeg.org) (LGPL build). FFmpeg is not included in My Files. With your confirmation, it is downloaded from GitHub the first time you convert a file and runs as a separate program. The downloaded file is used only if its SHA-256 hash matches.
