@@ -1,0 +1,10 @@
+Place names and coordinates shown for photos and videos are derived from the data sets below. The data was reduced, merged and partly renamed for My Files.
+
+GeoNames (https://www.geonames.org)
+Cities of the world. Licensed under the Creative Commons Attribution 4.0 International License (https://creativecommons.org/licenses/by/4.0/). The data is provided "as is" without warranty or any representation of accuracy, timeliness or completeness.
+
+Natural Earth (https://www.naturalearthdata.com)
+States, provinces and populated places. Public domain.
+
+Administrative boundaries of South Korea
+Statistics Korea (KOSTAT), 2018, converted by southkorea-maps (https://github.com/southkorea/southkorea-maps). Free to share or remix.

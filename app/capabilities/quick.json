@@ -1,0 +1,6 @@
+{
+  "identifier": "quick",
+  "description": "빠른 검색 창이 쓰는 권한",
+  "windows": ["quick"],
+  "permissions": ["core:event:default", "core:window:allow-close"]
+}

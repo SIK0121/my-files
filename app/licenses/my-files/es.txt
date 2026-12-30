@@ -1,0 +1,167 @@
+﻿Licencia PolyForm Shield 1.0.0
+
+Esta traducción se ofrece solo como referencia. Únicamente el texto original en inglés que figura a continuación tiene validez legal.
+
+Required Notice (aviso obligatorio): Copyright (c) 2026 SIK0121 by Jeff (https://github.com/SIK0121/my-files)
+Licensor Line of Business (línea de negocio del licenciante): My Files, administrador de archivos para Windows (https://github.com/SIK0121/my-files)
+
+Esta licencia se aplica a My Files. Los componentes de terceros incluidos en My Files se rigen por sus propias licencias.
+
+Aceptación
+Para obtener cualquier licencia en virtud de estos términos, debe aceptarlos como obligaciones estrictas y como condiciones de todas sus licencias.
+
+Licencia de derechos de autor
+El licenciante le otorga una licencia de derechos de autor sobre el software para hacer, con cualquier fin permitido, todo aquello que de otro modo infringiría los derechos de autor del licenciante sobre el software. Sin embargo, solo puede distribuir el software conforme a la "Licencia de distribución" y hacer cambios u obras nuevas basadas en el software conforme a la "Licencia de cambios y obras nuevas".
+
+Licencia de distribución
+El licenciante le otorga una licencia de derechos de autor adicional para distribuir copias del software. Esta licencia de distribución abarca la distribución del software con los cambios y las obras nuevas que permite la "Licencia de cambios y obras nuevas".
+
+Avisos
+Debe asegurarse de que toda persona que reciba de usted una copia de cualquier parte del software reciba también una copia de estos términos o la URL indicada arriba, así como copias de las líneas de texto sin formato que comiencen por "Required Notice:" y que el licenciante haya proporcionado con el software. Por ejemplo:
+Required Notice: Copyright Yoyodyne, Inc. (http://example.com)
+
+Licencia de cambios y obras nuevas
+El licenciante le otorga una licencia de derechos de autor adicional para hacer cambios y obras nuevas basadas en el software con cualquier fin permitido.
+
+Licencia de patentes
+El licenciante le otorga una licencia de patentes sobre el software que abarca las reivindicaciones de patentes que el licenciante pueda licenciar, o llegue a poder licenciar, y que usted infringiría al usar el software.
+
+No competencia
+Se permite cualquier fin, excepto proporcionar un producto que compita con el software o con cualquier producto que el licenciante o alguna de sus filiales proporcione mediante el software.
+
+Competencia
+Los bienes y servicios compiten aunque ofrezcan su funcionalidad mediante distintos tipos de interfaces o para distintas plataformas técnicas. Las aplicaciones pueden competir con servicios, las bibliotecas con complementos, los marcos de trabajo con herramientas de desarrollo, y así sucesivamente, aunque estén escritos en distintos lenguajes de programación o para distintas arquitecturas de equipo. Los bienes y servicios compiten aunque se ofrezcan gratis. Si comercializa un producto como sustituto práctico del software o de otro producto, sin duda compite.
+
+Productos nuevos
+Si usa el software para proporcionar un producto que no compite, pero el licenciante o alguna de sus filiales hace que su producto pase a competir al proporcionar una versión nueva del software u otro producto que use el software, puede seguir usando las versiones del software disponibles con anterioridad en virtud de estos términos para proporcionar su producto competidor, pero no las versiones posteriores.
+
+Productos descontinuados
+Puede empezar a usar el software para competir con un producto o servicio que el licenciante o alguna de sus filiales haya dejado de proporcionar, a menos que el licenciante incluya con el software una línea de texto sin formato que comience por "Licensor Line of Business:" y mencione esa línea de negocio. Por ejemplo:
+Licensor Line of Business: YoyodyneCMS Content Management System (http://example.com/cms)
+
+Venta del negocio
+Si el licenciante o alguna de sus filiales vende una línea de negocio que desarrolla el software o que lo usa para proporcionar un producto, el comprador también puede exigir el cumplimiento de la "No competencia" respecto de ese producto.
+
+Uso legítimo
+Es posible que la ley le conceda derechos de "uso legítimo" (fair use) sobre el software. Estos términos no los limitan.
+
+Sin otros derechos
+Estos términos no le permiten sublicenciar ni transferir ninguna de sus licencias a otra persona, ni impiden que el licenciante otorgue licencias a otras personas. Estos términos no implican ninguna otra licencia.
+
+Defensa de patentes
+Si afirma por escrito que el software infringe una patente o contribuye a infringirla, su licencia de patentes sobre el software otorgada en virtud de estos términos termina de inmediato. Si su empresa hace esa afirmación, su licencia de patentes termina de inmediato para el trabajo realizado en nombre de su empresa.
+
+Infracciones
+La primera vez que se le notifique por escrito que ha infringido alguno de estos términos, o que ha hecho con el software algo que sus licencias no cubren, sus licencias pueden continuar si, en un plazo de 32 días a partir de la recepción del aviso, cumple plenamente estos términos y toma medidas prácticas para corregir las infracciones anteriores. De lo contrario, todas sus licencias terminan de inmediato.
+
+Exclusión de responsabilidad
+En la medida en que la ley lo permita, el software se ofrece tal cual, sin ninguna garantía ni condición, y el licenciante no será responsable ante usted de ningún daño derivado de estos términos ni del uso o la naturaleza del software, en virtud de ningún tipo de reclamación legal.
+
+Definiciones
+El "licenciante" es la persona o entidad que ofrece estos términos, y el "software" es el software que el licenciante pone a disposición en virtud de estos términos.
+Un "producto" puede ser un bien, un servicio o una combinación de ambos.
+"Usted" es la persona o entidad que acepta estos términos.
+"Su empresa" es cualquier persona jurídica, empresa individual u otro tipo de organización para la que trabaja, junto con todas sus filiales.
+"Filiales" son las demás organizaciones que una organización controla, que la controlan o que están bajo un control común con ella.
+"Control" es la propiedad de prácticamente todos los activos de una entidad, o el poder de dirigir su administración y sus políticas mediante voto, contrato u otro medio. El control puede ser directo o indirecto.
+"Sus licencias" son todas las licencias sobre el software que se le otorgan en virtud de estos términos.
+"Uso" es todo lo que haga con el software que requiera una de sus licencias.
+
+----------------------------------------
+Texto original en inglés
+
+Required Notice: Copyright (c) 2026 SIK0121 by Jeff (https://github.com/SIK0121/my-files)
+
+Licensor Line of Business: My Files, a file manager for Windows (https://github.com/SIK0121/my-files)
+
+This license applies to My Files itself. Third-party components included in My Files are covered by their own licenses, listed in app/ui/licenses.json and in the About window.
+
+PolyForm Shield License 1.0.0
+
+https://polyformproject.org/licenses/shield/1.0.0
+
+Acceptance
+
+In order to get any license under these terms, you must agree to them as both strict obligations and conditions to all your licenses.
+
+Copyright License
+
+The licensor grants you a copyright license for the software to do everything you might do with the software that would otherwise infringe the licensor's copyright in it for any permitted purpose.  However, you may only distribute the software according to Distribution License and make changes or new works based on the software according to Changes and New Works License.
+
+Distribution License
+
+The licensor grants you an additional copyright license to distribute copies of the software.  Your license to distribute covers distributing the software with changes and new works permitted by Changes and New Works License.
+
+Notices
+
+You must ensure that anyone who gets a copy of any part of the software from you also gets a copy of these terms or the URL for them above, as well as copies of any plain-text lines beginning with Required Notice: that the licensor provided with the software.  For example:
+
+Required Notice: Copyright Yoyodyne, Inc. (http://example.com)
+
+Changes and New Works License
+
+The licensor grants you an additional copyright license to make changes and new works based on the software for any permitted purpose.
+
+Patent License
+
+The licensor grants you a patent license for the software that covers patent claims the licensor can license, or becomes able to license, that you would infringe by using the software.
+
+Noncompete
+
+Any purpose is a permitted purpose, except for providing any product that competes with the software or any product the licensor or any of its affiliates provides using the software.
+
+Competition
+
+Goods and services compete even when they provide functionality through different kinds of interfaces or for different technical platforms.  Applications can compete with services, libraries with plugins, frameworks with development tools, and so on, even if they're written in different programming languages or for different computer architectures.  Goods and services compete even when provided free of charge.  If you market a product as a practical substitute for the software or another product, it definitely competes.
+
+New Products
+
+If you are using the software to provide a product that does not compete, but the licensor or any of its affiliates brings your product into competition by providing a new version of the software or another product using the software, you may continue using versions of the software available under these terms beforehand to provide your competing product, but not any later versions.
+
+Discontinued Products
+
+You may begin using the software to compete with a product or service that the licensor or any of its affiliates has stopped providing, unless the licensor includes a plain-text line beginning with Licensor Line of Business: with the software that mentions that line of business.  For example:
+
+Licensor Line of Business: YoyodyneCMS Content Management System (http://example.com/cms)
+
+Sales of Business
+
+If the licensor or any of its affiliates sells a line of business developing the software or using the software to provide a product, the buyer can also enforce Noncompete for that product.
+
+Fair Use
+
+You may have "fair use" rights for the software under the law. These terms do not limit them.
+
+No Other Rights
+
+These terms do not allow you to sublicense or transfer any of your licenses to anyone else, or prevent the licensor from granting licenses to anyone else.  These terms do not imply any other licenses.
+
+Patent Defense
+
+If you make any written claim that the software infringes or contributes to infringement of any patent, your patent license for the software granted under these terms ends immediately. If your company makes such a claim, your patent license ends immediately for work on behalf of your company.
+
+Violations
+
+The first time you are notified in writing that you have violated any of these terms, or done anything with the software not covered by your licenses, your licenses can nonetheless continue if you come into full compliance with these terms, and take practical steps to correct past violations, within 32 days of receiving notice.  Otherwise, all your licenses end immediately.
+
+No Liability
+
+As far as the law allows, the software comes as is, without any warranty or condition, and the licensor will not be liable to you for any damages arising out of these terms or the use or nature of the software, under any kind of legal claim.
+
+Definitions
+
+The licensor is the individual or entity offering these terms, and the software is the software the licensor makes available under these terms.
+
+A product can be a good or service, or a combination of them.
+
+You refers to the individual or entity agreeing to these terms.
+
+Your company is any legal entity, sole proprietorship, or other kind of organization that you work for, plus all its affiliates.
+
+Affiliates means the other organizations than an organization has control over, is under the control of, or is under common control with.
+
+Control means ownership of substantially all the assets of an entity, or the power to direct its management and policies by vote, contract, or otherwise.  Control can be direct or indirect.
+
+Your licenses are all the licenses granted to you for the software under these terms.
+
+Use means anything you do with the software requiring one of your licenses.

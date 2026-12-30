@@ -1,0 +1,104 @@
+/* 확정 목업의 app.css에 실제 프로그램용으로 더한 것 */
+/* 글꼴은 모든 언어에서 맑은 고딕이고, 맑은 고딕에 없는 글자만 가장 비슷한 Windows 글꼴로 보입니다.
+   일본어는 한자 일부만 빠져 있어 한 낱말에 두 글꼴이 섞이므로, 일본 글자를 모두 Yu Gothic UI로 보입니다.
+   (Windows의 글꼴 가운데 획의 굵기와 글자 크기가 맑은 고딕과 가장 가까움. 영문, 숫자, 한글은 맑은 고딕) */
+@font-face { font-family: MF; src: local("Malgun Gothic"), local("MalgunGothic"); unicode-range: U+0-2E7F, U+3130-318F, U+AC00-D7A3 }
+@font-face { font-family: MF; font-weight: 700; src: local("Malgun Gothic Bold"), local("MalgunGothicBold"); unicode-range: U+0-2E7F, U+3130-318F, U+AC00-D7A3 }
+i[lang] { font-family: "Malgun Gothic", "Segoe UI", "Yu Gothic UI", sans-serif; word-break: keep-all }
+html[lang=ja] body, i[lang=ja] { font-family: MF, "Yu Gothic UI", "Meiryo", "Malgun Gothic", sans-serif; word-break: normal; word-break: auto-phrase }
+/* 태국어: 글자 위아래에 부호가 붙으므로 줄을 조금 넓히고 자간은 그대로 둡니다. */
+html[lang=th] body, i[lang=th] { font-family: "Malgun Gothic", "Leelawadee UI", "Segoe UI", "Loma", sans-serif }
+html[lang=th] :is(h1, h2, h3), i[lang=th] { letter-spacing: 0 }
+/* 언어를 바꿔도 배치가 같도록, 문구마다 모든 언어의 말을 보이지 않게 겹쳐 가장 큰 자리를 잡습니다(base.js의 T와 room). */
+.w { display: inline-grid; max-width: 100%; vertical-align: top } .w > * { grid-area: 1 / 1; min-width: 0 } .w > i { visibility: hidden; font-style: normal; pointer-events: none } .w > i::before { content: attr(data-w) }
+.wi > span { display: inline-flex; align-items: center; justify-content: center; gap: 7px } .wi > i { padding-left: 25px } #side .acts .wi > span { justify-content: flex-start }
+:is(.tabs, .seg) .w > i { font-weight: 650 } #cl .tabs { padding: 0; margin-bottom: 12px }
+:is(#status .grow ~ *, .ovc .num, .bar > .num, .bar > .grow + .num, .sar, .pi small) .w { justify-items: end } :is(.chip, .dc .rec) .w { justify-items: center } dialog .end .btn { min-width: 108px } .node .od { margin-left: auto } dialog.mid { width: min(680px, calc(100% - 32px)) }
+body { user-select: none } input, .page { user-select: text }
+#titlebar > span, #titlebar > svg { pointer-events: none }
+.win .rs { display: none } :root[data-max] .win .mx { display: none } :root[data-max] .win .rs { display: grid }
+.th img, .stage > img { display: block; width: 100%; height: 100%; object-fit: cover }
+.stage > img { object-fit: contain } .stage:has(> img) { background: var(--stage) }
+#flist { outline: 0 } #flist table { table-layout: fixed; width: 100% }
+tr.sp td { height: auto; padding: 0; border: 0 } tr.r.cur td:nth-child(2) { box-shadow: inset 2px 0 var(--accent) }
+tr.r.hid, .node.hid { opacity: .6 } #flist tr.g td { height: 38px }
+#status { white-space: nowrap }
+.pb.any i { width: 30%; animation: any 1.4s ease-in-out infinite alternate } @keyframes any { to { margin-left: 70% } }
+@media (prefers-reduced-motion: reduce) { .pb.any i { animation: none; width: 100%; opacity: .5 } }
+
+#scan .big { font-size: 26px }
+/* 즐겨찾기의 그룹 */
+tr.fg td { padding: 0 8px 0 7px } tr.fg .row { gap: 8px } tr.fg .num, tr.fg .mute { font-weight: 400 } tr.fg .ib { width: 28px; height: 28px; color: var(--mute) } tr.fg .ib:hover { color: var(--ink); background: var(--panel) } tr.fg .tw { width: 22px; height: 28px; flex: none; padding: 0; border: 0; background: none; display: grid; place-items: center; color: var(--mute) } tr.fg .tw svg { width: 14px; height: 14px; transition: transform .12s } tr.fg .tw.o svg { transform: rotate(90deg) }
+span.hot { flex: none; display: grid } svg.hot { width: 18px; height: 18px; stroke: light-dark(#7a4b00, #412402) } svg.hot path:first-child { fill: var(--point); stroke: light-dark(#b98a10, var(--point)) } .fgi { margin-bottom: 4px } .gc { display: flex; align-items: center; gap: 6px; min-width: 0 }
+tr.dropg td { background: var(--accent-soft) !important } tr.dropT td { box-shadow: inset 0 2px var(--accent) } tr.dropB td { box-shadow: inset 0 -2px var(--accent) }
+/* 파일 작업 */
+#nmbad { color: var(--bad) } tr.cutting { opacity: .5 } .dropin { outline: 2px solid var(--accent); outline-offset: -2px; border-radius: 8px } .ghost { position: fixed; left: -999px; top: 0; padding: 6px 12px; border-radius: 8px; background: var(--accent); color: var(--on-accent); font-size: 13.5px; white-space: nowrap }
+.ptree { height: 260px; max-height: 260px; margin-bottom: 8px } .ptree .node { border-radius: 8px } #ptnew { margin-bottom: 4px } #ptn { margin: 0 0 12px }
+.plist.steps2 > div > span { flex: 1 1 0 } .todo .w { justify-items: center } .nw { margin-left: 10px } .foot label > .w { flex: none } .plist > div > .bad { color: var(--bad); font-size: 13px } #gl .pi label { padding: 5px 0 } #gl .ib { flex: none; width: 30px; height: 30px }
+#main > .bar + .list table { table-layout: fixed; width: 100% } #vlist { outline: 0 }
+#rprev th { padding: 8px }
+#toolb { margin-top: 12px }
+/* 예약, 규칙, 스냅샷 */
+.row.fld { align-items: end; gap: 12px } .row.fld > * { flex: 1 1 0; min-width: 0 } .row.fld > .fld { margin-bottom: 0 } #saved table, #vlist table { table-layout: fixed; width: 100% } #saved { outline: 0 }
+.two2 { display: grid; min-width: 0 } .two2 small, .cards2 small { font-size: 12.5px } .cards2 .grow > small { display: block } .fn small { font-size: 12.5px; margin-left: 8px }
+.two.rec .help, #qh { font-size: 13px; color: var(--mute) } textarea.inp { height: auto; padding: 8px 12px; resize: vertical; user-select: text }
+/* 빠른 검색 창 */
+body.quick { display: flex; flex-direction: column; height: 100vh; margin: 0; padding: 14px; box-sizing: border-box; background: var(--panel); border: 1px solid var(--line); overflow: hidden }
+.quick .find { flex: none; width: auto; max-width: none } .quick .find .inp { height: 44px; font-size: 16px } #qqr { flex: 1; min-height: 0; overflow: auto; margin: 10px 0 } #qqr > p { padding: 10px 12px; margin: 0 } #qh { margin: 0 4px }
+.quick .find > svg { top: 13px }
+.row.fld > label { display: grid; gap: 4px }
+.row.when { flex-wrap: wrap } .row.when > label { flex: 1 1 120px } .row.when > label:has([data-f=miss]) { flex-basis: 270px }
+select.inp { padding: 0 8px }
+
+.head .seg, .head .seg button { flex: none } .parts .ck { flex: 0 0 112px } .parts .ctl label .w { flex: none } .parts .ctl label .inp { flex: 1 1 0; min-width: 0 } .mh > * { flex: none } .mh > .grow { flex: 1 } .mh > b { flex: 0 1 auto; min-width: 0; overflow: hidden }
+
+/* 새 버전 알림 줄과 숫자 배지 */
+#upd { flex: none; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; min-height: 44px; padding: 5px 8px 5px 14px; border-bottom: 1px solid var(--line); background: var(--accent-soft); font-size: 14px } #upd[hidden] { display: none }
+#hpn { flex: none; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; min-height: 44px; padding: 5px 8px 5px 14px; border-bottom: 1px solid var(--line); background: color-mix(in srgb, var(--h) 12%, var(--panel)); font-size: 14px } #hpn[hidden] { display: none } #hpn > svg { width: 18px; height: 18px; color: var(--h) } #hpn b { font-weight: 650 } #hpn .mute { color: inherit; opacity: .85 } #hpn .grow { flex: 1 1 200px } #hpn .ib:hover { background: var(--panel) }
+#upd > svg { width: 18px; height: 18px } #upd b { font-weight: 650 } #upd .mute { color: inherit; opacity: .85 } #upd .grow { flex: 1 1 200px } #upd .pb { flex: 0 1 220px } #upd > .num { min-width: 110px } #upd.bad { color: inherit; background: color-mix(in srgb, var(--bad) 12%, var(--panel)) } #upd .quiet:hover, #upd .ib:hover { background: var(--panel) }
+#rail button { position: relative } .bdg { position: absolute; top: 2px; right: 2px; min-width: 17px; height: 17px; padding: 0 4px; border-radius: 9px; background: var(--bad); color: var(--panel); font-size: 11.5px; font-weight: 700; line-height: 17px; font-style: normal; text-align: center }
+.sumy.uprow { display: flex; flex-wrap: wrap; gap: 6px } .uprow .grow { flex: 1 1 200px } .uprow .btn { flex: none } #dlg.lock { outline: none }
+
+/* 정보와 외부 전송 기록 */
+#dlg .acts { display: grid; grid-template-columns: 1fr 1fr } #dlg .acts + section, .nets ~ section { margin-top: 18px } #dlg section p { margin: 0 } #licb > pre { max-height: 300px; overflow: auto } #dlg #licb > .help { margin-top: 10px } #licb pre { margin: 8px 0; padding: 10px 12px; border-radius: 8px; background: var(--bg); font-family: inherit; font-size: 12.5px; line-height: 1.5; white-space: pre-wrap; overflow-wrap: anywhere } #licb h2 { margin-top: 14px }
+.lics { max-height: 300px; overflow: auto; border: 1px solid var(--line); border-radius: 10px } .lics details { padding: 0 12px } .lics details + details { border-top: 1px solid var(--line) } .lics summary { padding: 7px 0; cursor: pointer; font-size: 13.5px } .lics summary b { font-weight: 600 } .lics summary > :last-child { float: right; font-size: 12.5px }
+.nets { margin-bottom: 8px; font-size: 13.5px } .nets th:first-child { width: 175px } .netl .nets th:nth-child(2) { width: 150px } .netl .nets th:nth-child(4) { width: 190px } .netl .nets th:last-child { width: 130px } .nets th, .nets td { padding: 7px 10px 7px 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; white-space: pre-line; overflow-wrap: anywhere } .nets th { font-weight: 600 } .netl { max-height: 320px; margin-top: 8px; overflow: auto } .netl thead th { position: sticky; top: 0; background: var(--panel) }
+/* 개요. 그래프 색은 색각 이상에서도 이웃한 색이 구분되도록 고른 순서이므로 순서를 바꾸지 않습니다. */
+:root { --k-image: light-dark(#257de0, #338ced); --k-video: light-dark(#f47230, #e76624); --k-doc: light-dark(#00b894, #00a888); --k-music: light-dark(#f2a600, #d28e05); --k-zip: light-dark(#ee7fac, #e24d8b); --k-app: light-dark(#008a17, #0aac23); --k-file: light-dark(#7d8790, #8b959e); --k-none: light-dark(#b4bcc3, #59626b) }
+.ok-image { background: var(--k-image) } .ok-video { background: var(--k-video) } .ok-doc { background: var(--k-doc) } .ok-music { background: var(--k-music) } .ok-zip { background: var(--k-zip) } .ok-app { background: var(--k-app) } .ok-file { background: var(--k-file) } .ok-ext { background: var(--accent) }
+.ok-none { background: repeating-linear-gradient(135deg, var(--k-none) 0 4px, color-mix(in srgb, var(--k-none) 60%, var(--panel)) 4px 7px) }
+#ov { flex: 1; min-height: 0; overflow: auto; scrollbar-gutter: stable; padding: 4px 16px 20px; background: var(--bg) }
+.ovs { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 12px; padding: 12px 0 }
+.ovc { padding: 14px 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); cursor: default } .ovc:hover { border-color: var(--mute) } .ovc[aria-selected=true] { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent) } .ovc > .row > b { font-size: 16px; font-weight: 650 } .ovc .chip { font-size: 12.5px } .lowd { gap: 4px; font-size: 13px; font-weight: 600 } .lowd svg.i { width: 15px; height: 15px } .ovc .row .num { font-size: 13.5px; white-space: nowrap }
+.seg1, .seg2 { display: flex; gap: 2px } .seg1 { height: 12px; margin: 12px 0; border-radius: 6px; overflow: hidden } .seg1 i, .seg2 i { flex: 1 1 0; min-width: 2px } .seg1 .free { background: light-dark(#e3e8eb, #33393f) } .seg1 i:hover, .seg2 i:hover, .oy > div:hover i { filter: brightness(1.12) }
+.seg2 { height: 28px; margin: 10px 0 8px; border-radius: 6px; overflow: hidden } .seg2 i { display: flex; align-items: center; padding-left: 7px; font-style: normal; font-size: 12.5px; font-weight: 650; color: #15191d; white-space: nowrap } .seg2 .ok-image, .seg2 .ok-app { color: #fff }
+.ovn { display: grid; grid-template-columns: minmax(max-content, 1.2fr) minmax(max-content, 1.2fr) minmax(max-content, 1fr); gap: 10px } .ovn div > span { display: block; font-size: 13px; color: var(--mute) } .ovn b { font-size: 21px; font-weight: 700; letter-spacing: -.01em; line-height: 1.3 }
+.ovd { padding: 14px 16px 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel) } .ovh h2 { margin: 0; font-size: 18px; font-weight: 680 } .ovd h3 { margin: 0; font-size: 14px; font-weight: 650 } .ovg section > :is(.row, h3):first-child { display: flex; align-items: center; height: 30px } .ovd .help { margin: 10px 0 0; font-size: 13px; color: var(--mute) }
+.ots { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; margin: 12px 0 18px } .ot { padding: 9px 12px; border-radius: 10px; background: var(--bg) } .ot > span, .ot small { display: block; font-size: 12.5px; color: var(--mute) } .ot b { display: block; font-size: 19px; font-weight: 700; line-height: 1.35 }
+.ovg { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 28px } .ovr { display: grid; gap: 20px; align-content: start } .ovg .seg button { flex: 1 0 auto; padding: 3px 12px; font-size: 13px }
+.ovt td, .ovt th { height: 34px; padding: 3px 6px } .ovt th { position: static; font-size: 13px; color: var(--mute); font-weight: 600; height: 30px } .ovt tr > :first-child { padding-left: 0 } .ovt tr > :last-child { padding-right: 0 } .sw { flex: none; width: 11px; height: 11px; border-radius: 3px } .ob { display: block; height: 10px } .ob i { display: block; height: 100%; min-width: 2px; border-radius: 0 4px 4px 0 }
+.oy { display: flex; align-items: flex-end; height: 142px; margin-top: 8px } .oy > div { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100% } .oy i { width: 24px; border-radius: 4px 4px 0 0; background: var(--accent) } .oy span { font-size: 12px; color: var(--mute); white-space: nowrap } .oy small { width: 100%; padding-top: 4px; border-top: 1px solid var(--line); text-align: center; font-size: 12px; color: var(--mute); white-space: nowrap }
+.otl { list-style: none; margin: 6px 0 0; padding: 0 } .otl li { display: grid; grid-template-columns: 18px minmax(0, 5fr) minmax(0, 6fr) 64px; align-items: center; gap: 8px; min-height: 33px; padding: 0 6px; margin: 0 -6px; border-radius: 8px; font-size: 14px } .otl li:hover { background: var(--bg) } .otl svg { color: var(--mute); width: 17px; height: 17px } .otl .num { text-align: right }
+#tip b { font-weight: 700 }
+@container (max-width: 1000px) { .ovg { grid-template-columns: 1fr } .ots { grid-template-columns: repeat(3, 1fr) } } #ov { container-type: inline-size }
+.ulb { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 10px 14px; padding: 12px 0 } .ulb label, .ulb > div { display: grid; gap: 3px; font-size: 13px; color: var(--mute) } .ulb .inp { width: auto; height: 34px; font-size: 14px; color: var(--ink) } .ulb .seg { color: var(--ink) } .ulb .seg button { flex: 1 0 auto; padding: 5px 13px } .ulb input[type=number] { width: 76px } .ulb input[type=date] { width: 146px } #mk, #tall { width: 180px } #uld { width: 200px } #uls { width: 170px } .ink { color: var(--ink); font-size: 14px }
+.ots.four { grid-template-columns: repeat(4, 1fr); margin-top: 0 } .ulg { display: grid; grid-template-columns: 1fr 1fr; gap: 28px } .ulc { height: 230px; margin-top: 6px }
+.ulc .grid line { stroke: var(--line) } .ulc text { font-size: 12px; fill: var(--mute); font-variant-numeric: tabular-nums } .ulc polyline { fill: none; stroke: var(--accent); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round } .ulc .d, .ulc .hov circle { fill: var(--accent); stroke: var(--panel); stroke-width: 2 } .ulc .hov line { stroke: var(--mute) } .ulc .hov[hidden] { display: none }
+.ov-image { fill: var(--k-image) } .ov-video { fill: var(--k-video) } .ov-doc { fill: var(--k-doc) } .ov-music { fill: var(--k-music) } .ov-zip { fill: var(--k-zip) } .ov-app { fill: var(--k-app) } .ov-file { fill: var(--k-file) } .ov-none { fill: url(#hatch) }
+.lgd { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 4px 14px; margin-top: 8px; font-size: 13px } .lgd > span { display: inline-flex; align-items: center; gap: 6px }
+.ovd.ult { margin-top: 12px } .ulw { overflow-x: auto; margin-top: 6px } .ulw table { min-width: 1120px; table-layout: auto } .ulw th { position: static; padding: 0 8px; white-space: nowrap; font-size: 13px; font-weight: 600; color: var(--mute) } .ulw td { height: 34px } .ulw td b { font-weight: 650 }
+#tip.many { padding: 8px 12px; line-height: 1.6 } #tip.many div:first-child { opacity: .8 } #tip.many i { display: inline-block; width: 12px; height: 4px; border-radius: 2px; margin-right: 7px; vertical-align: middle }
+@container (max-width: 1000px) { .ulg { grid-template-columns: 1fr } .ots.four { grid-template-columns: repeat(2, 1fr) } }
+.ovc { container-type: inline-size } @container (max-width: 330px) { .ovc .chip { display: none } .hpl .lf { order: 1; flex: 1 0 100%; font-size: 12.5px } } .hpl { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 12px; margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--line); font-size: 13.5px } .hpt { display: inline-flex; align-items: center; gap: 5px; font-weight: 650; white-space: nowrap } .hpt svg.i { width: 16px; height: 16px }
+[data-h=ok] { --h: light-dark(#0b7350, #4ccf9f) } [data-h=warn] { --h: light-dark(#8f5300, #f2b24c) } [data-h=bad] { --h: var(--bad) } [data-h=none] { --h: var(--mute) } .hpt { color: var(--h) }
+.hpb { margin-top: 12px; padding: 11px 12px 12px; border: 1px solid var(--line); border-radius: 10px; font-size: 14px } .hpb[data-h=warn], .hpb[data-h=bad] { border-color: color-mix(in srgb, var(--h) 45%, var(--line)); background: color-mix(in srgb, var(--h) 7%, var(--panel)) } .hpb .row { gap: 12px } .hpb dl { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px 16px; margin: 10px 0 0 } .hpb dt { font-size: 12.5px; color: var(--mute) } .hpb dd { margin: 0; font-weight: 650; text-align: left } .hpb .md { grid-column: span 2; min-width: 0 } .hpb dd.hot { color: var(--h) }
+.sizer { flex: none; position: relative; z-index: 1; width: 9px; margin: 0 -5px 0 -4px; cursor: col-resize; touch-action: none; outline: 0 } .sizer::after { content: ""; position: absolute; inset: 0 3px; background: var(--accent); opacity: 0; transition: opacity .12s } .sizer:hover::after, .sizer.on::after, .sizer:focus-visible::after { opacity: 1 } #tsizer { margin: 0 -4px 0 -5px }
+.menu button:disabled { opacity: .45 } .menu button:disabled.hi { background: none }
+.dupw { flex-wrap: wrap; font-size: 13.5px } .dupw .seg button { flex: none; padding: 4px 12px }
+
+/* 초기화 창 */
+dialog.sub { width: min(560px, calc(100% - 64px)) } dialog.sub.warn { width: min(480px, calc(100% - 96px)) } dialog.sub.warn .odw { margin: 8px 0 0 }
+.rst > .row { gap: 20px; padding: 10px 0; border-top: 1px solid var(--line) } .rst b { font-size: 14px; font-weight: 650 } .rst .btn { flex: none }
+/* 저장소 분석의 조건 줄과 개요에서 누를 수 있는 항목 */
+.bar.ulb { align-items: flex-end; gap: 8px 14px; padding: 10px 12px } #cdd { width: 164px } #cdh { width: 172px } #cds { width: 112px } #cdk { width: 144px } .bar.ulb input[type=date] { width: 140px } .ulb :disabled { opacity: .5 } .cn { flex: 1; align-self: center; text-align: right; font-size: 13px }
+button.ot { font: inherit; color: inherit; text-align: left; border: 0; cursor: pointer } .ot > .row { display: flex } .ot .row svg { width: 14px; height: 14px; color: var(--mute) } .see { cursor: pointer } button.ot:hover, .ovt .see:hover td { background: color-mix(in srgb, var(--accent) 12%, var(--bg)) } .seg2 [data-see] { cursor: pointer }

@@ -1,0 +1,167 @@
+﻿Lisensi PolyForm Shield 1.0.0
+
+Terjemahan ini hanya untuk referensi. Hanya teks asli bahasa Inggris di bawah ini yang memiliki kekuatan hukum.
+
+Required Notice (pemberitahuan wajib): Copyright (c) 2026 SIK0121 by Jeff (https://github.com/SIK0121/my-files)
+Licensor Line of Business (lini bisnis pemberi lisensi): My Files, pengelola file untuk Windows (https://github.com/SIK0121/my-files)
+
+Lisensi ini berlaku untuk My Files. Komponen pihak ketiga yang disertakan dalam My Files tunduk pada lisensinya masing-masing.
+
+Persetujuan
+Untuk memperoleh lisensi apa pun berdasarkan ketentuan ini, Anda harus menyetujuinya sebagai kewajiban yang ketat sekaligus syarat bagi semua lisensi Anda.
+
+Lisensi Hak Cipta
+Pemberi lisensi memberi Anda lisensi hak cipta atas perangkat lunak untuk melakukan, demi tujuan apa pun yang diizinkan, segala hal yang tanpa lisensi ini akan melanggar hak cipta pemberi lisensi atas perangkat lunak. Namun, Anda hanya boleh mendistribusikan perangkat lunak sesuai dengan "Lisensi Distribusi" dan membuat perubahan atau karya baru berdasarkan perangkat lunak sesuai dengan "Lisensi Perubahan dan Karya Baru".
+
+Lisensi Distribusi
+Pemberi lisensi memberi Anda lisensi hak cipta tambahan untuk mendistribusikan salinan perangkat lunak. Lisensi distribusi ini mencakup pendistribusian perangkat lunak dengan perubahan dan karya baru yang diizinkan oleh "Lisensi Perubahan dan Karya Baru".
+
+Pemberitahuan
+Anda harus memastikan bahwa siapa pun yang menerima salinan bagian apa pun dari perangkat lunak dari Anda juga menerima salinan ketentuan ini atau URL-nya di atas, serta salinan setiap baris teks biasa yang diawali dengan "Required Notice:" yang disediakan pemberi lisensi bersama perangkat lunak. Contoh:
+Required Notice: Copyright Yoyodyne, Inc. (http://example.com)
+
+Lisensi Perubahan dan Karya Baru
+Pemberi lisensi memberi Anda lisensi hak cipta tambahan untuk membuat perubahan dan karya baru berdasarkan perangkat lunak demi tujuan apa pun yang diizinkan.
+
+Lisensi Paten
+Pemberi lisensi memberi Anda lisensi paten atas perangkat lunak yang mencakup klaim paten yang dapat dilisensikan, atau yang kemudian dapat dilisensikan, oleh pemberi lisensi dan yang akan Anda langgar dengan menggunakan perangkat lunak.
+
+Larangan Bersaing
+Semua tujuan diizinkan, kecuali menyediakan produk yang bersaing dengan perangkat lunak atau dengan produk apa pun yang disediakan pemberi lisensi atau afiliasinya menggunakan perangkat lunak.
+
+Persaingan
+Barang dan jasa tetap bersaing meskipun menyediakan fungsi melalui jenis antarmuka yang berbeda atau untuk platform teknis yang berbeda. Aplikasi dapat bersaing dengan layanan, pustaka dengan plugin, kerangka kerja dengan alat pengembangan, dan seterusnya, meskipun ditulis dalam bahasa pemrograman yang berbeda atau untuk arsitektur komputer yang berbeda. Barang dan jasa tetap bersaing meskipun disediakan secara gratis. Jika Anda memasarkan suatu produk sebagai pengganti praktis bagi perangkat lunak atau produk lain, produk itu pasti bersaing.
+
+Produk Baru
+Jika Anda menggunakan perangkat lunak untuk menyediakan produk yang tidak bersaing, tetapi pemberi lisensi atau afiliasinya membuat produk Anda menjadi bersaing dengan menyediakan versi baru perangkat lunak atau produk lain yang menggunakan perangkat lunak, Anda boleh terus menggunakan versi perangkat lunak yang tersedia sebelumnya berdasarkan ketentuan ini untuk menyediakan produk Anda yang bersaing, tetapi tidak boleh menggunakan versi yang lebih baru.
+
+Produk yang Dihentikan
+Anda boleh mulai menggunakan perangkat lunak untuk bersaing dengan produk atau layanan yang tidak lagi disediakan oleh pemberi lisensi atau afiliasinya, kecuali jika pemberi lisensi menyertakan bersama perangkat lunak sebuah baris teks biasa yang diawali dengan "Licensor Line of Business:" yang menyebutkan lini bisnis tersebut. Contoh:
+Licensor Line of Business: YoyodyneCMS Content Management System (http://example.com/cms)
+
+Penjualan Bisnis
+Jika pemberi lisensi atau afiliasinya menjual lini bisnis yang mengembangkan perangkat lunak atau yang menggunakan perangkat lunak untuk menyediakan produk, pembelinya juga dapat menegakkan "Larangan Bersaing" untuk produk tersebut.
+
+Penggunaan Wajar
+Anda mungkin memiliki hak "penggunaan wajar" (fair use) atas perangkat lunak berdasarkan hukum. Ketentuan ini tidak membatasi hak tersebut.
+
+Tidak Ada Hak Lain
+Ketentuan ini tidak mengizinkan Anda menyublisensikan atau mengalihkan lisensi Anda kepada siapa pun, dan tidak menghalangi pemberi lisensi memberikan lisensi kepada siapa pun. Ketentuan ini tidak menyiratkan lisensi lain apa pun.
+
+Pertahanan Paten
+Jika Anda menyatakan secara tertulis bahwa perangkat lunak melanggar atau turut menyebabkan pelanggaran paten apa pun, lisensi paten Anda atas perangkat lunak yang diberikan berdasarkan ketentuan ini segera berakhir. Jika perusahaan Anda menyatakan hal tersebut, lisensi paten Anda segera berakhir untuk pekerjaan atas nama perusahaan Anda.
+
+Pelanggaran
+Saat pertama kali Anda diberi tahu secara tertulis bahwa Anda telah melanggar ketentuan ini, atau melakukan sesuatu terhadap perangkat lunak yang tidak dicakup oleh lisensi Anda, lisensi Anda tetap dapat berlanjut jika dalam waktu 32 hari sejak menerima pemberitahuan Anda mematuhi ketentuan ini sepenuhnya dan mengambil langkah nyata untuk memperbaiki pelanggaran sebelumnya. Jika tidak, semua lisensi Anda segera berakhir.
+
+Tanpa Tanggung Jawab
+Sejauh diizinkan oleh hukum, perangkat lunak disediakan apa adanya, tanpa jaminan atau syarat apa pun, dan pemberi lisensi tidak bertanggung jawab kepada Anda atas kerugian apa pun yang timbul dari ketentuan ini atau dari penggunaan atau sifat perangkat lunak, berdasarkan jenis tuntutan hukum apa pun.
+
+Definisi
+"Pemberi lisensi" adalah individu atau badan yang menawarkan ketentuan ini, dan "perangkat lunak" adalah perangkat lunak yang disediakan pemberi lisensi berdasarkan ketentuan ini.
+"Produk" dapat berupa barang, jasa, atau gabungan keduanya.
+"Anda" adalah individu atau badan yang menyetujui ketentuan ini.
+"Perusahaan Anda" adalah badan hukum, usaha perseorangan, atau organisasi lain tempat Anda bekerja, beserta semua afiliasinya.
+"Afiliasi" adalah organisasi lain yang dikendalikan oleh, mengendalikan, atau berada di bawah kendali bersama dengan suatu organisasi.
+"Kendali" adalah kepemilikan atas sebagian besar aset suatu badan, atau kekuasaan untuk mengarahkan manajemen dan kebijakannya melalui hak suara, kontrak, atau cara lain. Kendali dapat bersifat langsung atau tidak langsung.
+"Lisensi Anda" adalah semua lisensi atas perangkat lunak yang diberikan kepada Anda berdasarkan ketentuan ini.
+"Penggunaan" adalah segala hal yang Anda lakukan terhadap perangkat lunak yang memerlukan salah satu lisensi Anda.
+
+----------------------------------------
+Teks asli bahasa Inggris
+
+Required Notice: Copyright (c) 2026 SIK0121 by Jeff (https://github.com/SIK0121/my-files)
+
+Licensor Line of Business: My Files, a file manager for Windows (https://github.com/SIK0121/my-files)
+
+This license applies to My Files itself. Third-party components included in My Files are covered by their own licenses, listed in app/ui/licenses.json and in the About window.
+
+PolyForm Shield License 1.0.0
+
+https://polyformproject.org/licenses/shield/1.0.0
+
+Acceptance
+
+In order to get any license under these terms, you must agree to them as both strict obligations and conditions to all your licenses.
+
+Copyright License
+
+The licensor grants you a copyright license for the software to do everything you might do with the software that would otherwise infringe the licensor's copyright in it for any permitted purpose.  However, you may only distribute the software according to Distribution License and make changes or new works based on the software according to Changes and New Works License.
+
+Distribution License
+
+The licensor grants you an additional copyright license to distribute copies of the software.  Your license to distribute covers distributing the software with changes and new works permitted by Changes and New Works License.
+
+Notices
+
+You must ensure that anyone who gets a copy of any part of the software from you also gets a copy of these terms or the URL for them above, as well as copies of any plain-text lines beginning with Required Notice: that the licensor provided with the software.  For example:
+
+Required Notice: Copyright Yoyodyne, Inc. (http://example.com)
+
+Changes and New Works License
+
+The licensor grants you an additional copyright license to make changes and new works based on the software for any permitted purpose.
+
+Patent License
+
+The licensor grants you a patent license for the software that covers patent claims the licensor can license, or becomes able to license, that you would infringe by using the software.
+
+Noncompete
+
+Any purpose is a permitted purpose, except for providing any product that competes with the software or any product the licensor or any of its affiliates provides using the software.
+
+Competition
+
+Goods and services compete even when they provide functionality through different kinds of interfaces or for different technical platforms.  Applications can compete with services, libraries with plugins, frameworks with development tools, and so on, even if they're written in different programming languages or for different computer architectures.  Goods and services compete even when provided free of charge.  If you market a product as a practical substitute for the software or another product, it definitely competes.
+
+New Products
+
+If you are using the software to provide a product that does not compete, but the licensor or any of its affiliates brings your product into competition by providing a new version of the software or another product using the software, you may continue using versions of the software available under these terms beforehand to provide your competing product, but not any later versions.
+
+Discontinued Products
+
+You may begin using the software to compete with a product or service that the licensor or any of its affiliates has stopped providing, unless the licensor includes a plain-text line beginning with Licensor Line of Business: with the software that mentions that line of business.  For example:
+
+Licensor Line of Business: YoyodyneCMS Content Management System (http://example.com/cms)
+
+Sales of Business
+
+If the licensor or any of its affiliates sells a line of business developing the software or using the software to provide a product, the buyer can also enforce Noncompete for that product.
+
+Fair Use
+
+You may have "fair use" rights for the software under the law. These terms do not limit them.
+
+No Other Rights
+
+These terms do not allow you to sublicense or transfer any of your licenses to anyone else, or prevent the licensor from granting licenses to anyone else.  These terms do not imply any other licenses.
+
+Patent Defense
+
+If you make any written claim that the software infringes or contributes to infringement of any patent, your patent license for the software granted under these terms ends immediately. If your company makes such a claim, your patent license ends immediately for work on behalf of your company.
+
+Violations
+
+The first time you are notified in writing that you have violated any of these terms, or done anything with the software not covered by your licenses, your licenses can nonetheless continue if you come into full compliance with these terms, and take practical steps to correct past violations, within 32 days of receiving notice.  Otherwise, all your licenses end immediately.
+
+No Liability
+
+As far as the law allows, the software comes as is, without any warranty or condition, and the licensor will not be liable to you for any damages arising out of these terms or the use or nature of the software, under any kind of legal claim.
+
+Definitions
+
+The licensor is the individual or entity offering these terms, and the software is the software the licensor makes available under these terms.
+
+A product can be a good or service, or a combination of them.
+
+You refers to the individual or entity agreeing to these terms.
+
+Your company is any legal entity, sole proprietorship, or other kind of organization that you work for, plus all its affiliates.
+
+Affiliates means the other organizations than an organization has control over, is under the control of, or is under common control with.
+
+Control means ownership of substantially all the assets of an entity, or the power to direct its management and policies by vote, contract, or otherwise.  Control can be direct or indirect.
+
+Your licenses are all the licenses granted to you for the software under these terms.
+
+Use means anything you do with the software requiring one of your licenses.

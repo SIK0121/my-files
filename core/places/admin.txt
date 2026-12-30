@@ -1,0 +1,3990 @@
+AD	Andorra la Vella	안도라 라 벨라	アンドラ・ラ・ベリャ
+AD	La Massana	라마사나	ラ・マサナ教区
+AD	Canillo	카닐료	カニーリョ教区
+AD	Encamp	엥캄	アンカム教区
+AD	Escaldes-Engordany	에스칼데스엥고르다뉴	エスカルデス＝エンゴルダニ教区
+AD	Sant Julià de Lòria	산줄리아데로리아	サン・ジュリア・デ・ロリア教区		San Julián de Loria
+AE	Emirate of Ras Al Khaimah	라스알카이마 토후국	ラアス・アル＝ハイマ		Ras al-Jaima	Ras al-Khaimah
+AE	Emirate of Umm Al Quwain	움알쿠와인 토후국	ウンム・アル＝カイワイン		Umm al-Qaywayn	Umm al-Qaiwain
+AE	Emirate of Fujairah	푸자이라 토후국	フジャイラ		Fuyaira	Fujairah
+AE	Emirate of Ajman	아지만 토후국	アジュマーン		Ajman	Ajman
+AE	Emirate of Sharjah	샤르자 토후국	シャールジャ		Sharjah	Sharjah
+AE	Emirate of Abu Dhabi	아부다비 토후국	アブダビ		Abu Dabi	Abu Dhabi Emirate
+AE	Emirate of Dubai	두바이 토후국	ドバイ首長国		Dubái	Keamiran Dubai
+AF	Badghis	바드기스	バードギース州
+AF	Herat	헤라트	ヘラート州
+AF	Bamyan	바미안	バーミヤーン州		Bamiyán	Bamiyan
+AF	Balkh	발흐	バルフ州		Balj
+AF	Faryab	파르야브	ファーリヤーブ州
+AF	Jowzjan	주즈잔	ジューズジャーン州
+AF	Ghōr	구르	ゴール州
+AF	Sar-e Pol	사르이폴	サーレポル州		Sar-e Pul
+AF	Farah	파라	ファラー州
+AF	Helmand	헬만드	ヘルマンド州
+AF	Nimruz	님루즈	ニームルーズ州
+AF	Urozgan	우루즈간	ウルーズガーン州			Oruzgan
+AF	Urozgan	우루즈간	ウルーズガーン州			Oruzgan
+AF	Kandahar	칸다하르	カンダハール州
+AF	Zabul	자불	ザーブル州
+AF	Ghazni	가즈니	ガズニー州		Gazni
+AF	Khost	호스트	ホースト州		Jost
+AF	Paktika	팍티카	パクティーカー州
+AF	Badakhshan	바다흐샨	バダフシャーン州		Badajshán
+AF	Nuristan	누리스탄	ヌーリスターン州			Nurestan
+AF	Kunar	쿠나르	クナル州
+AF	Kunduz	쿤두즈	クンドゥーズ州			Kondoz
+AF	Nangarhar	낭가르하르	ナンガルハール州
+AF	Takhar	타하르	タハール州
+AF	Baghlan	바글란	バグラーン州
+AF	Kabul	카불	カーブル州
+AF	Kapisa	카피사	カーピーサー州
+AF	Parwan	파르반	パルヴァーン州
+AF	Laghman	라그만	ラグマーン州
+AF	Logar	로가르	ローガル州		Lawgar
+AF	Parwan	파르반	パルヴァーン州
+AF	Samangan	사망간	サマンガーン州
+AF	Maidan Wardak	바르다크	ヴァルダク州		Vardak
+AF	Paktia	팍티야	パクティヤー州
+AG	Barbuda	바부다섬	バーブーダ島
+AG	Saint George	세인트조지구	セント・ジョージ教区		Parroquia de Saint George	Paroki Saint George
+AG	Saint Philip	세인트필립구	サンフィリップ教区		Parroquia de Saint Philip	Paroki Saint Philip
+AG	Saint Paul	세인트폴구	セント・ポール教区		Parroquia de Saint Paul	Paroki Saint Paul
+AG	Saint Mary	세인트메리구	セント・メアリー教区		Parroquia de Saint Mary	Paroki Saint Mary
+AG	Saint John	세인트존구	セント・ジョン教区		Parroquia de Saint John	Paroki Saint John
+AI
+AI	Blowing Point	블로잉 포인트	ブローイング・ポイント
+AI	Sandy Hill Bay	샌디 힐	サンディ・ヒル		Sandy Hill	Sandy Hill
+AI	Stoney Ground	스토니 그라운드	ストーニー・グラウンド
+AI	The Farrington	더 패링턴	ザ・ファーリントン
+AI	The Quarter	더 콰터	ザ・クォーター
+AI	West End	웨스트 엔드	ウエスト・エンド
+AL	Durrës	두러스	ドゥラス州
+AL	Fier	피에르	フィエル州
+AL	Shkodër	슈코더르	シュコドラ州
+AL	Kukës	쿠커스	クケス州
+AL	Vlorë	블로러	ヴロラ州
+AL	Korçë	코르처	コルチャ州
+AL	Berat	베라트	ベラト州
+AL	Elbasan	엘바산	エルバサン州
+AL	Gjirokastër	지로카스터르	ジロカストラ州
+AL	Dibër	디버르	ディブラ州
+AL	Lezhë	레저	レジャ州
+AL	Tirana	티라나	ティラナ州			Tiranë
+AM	Aragatsotn	아라가초튼	アラガツォトゥン地方
+AM	Armavir	아르마비르	アルマヴィル地方
+AM	Shirak	시라크	シラク地方
+AM	Tavush	타부시	タヴシュ地方
+AM	Ararat	아라라트	アララト地方
+AM	Gegharkunik	게가르쿠니크	ゲガルクニク地方		Geghark'unik'
+AM	Kotayk	코타이크	コタイク地方		Kotayk'
+AM	Lori	로리	ロリ地方		Lorri
+AM	Yerevan	예레반	エレバン		Ereván
+AM	Syunik	슈니크	シュニク地方		Syunik'
+AM	Vayots Dzor	바요츠조르	ヴァヨツ・ゾル地方		Vayots' Dzor
+AO	Lunda Norte	룬다노르트	ルンダ・ノルテ州
+AO	Lunda Sul	룬다술	ルンダ・スル州
+AO	Malanje	말란즈	マランジェ州
+AO	Bengo	벵구	ベンゴ州
+AO	Cuanza Norte	쿠안자노르트	クアンザ・ノルテ州
+AO	Cuanza Sul	쿠안자술	クアンザ・スル州		Cuanza Sur
+AO	Luanda	루안다	ルアンダ州
+AO	Uíge	우이즈	ウイジェ州		Uige
+AO	Zaire	자이르	ザイーレ州
+AO	Cabinda	카빈다	カビンダ
+AO	Bié	비에	ビエ州
+AO	Benguela	벵겔라	ベンゲラ州
+AO	Cuando Cubango	쿠안두쿠방구	クアンド・クバンゴ州
+AO	Cunene	쿠네느	クネネ州
+AO	Huambo	우암부	ウアンボ州
+AO	Huíla	우일라	ウイラ州		Huila
+AO	Moxico	모시쿠	モシコ州
+AO	Namibe	나미브	ナミベ州
+AR	Santa Cruz	산타크루스	サンタクルス州
+AR	Tierra del Fuego	티에라델푸에고	ティエラ・デル・フエゴ州
+AR	San Juan	산후안	サンフアン州
+AR	Chubut	추부트	チュブ州
+AR	Mendoza	멘도사	メンドーサ州
+AR	Neuquén	네우켄	ネウケン州
+AR	Buenos Aires	부에노스아이레스	ブエノスアイレス州
+AR	La Pampa	라팜파	ラ・パンパ州
+AR	Río Negro	리오네그로	リオネグロ州
+AR	San Luis	산루이스	サンルイス州
+AR	Córdoba	코르도바	コルドバ州
+AR	Catamarca	카타마르카	カタマルカ州
+AR	Jujuy	후후이	フフイ州
+AR	La Rioja	라리오하	ラ・リオハ州
+AR	Salta	살타	サルタ州
+AR	Santiago del Estero	산티아고델에스테로	サンティアゴ・デル・エステロ州
+AR	Tucumán	투쿠만	トゥクマン州
+AR	Chaco	차코	チャコ州
+AR	Formosa	포르모사	フォルモサ州
+AR	Corrientes	코리엔테스	コリエンテス州
+AR	Entre Ríos	엔트레리오스	エントレ・リオス州
+AR	Santa Fe	산타페	サンタフェ州
+AR	Misiones	미시오네스	ミシオネス州
+AR	Buenos Aires	부에노스아이레스	ブエノスアイレス
+AS
+AS	Eastern District	이스턴	イースタン		Oriental	Eastern
+AS	Manu'a Islands	마누스	マヌーズ		Manu's	Manus
+AS	Western District	웨스턴	ウェスタン		Occidente	Western
+AT	Vorarlberg	포어아를베르크	フォアアールベルク州
+AT	Burgenland	부르겐란트	ブルゲンラント州
+AT	Styria	슈타이어마르크	シュタイアーマルク州		Estiria	Stiria
+AT	Carinthia	케른텐	ケルンテン州		Carintia	Kärnten
+AT	Upper Austria	오버외스터라이히	オーバーエスターライヒ州		Alta Austria	Austria Hulu
+AT	Salzburg	잘츠부르크	ザルツブルク州		Salzburgo
+AT	Tyrol	티롤	チロル州		Tirol	Tirol
+AT	Lower Austria	니더외스터라이히	ニーダーエスターライヒ州		Baja Austria	Austria Hilir
+AT	Vienna	빈	ウィーン		Viena	Wina
+AU	Northern Territory	노던 준	ノーザンテリトリー		Territorio del Norte	Wilayah Utara
+AU	Western Australia	웨스턴오스트레일리아	西オーストラリア州		Australia Occidental	Australia Barat
+AU	Australian Capital Territory	오스트레일리아 수도 준	オーストラリア首都特別地域		Territorio de la Capital Australiana	Wilayah Ibu Kota Australia
+AU	New South Wales	뉴사우스웨일스	ニューサウスウェールズ州		Nueva Gales del Sur
+AU	South Australia	사우스오스트레일리아	南オーストラリア州		Australia Meridional	Australia Selatan
+AU	Victoria	빅토리아	ビクトリア州
+AU	Queensland	퀸즐랜드	クイーンズランド州
+AU	Tasmania	태즈메이니아	タスマニア州
+AW	Aruba	아루바	アルバ
+AX	Jomala	조말라	ヨマラ
+AX	Mariehamn	마리에함	マリエハムン
+AZ
+AZ	Agstafa	아흐스타파구	アグスタファ県
+AZ	Dashkasan	다슈케센구	ダシュキャサン県
+AZ	Gadabay	게데베이구	ガダバイ県
+AZ	Ganja	간자	ギャンジャ
+AZ	Goygol	괴이괼구	ギョイギョル県		Göygöl	Khanlar
+AZ	Goranboy	고란보이구	ゴランボイ県
+AZ	Kalbajar	켈베제르구	カルバジャル県
+AZ	Qazax	가자흐 구	ガザフ県			Qazakh
+AZ	Shamkir	솀키르 구	シャムキル県
+AZ	Samukh	사무흐 구	サムフ県		Samux
+AZ	Tovuz	토부스 구	トヴズ県
+AZ	Yevlakh	예블라흐 구	イェヴラフ県		Yevlax
+AZ	Baku	바쿠	バクー		Bakú
+AZ	Absheron	압셰론구	アブシェロン県
+AZ	Agdam	아그담구	アグダム県
+AZ	Agdash	아그다슈구	アグダシュ県
+AZ	Agsu	아흐수 구	アグス県
+AZ	Hajigabul	하즈가불구	ハジュガブル県
+AZ	Barda	베르데 구	バルダ県
+AZ	Beylagan	베일레간구	ベイラガン県
+AZ	Bilasuvar	빌레수바르구	ビラスヴァル県
+AZ	Jalilabad	젤릴라바트구	ジャリラバド県
+AZ	Shabran	샤브란 구	ダヴァヒ県			Davachi
+AZ	Fuzuli	퓌줄리구	フュズリ県		Füzuli	Fizuli
+AZ	Goychay	괴이차이구	ギョイチャイ県		Göyçay
+AZ	Imishli	이미슐리 구	イミシュリ県
+AZ	Ismayilli	이스마이을르 구	イスマイル県			Ismailli
+AZ	Kurdamir	퀴르데미르구	キュルダミル県
+AZ	Masally	마살르 구	マサッル県
+AZ	Lerik	레리크 구	レリク県
+AZ	Neftchala	네프찰라 구	ネフトチャラ県		Neftçala
+AZ	Gobustan	고부스탄 구	ゴブスタン県		Qobustan	Qobustan
+AZ	Siyazan	시예젠 구	シアザン県			Siazan
+AZ	Saatly	사틀르 구	サアトル
+AZ	Sabirabad	사비라바트 구	サビラバド県
+AZ	Salyan	살리안 구	サルヤン県
+AZ	Shamakhi	샤마흐 구	シャマフ県
+AZ	Sumqayit	숨가이트	スムガイト
+AZ	Khizi	흐즈 구	ヒジ県
+AZ	Yardimli	야르듬르 구	ヤルディムリ県			Yardymli
+AZ	Zardab	제르다프 구	ザルダブ県
+AZ	Aghjabadi	아그자베디구	アグジャバディ県			Agjabadi
+AZ	Balakan	발라켄구	バラキャン県
+AZ	Qabala	게벨레 구	ガバラ県
+AZ	Oghuz	오구스 구	オグズ県			Oguz
+AZ	Qakh	가흐 구	ガフ県		Qax
+AZ	Quba	구바 구	クバ県
+AZ	Khachmaz	하치마스 구	ハヒマズ県		Xaçmaz
+AZ	Zaqatala	자가탈라 구	ザガタラ県
+AZ	Khojavend	호자벤트 구	ホジャヴェンド県
+AZ	Qubadli	구바들르 구	グバドリ県
+AZ	Susa	슈샤	シュシャ		Shusha	Shusha
+AZ	Tartar	테르테르 구	タルタル県
+AZ	Khojali	호잘르 구	ホジャリ県
+AZ	Zangilan	젠길란구	ザンギラン県
+AZ	Ordubad	오르두바트 구	オルドゥバド県
+AZ	Sharur	셰루르구	シャルル県
+AZ	Babek	바베크구	バベク県
+AZ	Nakhchivan	나히체반	ナヒチェヴァン		Najicheván	Kota Nakhchivan
+AZ	Naftalan	나프탈란	ナフタラン
+AZ	Lankaran	랜캐란	ランカラン
+AZ	Şirvan	시르반	シルヴァン		Shirvan	Shirvan
+AZ	Shaki	섀키	シャキ
+AZ	Shusha	슈샤 구	シュシャ県
+AZ	Yevlakh	예블라흐	イェヴラフ		Yevlax
+AZ	Kangarli	켄겔리구	キャンギャルリ県
+BA	Livno	웨스트 보스니아	西ボスニア		Bosnia Occidental	Bosnia Barat
+BA	Una-Sana Canton	우나사나	ウナ＝サナ県		Una-Sana	Kanton Una-Sana
+BA	Central Bosnia Canton	중앙보스니아	中央ボスニア県		Bosnia Central	Kanton Bosnia Tengah
+BA	West Herzegovina Canton	서부 헤르체고비나	西ヘルツェゴビナ県		Herzegovina Occidental	Kanton Herzegovina Barat
+BA	Herzegovina-Neretva Canton	헤르체고비나네레트바	ヘルツェゴビナ＝ネレトヴァ県		Herzegovina-Neretva	Kanton Herzegovina-Neretva
+BA	Tuzla Canton	투즐라	トゥズラ県		Tuzla	Kanton Tuzla
+BA	Zenica-Doboj Canton	제니차도보이	ゼニツァ＝ドボイ県		Zenica-Doboj	Kanton Zenica-Doboj
+BA	Sarajevo Canton	사라예보	サラエヴォ県		Sarajevo	Kanton Sarajevo
+BA	Bosnian Podrinje Canton	보스니아포드리네	ボスニア＝ポドリニェ県		Podrinje Bosnio	Kanton Podrinje Bosnia
+BA	Posavina Canton	포사비나	ポサヴィナ県		Posavina	Kanton Posavina
+BA	Doboj	도보이	ドボイ
+BA	Banja Luka	반자루카	バニャ・ルカ		Bania Luka
+BA	Bijeljina	비젤지나	ビイェリナ
+BA	Vlasenica	블라세니카	ヴラセニツァ
+BA	Sarajevo-Romanija	사라예보-루마니아	サラエヴォ・ロマニヤ			Sarajevo-romanija
+BA	Foča	포차	フォーチャ
+BA	Trebinje	트레비네	トレビニェ
+BB
+BB	Christ Church	크라이스트처치구	クライスト・チャーチ		Parroquia de Christ Church
+BB	Saint Andrew	세인트앤드루구	セント・アンドリュー
+BB	Saint James	세인트제임스구	セント・ジェームズ		Parroquia de Saint James
+BB	Saint John	세인트존구	セント・ジョン		Parroquia de Saint John
+BB	Saint Lucy	세인트루시구	セント・ルーシー		Parroquia de Saint Lucy
+BB	Saint Michael	세인트마이클구	セント・マイケル		Parroquia de Saint Michael
+BB	Saint Peter	세인트피터구	セント・ペーター		Parroquia de Saint Peter
+BB	Saint Thomas	세인트토머스구	セント・トーマス		Parroquia de Saint Thomas
+BD	Dhaka	다카	ダッカ管区		Daca	Divisi Dhaka
+BD	Khulna	쿨나구	クルナ県
+BD	Barisal	바리살	バリサル管区
+BD	Chattogram	치타공	チッタゴン管区		Chittagong	Divisi Chittagong
+BD	Sylhet	실렛	シレット管区			Divisi Sylhet
+BD	Rajshahi	라지샤히구	ラジシャヒ県
+BD	Rangpur	랑푸르구	ロンプール県
+BE	Hainaut	에노	エノー州		Henao
+BE	Limburg	림뷔르흐	リンブルフ州		Limburgo
+BE	Brussels Capital	브뤼셀	ブリュッセル首都圏地域		Bruselas-Capital	Daerah Ibu Kota Brussel
+BE	Flemish Brabant	플람스브라반트	フラームス＝ブラバント州		Brabante Flamenco
+BE	Namur	나뮈르	ナミュール州
+BE	Luxembourg	룩셈부르크 구	ルクセンブルク広域行政区		Luxemburgo	Luksemburg
+BE	East Flanders	오스트플란데런	オースト＝フランデレン州		Flandes Oriental	Flandria Timur
+BE	West Flanders	베스트플란데런	ウェスト＝フランデレン州		Flandes Occidental	Flandria Barat
+BE	Antwerp	안트베르펜	アントウェルペン州		Amberes	Antwerpen
+BE	Liège	리에주	リエージュ州		Lieja
+BE	Walloon Brabant	브라방왈롱	ブラバン・ワロン州		Brabante Valón	Brabant Walonia
+BF	Kompienga	콤피엥가 현	コンピエンガ県
+BF	Gourma	구르마 현	グルマ県
+BF	Houet	우에 현	ウエ県
+BF	Kénédougou	케네두구 현	ケネドゥグ県
+BF	Banwa	반와 현	バンワ県
+BF	Kossi	코시 현	コッシ県
+BF	Balé	발레 현	バレ県
+BF	Mouhoun	무운 현	ムフン県
+BF	Oudalan	우달란 현	ウダラン県
+BF	Soum	숨 현	スム県
+BF	Nayala	나얄라 현	ナヤラ県
+BF	Sourou	수루 현	スル県
+BF	Bam	밤 현	バム県
+BF	Boulkiemdé	불키엠데 현	ブルキアンデ県
+BF	Kourwéogo	쿠르웨오고 현	クルウェゴ県
+BF	Bazèga	바제가 현	バゼガ県		Bazéga
+BF	Kadiogo	카디오고 현	カディオゴ県
+BF	Oubritenga	우브리텡가 현	ウブリテンガ県
+BF	Passoré	파소레 현	パッソレ県
+BF	Zondoma	존도마 현	ゾンドマ県
+BF	Sanguié	상기에 현	サンギエ県
+BF	Sissili	시실리 현	シッシリ県
+BF	Ziro	지로 현	ジロ県
+BF	Loroum	로룸 현	ロルム県
+BF	Yatenga	야텡가 현	ヤテンガ県
+BF	Namentenga	나멘텡가 현	ナメテンガ県
+BF	Sanmatenga	산마텡가 현	サンマテンガ県
+BF	Boulgou	불구 현	ブルグ県
+BF	Koulpélogo	쿨펠로고 현	クルペロゴ県
+BF	Ganzourgou	간주르구 현	ガンズル県
+BF	Kouritenga	쿠리텡가 현	クリテンガ県
+BF	Nahouri	나우리 현	ナウリ県
+BF	Zoundwéogo	준드웨오고 현	ズンドウェオゴ県
+BF	Bougouriba	부구리바 현	ブグリバ県
+BF	Ioba	이오바 현	イオバ県
+BF	Tuy	투이 현	トゥイ県
+BF	Léraba	레라바 현	レラバ県
+BF	Comoé	코모에 현	コモエ県
+BF	Poni	포니 현	ポニ県
+BF	Gnagna	냐냐현	グナグナ州
+BF	Komondjari	코몽자리 현	コモンジャリ県
+BF	Séno	세노 현	セノ県
+BF	Yagha	야가 현	ヤガ県
+BF	Tapoa	타포아 현	タポア県
+BF	Noumbiel	눔비엘 현	ヌンビエル県
+BG	Sliven	슬리벤	スリヴェン州
+BG	Haskovo	하스코보	ハスコヴォ州
+BG	Stara Zagora	스타라자고라	スタラ・ザゴラ州
+BG	Pazardzhik	파자르지크	パザルジク州
+BG	Plovdiv	플로브디프	プロヴディフ州
+BG	Smolyan	스몰랸	スモリャン州
+BG	Kardzhali	커르잘리	クルジャリ州
+BG	Sofia	소피아시	ソフィア市州		Sofía-Ciudad	Grad Sofiya
+BG	Sofia	소피아	ソフィア州		Sofía
+BG	Pernik	페르니크	ペルニク州
+BG	Gabrovo	가브로보	ガブロヴォ州
+BG	Lovech	로베치	ロヴェチ州			Lovetch
+BG	Pleven	플레벤	プレヴェン州
+BG	Veliko Tarnovo	벨리코터르노보	ヴェリコ・タルノヴォ州
+BG	Montana	몬타나	モンタナ州
+BG	Vratsa	브라차	ヴラツァ州
+BG	Kyustendil	큐스텐딜	キュステンディル州
+BG	Vidin	비딘	ヴィディン州
+BG	Burgas	부르가스	ブルガス州
+BG	Yambol	얌볼	ヤンボル州
+BG	Razgrad	라즈그라드	ラズグラト州
+BG	Targovishte	터르고비슈테	トゥルゴヴィシテ州
+BG	Shumen	슈멘	シュメン州
+BG	Dobrich	도브리치	ドブリチ州
+BG	Varna	바르나	ヴァルナ州
+BG	Silistra	실리스트라	シリストラ州
+BG	Ruse	루세	ルセ州
+BG	Blagoevgrad	블라고에브그라드	ブラゴエヴグラト州
+BH	Northern	북부	北部県		Norte	Utara
+BH	Central	중부	中部県			Tengah
+BH	Capital	수도	首都県			Ibu Kota
+BH	Muharraq	무하라크	ムハッラク県			Al Muharraq
+BI	Cankuzo	캉쿠조	カンクゾ県
+BI	Karuzi	카루지	カルジ県
+BI	Rutana	루타나	ルタナ県
+BI	Ruyigi	루이기	ルイギ県
+BI	Bubanza	부반자	ブバンザ県
+BI	Bururi	부루리	ブルリ県
+BI	Cibitoke	치비토케	チビトケ県
+BI	Gitega	기테가	ギテガ県
+BI	Kayanza	카얀자	カヤンザ県
+BI	Makamba	마캄바	マカンバ県
+BI	Ngozi	응고지	ンゴジ県
+BI	Kirundo	키룬도	キルンド県
+BI	Muyinga	무잉가	ムインガ県
+BI	Bujumbura Mairie	부줌부라 도시	ブジュンブラ・メリー県		Buyumbura Mairie
+BI	Muramvya	무람비야	ムランヴィヤ県
+BI	Bujumbura Rural	부줌부라 교외	ブジュンブラ近郊県		Buyumbura Rural
+BJ	Borgou	보르구	ボルグー県			Departemen Borgou
+BJ	Alibori	알리보리	アリボリ県			Departemen Alibori
+BJ	Collines	콜린	コリネス県			Departemen Collines
+BJ	Atlantique	아틀랑티크	アトランティック県			Departemen Atlantique
+BJ	Littoral	리토랄	リトラル県			Departemen Littoral
+BJ	Kouffo	쿠포	クッフォ県			Departemen Kouffo
+BJ	Ouémé	우에메	ウェメ県			Departemen Ouémé
+BJ	Zou	주	ズー県			Departemen Zou
+BJ	Plateau	플라토	プラトー県			Departemen Plateau
+BJ	Mono	모노	モノ県			Departemen Mono
+BJ	Atakora	아타코라	アタコラ県			Departemen Atakora
+BJ	Donga	동가	ドンガ県			Departemen Donga
+BL	Saint Barthélemy	생바르텔레미	サン・バルテルミー島		San Bartolomé	Saint-Barthélemy
+BM	Devonshire	데본셔	デヴォン州		Devon
+BM	Hamilton	해밀턴	ハミルトン
+BM	Paget Parish	파젯	パジェット		Paget	Paget
+BM	Pembroke Parish	펨브로크	ペンブローク		Pembroke	Pembroke
+BM	Saint George	세인트 조지스	セント・ジョージズ		San Jorge	Saint George's
+BM	Sandys Parish	샌디스	サンズ		Sandys	Sandys
+BM	Smith's Parish	스미스	スミスズ		Smith's	Smith's
+BM	Southampton	사우샘프턴	サウサンプトン
+BM	Warwick	워윅	ワーウィック
+BN	Belait	블라잇구	ブライト地区			Daerah Belait
+BN	Brunei-Muara	브루네이무아라구	ブルネイ・ムアラ地区		Brunei y Muara	Daerah Brunei-Muara
+BN	Temburong	틈부롱구	テンブロン地区			Daerah Temburong
+BN	Tutong	투통구	ツトン地区			Daerah Tutong
+BO	Cochabamba	코차밤바	コチャバンバ県			Departemen Cochabamba
+BO	Chuquisaca	추키사카	チュキサカ県			Departemen Chuquisaca
+BO	Beni	베니	ベニ県			Departemen Beni
+BO	La Paz	라파스	ラパス県			Departemen La Paz
+BO	Oruro	오루로	オルロ県			Departemen Oruro
+BO	Pando	판도	パンド県			Departemen Pando
+BO	Potosí	포토시	ポトシ県			Departemen Potosí
+BO	Santa Cruz	산타크루스	サンタクルス県			Departemen Santa Cruz
+BO	Tarija	타리하	タリハ県			Departemen Tarija
+BQ
+BR	Goiás	고이아스	ゴイアス州
+BR	São Paulo	상파울루	サンパウロ州		Estado de São Paulo
+BR	Pernambuco	페르남부쿠	ペルナンブーコ州
+BR	Acre	아크리	アクレ州		Estado de Acre
+BR	Amazonas	아마조나스	アマゾナス州
+BR	Maranhão	마라냥	マラニョン州
+BR	Pará	파라	パラー州
+BR	Rondônia	혼도니아	ロンドニア州
+BR	Tocantins	토칸칭스	トカンティンス州
+BR	Federal	연방구	ブラジリア連邦直轄区			Federal Brasil
+BR	Mato Grosso do Sul	마투그로수두술	マットグロッソ・ド・スル州
+BR	Minas Gerais	미나스제라이스	ミナスジェライス州
+BR	Mato Grosso	마투그로수	マットグロッソ州
+BR	Rio Grande do Sul	히우그란지두술	リオグランデ・ド・スル州		Río Grande del Sur
+BR	Paraná	파라나	パラナ州
+BR	Santa Catarina	산타카타리나	サンタカタリーナ州
+BR	Ceará	세아라	セアラー州
+BR	Piauí	피아우이	ピアウイ州
+BR	Alagoas	알라고아스	アラゴアス州
+BR	Bahia	바이아	バイーア州		Bahía
+BR	Espírito Santo	이스피리투산투	エスピリトサント州
+BR	Paraíba	파라이바	パライバ州
+BR	Rio de Janeiro	리우데자네이루	リオデジャネイロ州		Estado de Río de Janeiro
+BR	Rio Grande do Norte	히우그란지두노르치	リオグランデ・ド・ノルテ州		Río Grande del Norte
+BR	Sergipe	세르지피	セルジペ州
+BR	Roraima	호라이마	ロライマ州
+BR	Amapá	아마파	アマパー州
+BS
+BS	New Providence	뉴프로비던스섬	ニュープロビデンス島		Nueva Providencia
+BS	West Grand Bahama	웨스트그랜드바하마	ウェスト・グランド・バハマ			Grand Bahama Barat
+BS	East Grand Bahama	이스트그랜드바하마	イースト・グランド・バハマ			Grand Bahama Timur
+BS	Moore's Island	무어스아일랜드	モーレイズ島		Isla de Moore	Pulau Moore's
+BS	North Andros	노스안드로스	ノース・アンドロス		Andros Norte
+BS	Black Point	블랙포인트	ブラック・ポイント
+BS	Harbour Island	하버섬	ハーバー島		Isla Harbour	Pulau Harbour
+BS	Cat Island	캣섬	キャット島		Isla Cat	Pulau Cat
+BS	Long Island	롱섬	ロング島		Isla Larga
+BS	Ragged Island	래기드섬	ラグド島		Isla Ragged	Pulau Ragged
+BS	Crooked Island	크루커드섬	クルックド島		Isla de Crooked	Pulau Crooked
+BS	Mayaguana	마야구아나	マヤグアナ
+BS	Inagua	이나과섬	イナグア島
+BT
+BT	Chukha	추카 현	チュカ県
+BT	Dagana	다가나 현	ダガナ県
+BT	Haa	하 현	ハ県
+BT	Paro	파로 현	パロ県
+BT	Gasa	가사 현	ガサ県
+BT	Samtse	삼체 현	サムツェ県
+BT	Thimphu	팀부 현	ティンプー県		Timbu
+BT	Punakha	푸나카 현	プナカ県
+BT	Bumthang	붐탕 현	ブムタン県
+BT	Tsirang	치랑 현	チラン県
+BT	Geylegphug	게일레그푸그	ゲレフ
+BT	Lhuntse	룬체 현	ルンツェ県
+BT	Trashiyangtse	트라시양체 현	タシ・ヤンツェ県		Trashiyangste
+BT	Zhemgang	젬강 현	シェムガン県
+BT	Trongsa	트롱사 현	トンサ県
+BT	Wangdue Phodrang	왕두에포드랑 현	ワンデュ・ポダン県
+BT	Mongar	몽가르 현	モンガル県
+BT	Pemagatshel	페마가첼 현	ペマガツェル県
+BT	Trashigang	트라시강 현	タシガン県
+BW	Ghanzi	간지 구	ハンツィ地区
+BW	Kgalagadi	크갈라가디 구	カラハリ地区
+BW	North-West	북서부 구	ノースウェスト地区		Noroeste	Barat Laut
+BW	Central	중부 구	セントラル地区
+BW	Kgatleng	크가틀렝 구	カトレン地区
+BW	Kweneng	퀘넹 구	クウェネン地区
+BW	South-East	남동부 구	サウスイースト地区		Sudeste	Tenggara
+BW	Southern	남부 구	サザン地区		Sur	Selatan
+BW	North-East	북동부 구	ノースイースト地区		Noreste	Timur Laut
+BW	Gaborone	가보로네	ハボローネ
+BW	Francistown	프랜시스타운	フランシスタウン
+BW	Lobatse	로바체	ロバツェ
+BW	Selebi-Phikwe	셀레비피퀘	セレビ・ピクウェ
+BW	Jwaneng	주아넹	ジュワネン
+BY	Brest	브레스트	ブレスト州
+BY	Gomel	호멜	ホメリ州		Gómel	Homiel
+BY	Mahilioŭ	마힐료우	マヒリョウ州		Maguilov	Mahilyow
+BY	Vitebsk	비쳅스크	ヴィーツェプスク州		Vítebsk	Vitsebsk
+BY	Grodno	흐로드나	フロドナ州			Hrodna
+BY	Minsk	민스크	ミンスク州
+BY	Minsk	민스크	ミンスク
+BZ	Belize	벨리즈 구	ベリーズ州		Belice
+BZ	Cayo	카요 구	カヨ州
+BZ	Corozal	코로살 구	コロザル州
+BZ	Orange Walk	오렌지워크 구	オレンジウォーク州
+BZ	Stann Creek	스탠크리크 구	スタンクリーク州
+BZ	Toledo	털리도 구	トレド州
+CA	Manitoba	매니토바	マニトバ州
+CA	Saskatchewan	서스캐처원	サスカチュワン州
+CA	Alberta	앨버타	アルバータ州
+CA	British Columbia	브리티시컬럼비아	ブリティッシュコロンビア州		Columbia Británica
+CA	Nunavut	누나부트 준	ヌナブト準州
+CA	Northwest Territories	노스웨스트 준	ノースウエスト準州		Territorios del Noroeste	Wilayah Barat Laut
+CA	Yukon	유콘 준	ユーコン準州		Yukón
+CA	Ontario	온타리오	オンタリオ州
+CA	Quebec	퀘벡	ケベック州
+CA	New Brunswick	뉴브런즈윅	ニュー・ブランズウィック州		Nuevo Brunswick
+CA	Nova Scotia	노바스코샤	ノバスコシア州		Nueva Escocia
+CA	Newfoundland and Labrador	뉴펀들랜드래브라도	ニューファンドランド・ラブラドール州		Terranova y Labrador	Newfoundland dan Labrador
+CA	Prince Edward Island	프린스에드워드아일랜드	プリンスエドワードアイランド州		Isla del Príncipe Eduardo	Pulau Pangeran Edward
+CC
+CD	Équateur	에카퇴르	赤道州
+CD	Orientale	동부	東部州		Oriental
+CD	Bandundu	반둔두	バンドゥンドゥ州
+CD	Kasaï-Occidental	카사이옥시당탈	西カサイ州		Kasai Occidental	Kasai-Occidental
+CD	Kongo Central	중앙콩고	コンゴ中央州
+CD	Kinshasa	킨샤사	キンシャサ		Kinsasa
+CD	South Kivu	남키부	南キヴ州		Kivu del Sur	Sud-Kivu
+CD	Maniema	마니에마	マニエマ州
+CD	Kasaï-Oriental	카사이오리앙탈	東カサイ州		Kasai Oriental	Kasai-Oriental
+CD	Katanga	카탕가	カタンガ州
+CD	North Kivu	북키부	北キヴ州		Kivu del Norte	Nord-Kivu
+CF	Bangui	방기	バンギ
+CF	Ombella-M'Poko Prefecture	옴벨라음포코	オンベラ・ムポコ州		Ombella-M'Poko	Prefektur Ombella-M'Poko
+CF	Basse-Kotto Prefecture	바스코토	バス・コト州		Basse-Kotto	Prefektur Basse-Kotto
+CF	Lobaye Prefecture	로바예	ロバイエ州		Lobaye	Lobaye
+CF	Mambéré-Kadéï	맘베레카데이	マンベレ・カデイ州
+CF	Sangha-Mbaéré	상가음바에레	サンガ・ムバエレ州			Prefektur Ekonomi Sangha-Mbaéré
+CF	Nana-Mambéré Prefecture	나나맘베레	ナナ・メンベレ州		Nana-Mambéré	Prefektur Nana-Mambéré
+CF	Ouham-Pendé Prefecture	우암펭데	ウハム・ペンデ州		Ouham-Pendé	Prefektur Ouham-Pendé
+CF	Bamingui-Bangoran Prefecture	바밍기방고랑	バミンギ・バンゴラン州		Bamingui-Bangoran	Bamingui-Bangoran
+CF	Nana-Grébizi Economic Prefecture	나나그레비지	ナナ・グリビジ州		Nana-Grébizi	Prefektur Ekonomi Nana-Grébizi
+CF	Kémo Prefecture	케모	ケモ州		Kémo	Prefektur Kémo
+CF	Ouaka Prefecture	와카	ワカ州		Ouaka	Prefektur Ouaka
+CF	Ouham Prefecture	우암	ウハム州		Ouham	Prefektur Ouham
+CF	Vakaga Prefecture	바카가	バカガ州		Vakaga	Prefektur Vakaga
+CF	Haute-Kotto Prefecture	오트코토	オート・コト州		Haute-Kotto	Prefektur Haute-Kotto
+CF	Haut-Mbomou Prefecture	오트음보무	オー・ムボム州		Haut-Mbomou	Prefektur Haut-Mbomou
+CF	Mbomou Prefecture	음보무	ムボム州		Mbomou	Prefektur Mbomou
+CG	Cuvette-Ouest	퀴베트우에스트	西キュヴェト地方		Cuvette-Oeste
+CG	Bouenza	부엔자	ブエンザ地方
+CG	Likouala	리쿠알라	リクアラ地方
+CG	Sangha	상가	サンガ地方
+CG	Pool	풀	プール地方
+CG	Cuvette	퀴베트	キュヴェト地方			Wilayah Cuvette
+CG	Kouilou	쿠일루	クイル地方
+CG	Lékoumou	레쿠무	レクム地方
+CG	Niari	니아리	ニアリ地方
+CG	Plateaux	플라토	プラトー地方
+CG	Brazzaville	브라자빌	ブラザヴィル
+CG	Pointe-Noire	푸앵트 누아르	ポアント・ノアール			Pointe Noire
+CH	Geneva	제네바	ジュネーヴ州		Ginebra	Kanton Jenewa
+CH	Jura	쥐라	ジュラ州			Kanton Jura
+CH	Neuchâtel	뇌샤텔	ヌーシャテル州			Kanton Neuchâtel
+CH	Aargau	아르가우	アールガウ州		Argovia	Kanton Aargau
+CH	Lucerne	루체른	ルツェルン州		Lucerna	Kanton Luzern
+CH	Nidwalden	니트발덴	ニトヴァルデン準州			Kanton Nidwalden
+CH	Valais	발레	ヴァレー州			Kanton Valais
+CH	Appenzell Ausserrhoden	아펜첼아우서로덴	アッペンツェル・アウサーローデン準州		Appenzell Rodas Exteriores	Kanton Appenzell Ausserrhoden
+CH	St. Gallen	장크트갈렌	ザンクト・ガレン州		San Galo	Kanton St. Gallen
+CH	Ticino	티치노	ティチーノ州		Tesino	Kanton Ticino
+CH	Glarus	글라루스	グラールス州		Glaris	Kanton Glarus
+CH	Grisons	그라우뷘덴	グラウビュンデン州			Kanton Graubünden
+CH	Schaffhausen	샤프하우젠	シャフハウゼン州			Kanton Schaffhausen
+CH	Schwyz	슈비츠	シュヴィーツ州			Kanton Schwyz
+CH	Thurgau	투르가우	トゥールガウ州		Turgovia	Kanton Thurgau
+CH	Uri	우리	ウーリ州			Kanton Uri
+CH	Zürich	취리히	チューリヒ州		Zúrich	Kanton Zürich
+CH	Zug	추크	ツーク州			Kanton Zug
+CH	Fribourg	프리부르	フリブール州		Friburgo	Kanton Fribourg
+CH	Vaud	보	ヴォー州			Kanton Vaud
+CH	Basel-Landschaft	바젤란트	バーゼル＝ラント準州		Basilea-Campiña	Kanton Basel-Negeri
+CH	Bern	베른	ベルン州		Berna	Kanton Bern
+CH	Basel-Stadt	바젤슈타트	バーゼル＝シュタット準州		Basilea-Ciudad	Kanton Basel-Kota
+CH	Solothurn	졸로투른	ゾロトゥルン州		Soleura	Kanton Solothurn
+CH	Obwalden	옵발덴	オプヴァルデン準州			Kanton Obwalden
+CH	Appenzell Innerrhoden	아펜첼이너로덴	アッペンツェル・インナーローデン準州		Appenzell Rodas Interiores	Kanton Appenzell Innerrhoden
+CI	Savanes	사반	サヴァヌ州
+CI	Denguélé	뎅겔레	デンゲレ州
+CI	Bafing	바핑	バフィン州			Wilayah Bafing
+CI	Dix-Huit Montagnes	디쥐트몽타뉴	十八山州
+CI	Worodougou	워로두구	ウォロドゥーグー州
+CI	Marahoué	마라우에	マラウェ州			Wilayah Marahoué
+CI	Fromager	프로마제	フロマジェ州
+CI	Haut-Sassandra	오트사상드라	高サッサンドラ州
+CI	Sud-Bandama	쉬드방다마	南バンダマ州
+CI	Bas-Sassandra	바사상드라	低サッサンドラ州
+CI	Zanzan	장잔	ザンザン州			Wilayah Zanzan
+CI	Vallée du Bandama	발레뒤방다마	バンダマ渓谷州
+CI	Agnéby	아그네비	アニェビ州
+CI	N'zi-Comoé	은지코모에	ンジ＝コモエ州
+CI	Lagunes	라귄	ラギューヌ州			Wilayah Lagunes
+CI	Moyen-Cavally	무아얭카발리	中カヴァリ州
+CI	Comoé	코모에 현	コモエ県
+CI	Lacs	라크	ラック州			Wilayah Lacs
+CI	Sud-Comoé	쉬드코모에	南コモエ州
+CK	Rarotonga	라로통가	ラロトンガ
+CL	Ñuble	뉴블레	ニュブレ州
+CL	Aysén	아이센델헤네랄카를로스이바녜스델캄포	アイセン・デル・ヘネラル・カルロス・イバニェス・デル・カンポ州		Aysén del General Carlos Ibáñez del Campo	Aisén
+CL	Magellan and the Chilean Antarctic	마가야네스 이 안타르티카칠레나	マガジャネス・イ・デ・ラ・アンタルティカ・チレーナ州		Magallanes y de la Antártica Chilena	Magallanes y la Antártica
+CL	Tarapacá	타라파카	タラパカ州			Wilayah Tarapacá
+CL	Arica y Parinacota	아리카이파리나코타	アリカ・イ・パリナコータ州
+CL	Antofagasta	안토파가스타	アントファガスタ州			Wilayah Antofagasta
+CL	Atacama	아타카마	アタカマ州			Wilayah Atacama
+CL	Coquimbo	코킴보	コキンボ州			Wilayah Coquimbo
+CL	Santiago	산티아고 수도	首都州			Wilayah Metropolitan Santiago
+CL	Valparaíso	발파라이소	バルパライソ州			Wilayah Valparaíso
+CL	Araucanía	아라우카니아	ラ・アラウカニア州		La Araucanía	Wilayah Araucanía
+CL	Los Ríos	로스리오스	ロス・リオス州			Wilayah Los Ríos
+CL	Biobío	비오비오	ビオビオ州			Wilayah Bío Bío
+CL	O'Higgins	리베르타도르헤네랄베르나르도오이긴스	リベルタドール・ベルナルド・オイギンス州			Wilayah Libertador General Bernardo O'Higgins
+CL	Los Lagos	로스라고스	ロス・ラゴス州			Wilayah Los Lagos
+CL	Maule	마울레	マウレ州			Wilayah Maule
+CM	Far North	최북부	極北州		Extremo Norte	Ujung Utara
+CM	Littoral	리토랄	リトラル州		Litoral
+CM	Northwest	북서부	北西州		Noroeste	Barat Laut
+CM	Centre	중앙	中央州		Centro	Tengah
+CM	East	동부	東部州		Este	Timur
+CM	Adamawa	아다마와	アダマワ州
+CM	North	북부	北部州		Norte	Utara
+CM	West	서부	西部州		Oeste	Barat
+CM	Southwest	남서부	南西州		Sudoeste	Barat Daya
+CM	South	남부	南部州		Sur	Selatan
+CN	Gansu	간쑤성	甘粛省
+CN	Qinghai	칭하이성	青海省
+CN	Guangxi	광시 좡족 자치구	広西チワン族自治区
+CN	Guizhou	구이저우성	貴州省
+CN	Chongqing	충칭시	重慶市
+CN	Beijing	베이징시	北京市		Pekín
+CN	Fujian	푸젠성	福建省
+CN	Anhui	안후이성	安徽省
+CN	Guangdong	광둥성	広東省
+CN	Tibet	티베트 자치구	チベット自治区		Tíbet
+CN	Xinjiang	신장 위구르 자치구	新疆ウイグル自治区		Sinkiang
+CN	Hainan	하이난성	海南省
+CN	Ningxia	닝샤 후이족 자치구	寧夏回族自治区
+CN	Shaanxi	산시성	陝西省
+CN	Shanxi	산시성	山西省
+CN	Hubei	후베이성	湖北省
+CN	Hunan	후난성	湖南省
+CN	Sichuan	쓰촨성	四川省
+CN	Yunnan	윈난성	雲南省
+CN	Hebei	허베이성	河北省
+CN	Henan	허난성	河南省
+CN	Liaoning	랴오닝성	遼寧省
+CN	Shandong	산둥성	山東省
+CN	Tianjin	톈진시	天津市
+CN	Jiangxi	장시성	江西省
+CN	Jiangsu	장쑤성	江蘇省
+CN	Shanghai	상하이시	上海市		Shanghái
+CN	Zhejiang	저장성	浙江省
+CN	Jilin	지린성	吉林省
+CN	Inner Mongolia	내몽골 자치구	内モンゴル自治区		Mongolia Interior	Mongolia Dalam
+CN	Heilongjiang	헤이룽장성	黒竜江省
+CO
+CO	Antioquia	안티오키아	アンティオキア県			Departemen Antioquia
+CO	Boyacá	보야카	ボヤカ県			Departemen Boyacá
+CO	Córdoba	코르도바	コルドバ県			Departemen Córdoba
+CO	Santander	산탄데르	サンタンデール県			Departemen Santander
+CO	La Guajira	라과히라	ラ・グアヒーラ県			Departemen Guajira
+CO	Archipelago of Saint Andréws	산안드레스이프로비덴시아	サン・アンドレス・イ・プロビデンシア県		Archipiélago de San Andrés	Departemen San Andrés dan Providencia
+CO	Caldas	칼다스	カルダス県			Departemen Caldas
+CO	Cundinamarca	쿤디나마르카	クンディナマルカ県			Departemen Kundinamarka
+CO	Bogotá	보고타	ボゴタ
+CO	Quindío	킨디오	キンディオ県			Departemen Quindío
+CO	Risaralda	리사랄다	リサラルダ県			Departemen Risaralda
+CO	Tolima	톨리마	トリマ県			Departemen Tolima
+CO	Caquetá	카케타	カケタ県			Departemen Caquetá
+CO	Cauca	카우카	カウカ県			Departemen Cauca
+CO	Huila	우일라	ウイラ県			Departemen Huila
+CO	Nariño	나리뇨	ナリーニョ県			Departemen Nariño
+CO	Putumayo	푸투마요	プトゥマヨ県			Departemen Putumayo
+CO	Valle del Cauca	바예델카우카	バジェ・デル・カウカ県			Departemen Valle del Cauca
+CO	Atlántico	아틀란티코	アトランティコ県			Departemen Atlántico
+CO	Bolívar	볼리바르	ボリーバル県			Departemen Bolívar
+CO	Cesar	세사르	セサール県			Departemen Cesar
+CO	Chocó	초코	チョコ県			Departemen Chocó
+CO	Magdalena	마그달레나	マグダレーナ県			Departemen Magdalena
+CO	Sucre	수크레	スクレ県			Departemen Sucre
+CO	Arauca	아라우카	アラウカ県			Departemen Arauca
+CO	Norte de Santander	노르테데산탄데르	ノルテ・デ・サンタンデール県			Departemen Norte de Santander
+CO	Casanare	카사나레	カサナレ県			Departemen Casanare
+CO	Guaviare	과비아레	グアビアーレ県			Departemen Guaviare
+CO	Guainía	과이니아	グアイニア県			Departemen Guainía
+CO	Meta	메타	メタ県			Departemen Meta
+CO	Vaupés	바우페스	バウペス県			Departemen Vaupés
+CO	Vichada	비차다	ビチャーダ県			Departemen Vichada
+CR	Cartago	카르타고	カルタゴ州
+CR	Heredia	에레디아	エレディア州
+CR	Limón	리몬	リモン州
+CR	Puntarenas	푼타레나스	プンタレナス州
+CR	San José	산호세	サンホセ州
+CR	Alajuela	알라후엘라	アラフエラ州
+CR	Guanacaste	과나카스테	グアナカステ州
+CU	Cienfuegos	시엔푸에고스	シエンフエーゴス州
+CU	Isla de la Juventud	후벤투드섬	青年の島
+CU	Pinar del Río	피나르델리오	ピナール・デル・リオ州
+CU	Sancti Spíritus	상크티스피리투스	サンクティ・スピリトゥス州
+CU	Ciego de Ávila	시에고데아빌라	シエゴ・デ・アビラ州
+CU	Camagüey	카마궤이	カマグエイ州
+CU	Guantánamo	관타나모	グァンタナモ州
+CU	Granma	그란마	グランマ州
+CU	Holguín	올긴	オルギン州
+CU	Las Tunas	라스투나스	ラス・トゥーナス州
+CU	Santiago de Cuba	산티아고데쿠바	サンティアーゴ・デ・クーバ州
+CU	Havana	아바나	ハバナ		La Habana
+CU	Artemisa	아르테미사	アルテミサ州
+CU	Matanzas	마탄사스	マタンサス州
+CU	Villa Clara	비야클라라	ビジャ・クララ州
+CU	Mayabeque	마야베케	マヤベケ州
+CV
+CV	Brava	브라바시	ブラヴァ
+CV	São Filipe	상필리프시	サン・フィリペ
+CV	Tarrafal	타하팔시	タラファル
+CV	Santa Catarina	산타카타리나시	サンタ・カタリナ
+CV	Santa Cruz	산타크루스시	サンタ・クルス
+CV	São Salvador do Mundo	상살바도르두문두시	サン・サルバドル・ド・ムンド
+CV	São Domingos	상도밍구스시	サン・ドミンゴス
+CV	Praia	프라이아시	プライア市
+CV	Maio	마이우시	マイオ
+CV	Boa Vista	보아비스타시	ボア・ヴィスタ
+CV	Sal	살시	サル
+CV	Ribeira Brava	히베이라브라바시	リベイラ・ブラヴァ		Municipio de Ribeira Brava
+CV	Tarrafal de São Nicolau	타하팔드상니콜라우시	タラファル・デ・サン・ニコラウ
+CV	São Vicente	상비센트시	サン・ビセンテ
+CW	Curaçao	퀴라소	キュラソー		Curazao
+CX
+CY
+CY	Larnaca	라르나카구	ラルナカ地区		Lárnaca
+CY	Nicosia	니코시아구	ニコシア地区
+CY	Paphos	파포스구	パフォス地区		Pafos
+CY	Famagusta	파마구스타구	ファマグスタ地区
+CY	Limassol	리마솔구	リマソール地区		Limasol
+CZ	Ústí nad Labem	우스티	ウースチー州			Daerah Ústí nad Labem
+CZ	Plzeň-	플젠스키	プルゼニ		Pilsen
+CZ	South Moravian	남모라바	南モラヴィア州		Moravia Meridional	Wilayah Moravia Selatan
+CZ	Zlín	즐린스키	ズリン			Zlínský
+CZ	Olomouc	올로모우츠	オロモウツ州			Daerah Olomouc
+CZ	Pardubice	파르두비체	パルドゥビツェ州			Daerah Pardubice
+CZ	Karlovy Vary	카를로비바리	カルロヴィ・ヴァリ州			Daerah Karlovy Vary
+CZ	South Bohemian	남보헤미아	南ボヘミア州		Bohemia Meridional	Daerah Bohemia Selatan
+CZ	Vysočina	비소치나	ヴィソチナ州
+CZ	Prague	프라하	プラハ		Praga	Praha
+CZ	Central Bohemian	중앙보헤미아	中央ボヘミア州		Bohemia Central	Daerah Bohemia Tengah
+CZ	Liberec	리베레츠	リベレツ州			Daerah Liberec
+CZ	Hradec Králové	흐라데츠크랄로베	フラデツ・クラーロヴェー州			Daerah Hradec Kralove
+CZ	Moravian-Silesian	모라바슬레스코	モラヴィア・スレスコ州		Moravia-Silesia	Daerah Moravia-Silesia
+DE	North Rhine-Westphalia	노르트라인베스트팔렌	ノルトライン＝ヴェストファーレン州		Renania del Norte-Westfalia	Nordrhein-Westfalen
+DE	Baden-Württemberg	바덴뷔르템베르크	バーデン＝ヴュルテンベルク州		Baden-Wurtemberg
+DE	Hesse	헤센	ヘッセン州			Hessen
+DE	Free Hanseatic Bremen	브레멘	ブレーメン州		Bremen	Bremen
+DE	Lower Saxony	니더작센	ニーダーザクセン州		Baja Sajonia	Niedersachsen
+DE	Thuringia	튀링겐	テューリンゲン州		Turingia	Thüringen
+DE	Hamburg	함부르크	ハンブルク		Hamburgo
+DE	Schleswig-Holstein	슐레스비히홀슈타인	シュレースヴィヒ＝ホルシュタイン州
+DE	Rhineland-Palatinate	라인란트팔츠	ラインラント＝プファルツ州		Renania-Palatinado	Rheinland-Pfalz
+DE	Saarland	자를란트	ザールラント州		Sarre
+DE	Bavaria	바이에른	バイエルン自由州		Baviera	Bayern
+DE	Berlin	베를린	ベルリン		Berlín
+DE	Saxony-Anhalt	작센안할트	ザクセン＝アンハルト州		Sajonia-Anhalt	Sachsen-Anhalt
+DE	Saxony	작센	ザクセン州		Sajonia	Sachsen
+DE	Brandenburg	브란덴부르크	ブランデンブルク州		Brandeburgo
+DE	Mecklenburg-Western Pomerania	메클렌부르크포어포메른	メクレンブルク＝フォアポンメルン州		Mecklemburgo-Pomerania Occidental	Mecklenburg-Vorpommern
+DJ
+DJ	Ali Sabieh	알리사비에	アリ・サビエ州			Wilayah Ali Sabieh
+DJ	Djibouti	지부티	ジブチ市		Yibuti
+DJ	Arta	아르타	アルタ州			Wilayah Arta
+DJ	Dikhil	디킬	ディキル州			Wilayah Dikhil
+DJ	Tadjourah	타주라	タジュラ州		Tadjoura	Wilayah Tadjourah
+DK	Central Denmark	중앙윌란 지역	中央ユラン地域		Jutlandia Central	Midtjylland
+DK	Southern Denmark	남덴마크 지역	南デンマーク地域		Dinamarca Meridional	Syddanmark
+DK	North Denmark	북윌란 지역	北ユラン地域		Jutlandia Septentrional	Nordjylland
+DK	Denmark	덴마크 수도 지역	デンマーク首都地域		Capital	Hovedstaden
+DK	Zealand	셸란 지역	シェラン地域		Selandia	Sjælland
+DM
+DM	Saint Andrew	세인트앤드루구	セント・アンドルー		Parroquia de Saint Andrew	Paroki Saint Andrew
+DM	Saint David	세인트데이비드구	セント・デイヴィッド郡		Parroquia de Saint David	Paroki Saint David
+DM	Saint George	세인트조지구	セント・ジョージ		Parroquia de Saint George	Paroki Saint George
+DM	Saint John	세인트존구	セント・ジョン郡		Parroquia de Saint John	Paroki Saint John
+DM	Saint Mark	세인트마크구	セント・マーク		Parroquia de Saint Mark	Paroki Saint Mark
+DM	Saint Paul	세인트폴구	セント・ポール		Parroquia de Saint Paul	Paroki Saint Paul
+DM	Saint Peter	세인트피터구	セント・ピーター		Parroquia de Saint Peter	Paroki Saint Peter
+DO	Santiago	산티아고	サンティアゴ県
+DO	Santiago Rodríguez	산티아고로드리게스	サンティアーゴ・ロドリゲス州
+DO	Valverde	발베르데	バルベルデ州
+DO	San Juan	산후안	サン・フアン州
+DO	Santo Domingo	산토도밍고	サント・ドミンゴ州
+DO	Sánchez Ramírez	산체스라미레스	サンチェス・ラミレス州
+DO	San Pedro de Macorís	산페드로데마코리스	サン・ペテロ・デ・マコリス州
+DO	Monte Cristi	몬테크리스티	モンテ・クリスティ州
+DO	Puerto Plata	푸에르토플라타	プエルト・プラタ州
+DO	Dajabón	다하본	ダハボン
+DO	Espaillat	에스파이야트	エスパイジャト州
+DO	Hermanas Mirabal	에르마나스미라발	エルマーナス・ミラバル州
+DO	Baoruco	바오루코	バオルコ州		Bahoruco
+DO	Barahona	바라오나	バラオナ
+DO	Independencia	인데펜덴시아	インデペンデンシア州
+DO	La Estrelleta	라 에스트렐레타	ラ・エストレリータ
+DO	Pedernales	페데르날레스	ペデルナレス州
+DO	Azua	아수아	アスア州
+DO	La Vega	라베가	ラ・ベガ州
+DO	Monseñor Nouel	몬세뇨르노우엘	モンセニョール・ノウエル州
+DO	Peravia	페라비아	ペラビア州
+DO	San José de Ocoa	산호세데오코아	サン・ホセ・デ・オコア州
+DO	Duarte	두아르테	ドゥアルテ州
+DO	Hato Mayor	아토마요르	アト・マジョール州
+DO	Monte Plata	몬테플라타	モンテ・プラタ州
+DO	María Trinidad Sánchez	마리아트리니다드산체스	マリア・トリニダード・サンチェス州
+DO	Samaná	사마나	サマナ州
+DO	San Cristóbal	산크리스토발	サン・クリストバル州
+DO	Nacional	국가 지구	ドミニカ共和国国家地区			Distrito Nacional
+DO	El Seibo	엘세이보	エル・セイボ州
+DO	La Altagracia	라알타그라시아	ラ・アルタグラシア州
+DO	La Romana	라로마나	ラ・ロマーナ州
+DZ	Adrar	아드라르	アドラール県
+DZ	Aïn Témouchent	아인테무셴트	アイン・ティムシェント県			Ain Temouchent
+DZ	Oran	오랑	オラン県		Orán
+DZ	Sidi Bel Abbès	시디벨아베스	シディ・ベル・アッベス県		Sidi Bel Abbes
+DZ	Tlemcen	틀렘센	トレムセン県		Tlemecén	Tilimsan
+DZ	Béchar	베샤르	ベシャール県			Bechar
+DZ	Naama	나마	ナーマ県
+DZ	Tindouf	틴두프	ティンドゥフ県		Tinduf
+DZ	Annaba	안나바	アンナバ県
+DZ	El Tarf	엘타르프	エル・タルフ県
+DZ	Jijel	지젤	ジジェル県
+DZ	Skikda	스키크다	スキクダ県
+DZ	Illizi	일리지	イリジ県
+DZ	Tamanghasset	타만라세트	タマンラセット県
+DZ	El Bayadh	엘바야드	エル・バヤード県
+DZ	El Oued	엘웨드	エル・ウェッド県
+DZ	Ghardaïa	가다이아	ガルダイア県			Ghardaia
+DZ	Laghouat	라구아트	ラグアット県
+DZ	Ouargla	와르글라	ワルグラ県
+DZ	Algiers	알제	アルジェ県		Argel	Aljir
+DZ	Boumerdès	부메르데스	ブメルデス県			Boumerdes
+DZ	Tizi Ouzou	티지우주	ティジ・ウズー県
+DZ	Tipasa	티파자	ティパザ県			Tipaza
+DZ	Aïn Defla	아인데플라	アインデフラ県			Ain Defla
+DZ	Chlef	슐레프	シュレフ県			Syilf
+DZ	Mascara	마스카라	マスカラ県		Muaskar
+DZ	Mostaganem	모스타가넴	モスタガネム県
+DZ	Relizane	렐리잔	ルリザンヌ県		Relizan
+DZ	Saïda	사이다	サイダ県		Saida	Saida
+DZ	Tiaret	티아레트	ティアレット県
+DZ	Tissemsilt	티셈실트	ティセムシルト県
+DZ	Bordj Bou Arréridj	보르즈부아레리즈	ボルジ・ブ・アレリジ県			Bordj Bou Arreridj
+DZ	Béjaïa	베자이아	ベジャイア県		Bujía	Bajayah
+DZ	Blida	블리다	ブリダ県			Bulidah
+DZ	Bouïra	부이라	ブイラ県		Bouira	Bouira
+DZ	Biskra	비스크라	ビスクラ県			Biskirah
+DZ	Djelfa	젤파	ジェルファ県			Jalfah
+DZ	Médéa	메데아	メデア県			Medea
+DZ	M'Sila	음실라	ムシラ県
+DZ	Sétif	세티프	セティフ県			Sathif
+DZ	Batna	바트나	バトナ県			Batnah
+DZ	Constantine	콩스탕틴	コンスタンティーヌ県		Constantina	Qusnathinah
+DZ	Guelma	겔마	ゲルマ県
+DZ	Khenchela	켄셸라	ヘンシュラ県
+DZ	Mila	밀라	ミラ県
+DZ	Oum El Bouaghi	움엘부아기	ウメル・ブアーギ県		Oum el-Bouaghi	Oum el Bouaghi
+DZ	Souk Ahras	수크아라스	スーク・アフラース県
+DZ	Tébessa	테베사	テベッサ県			Tebessa
+EC	Azuay	아수아이	アスアイ県
+EC	El Oro	엘오로	エル・オロ県
+EC	Loja	로하	ロハ県
+EC	Zamora Chinchipe	사모라친치페	サモラ・チンチペ県			Zamora-Chinchipe
+EC	Galápagos	갈라파고스	ガラパゴス県
+EC	Bolívar	볼리바르	ボリーバル県
+EC	Cañar	카냐르	カニャール県
+EC	Cotopaxi	코토팍시	コトパクシ県
+EC	Guayas	과야스	グアヤス県
+EC	Los Ríos	로스리오스	ロス・リオス県
+EC	Manabí	마나비	マナビ県
+EC	Chimborazo	침보라소	チンボラソ県
+EC	Morona-Santiago	모로나산티아고	モロナ・サンティアゴ県		Morona Santiago
+EC	Orellana	오레야나	オレリャーナ県
+EC	Pichincha	피친차	ピチンチャ県
+EC	Pastaza	파스타사	パスタサ県
+EC	Napo	나포	ナポ県
+EC	Tungurahua	퉁구라우아	トゥングラワ県
+EC	Esmeraldas	에스메랄다스	エスメラルダス県
+EC	Carchi	카르치	カルチ県
+EC	Imbabura	임바부라	インバブーラ県
+EC	Sucumbíos	수쿰비오스	スクンビオス県
+EC	Santa Elena	산타엘레나	サンタ・エレーナ県
+EC	Santo Domingo de los Tsáchilas	산토도밍고데로스차칠라스	サント・ドミンゴ・デ・ロス・ツァチラス県
+EE	Harju	하리우	ハリュ県
+EE	Ida-Viru	이다비루	イダ＝ヴィル県
+EE	Järva	얘르바	イェルヴァ県
+EE	Jõgeva	여게바	ヨゲヴァ県
+EE	Lääne-Viru	래네비루	レーネ＝ヴィル県
+EE	Tartu	타르투	タルトゥ県
+EE	Hiiu	히우	ヒーウ県
+EE	Lääne	래네	レーネ県
+EE	Pärnu	패르누	ペルヌ県
+EE	Põlva	펄바	ポルヴァ県
+EE	Rapla	라플라	ラプラ県
+EE	Valga	발가	ヴァルガ県
+EE	Viljandi	빌리안디	ヴィリャンディ県
+EE	Võru	버루	ヴォル県
+EE	Saare	사레	サーレ県
+EG	Gharbia	가르비야	ガルビーヤ県		Occidental	Al Gharbiyah
+EG	Ismailia	이스마일리아	イスマイリア県			Al Isma'iliyah
+EG	Monufia	무누피아	ミヌーフィーヤ県		Menufia	Al Minufiyah
+EG	Cairo	카이로	カイロ県		El Cairo	Al Qahirah
+EG	Qalyubia	칼리우비야	カリュービーヤ県		Caliubia	Al Qalyubiyah
+EG	Al Sharqia	샤르키야	シャルキーヤ県		Oriental	Asy Syarqiyah
+EG	Suez	수에즈	スエズ県			As Suways
+EG	Dakahlia	다칼리야	ダカリーヤ県		Dacalia	Ad Daqahliyah
+EG	Port Said	포트사이드	ポートサイド県		Puerto Saíd	Bur Sa'id
+EG	Damietta	다미에타	ディムヤート県		Damieta	Dumyat
+EG	Matrouh	마트루	マトルーフ県		Matrú	Matruh
+EG	Beheira	베헤이라	ブハイラ県		Behera	Al Buhayrah
+EG	Faiyum	파이윰	ファイユーム県		Fayún	Al Fayyum
+EG	Alexandria	알렉산드리아	アレクサンドリア県		Alejandría	Al Iskandariyah
+EG	Giza	기자	ギーザ県		Guiza	Al Jizah
+EG	Minya	미니아	ミニヤー県		Menia	Al Minya
+EG	Beni Suef	베니수에프	ベニ・スエフ県			Bani Suwayf
+EG	Kafr el-Sheikh	카프르엘셰이크	カフル・アッシャイフ県		Kafr el Sheij	Kafr asy Syaykh
+EG	Aswan	아스완	アスワン県		Asuán
+EG	Asyut	아시우트	アシュート県		Asiut
+EG	New Valley	알와디알자디드	ニューバレー県		Nuevo Valle	Al Wadi al Jadid
+EG	Qena	케나	ケナ県		Quena	Qina
+EG	Sohag	소하그	ソハーグ県		Suhag	Suhaj
+EG	Red Sea	홍해	紅海県		Mar Rojo	Al-Bahr al-Ahmar
+EG	South Sinai	자누브시나	南シナイ県		Sinaí del Sur	Janub Sina'
+EG	North Sinai	샤말시나	北シナイ県		Sinaí del Norte	Syamal Sina'
+EG	Luxor	룩소르	ルクソール県		Lúxor
+EH
+EH	Western Sahara	웨스턴 사하라	西サハラ		Sahara Occidental	Sahara Barat
+ER
+ER	Gash-Barka	가시바르카	ガシュ・バルカ地方			Wilayah Gash-Barka
+ER	Anseba	안세바	アンセバ地方			Wilayah Anseba
+ER	Northern Red Sea	홍해 북부	セメナウィ・ケイバハリ地方		Semenawi Keyih Bahri	Wilayah Laut Merah Utara
+ER	Maekel	중앙	マアカル地方			Wilayah Maekel
+ER	Southern Red Sea	홍해 남부	デブバウィ・ケイバハリ地方		Debubawi Keyih Bahri	Wilayah Laut Merah Selatan
+ES	Araba / Álava	알라바	アラバ県		Álava	Álava
+ES	Albacete	알바세테	アルバセテ県
+ES	Alicante	알리칸테	アリカンテ県
+ES	Almería	알메리아	アルメリア県
+ES	Asturias	아스투리아스 지방	アストゥリアス州
+ES	Ávila	아빌라	アビラ県
+ES	Badajoz	바다호스	バダホス県
+ES	Balearic Islands	발레아레스 제도	バレアレス諸島		Islas Baleares	Kepulauan Balears
+ES	Barcelona	바르셀로나	バルセロナ県
+ES	Burgos	부르고스	ブルゴス県
+ES	Cáceres	카세레스	カセレス県
+ES	Cádiz	카디스	カディス県
+ES	Cantabria	칸타브리아 지방	カンタブリア州
+ES	Castellón	카스테욘	カステリョン
+ES	Ceuta	세우타	セウタ
+ES	Ciudad Real	시우다드레알	シウダ・レアル県
+ES	Córdoba	코르도바도	コルドバ県
+ES	Cuenca	쿠엥카	クエンカ県
+ES	Girona	지로나	ジローナ県		Gerona
+ES	Granada	그라나다도	グラナダ県
+ES	Guadalajara	과달라하라	グアダラハラ県
+ES	Gipuzkoa	기푸스코아	ギプスコア県		Guipúzcoa
+ES	Huelva	우엘바	ウエルバ県
+ES	Huesca	우에스카	ウエスカ県
+ES	Jaén	하엔	ハエン県
+ES	A Coruña	라코루냐	ア・コルーニャ県		La Coruña
+ES	La Rioja	라리오하 지방	ラ・リオハ州
+ES	Las Palmas	라스팔마스	ラス・パルマス県
+ES	León	레온도	レオン県
+ES	Lleida	예이다	リェイダ県		Lérida
+ES	Lugo	루고	ルーゴ県
+ES	Community of Madrid	마드리드 지방	マドリード州		Madrid	Madrid
+ES	Málaga	말라가	マラガ県
+ES	Melilla	멜리야	メリリャ
+ES	Murcia	무르시아 지방	ムルシア州
+ES	Navarre	나바라 지방	ナバラ州		Navarra	Navarra
+ES	Ourense	오렌세	オウレンセ県		Orense
+ES	Palencia	팔렌시아	パレンシア県
+ES	Pontevedra	폰테베드라	ポンテベドラ県
+ES	Salamanca	살라망카	サラマンカ県
+ES	Santa Cruz de Tenerife	산타크루스데테네리페	サンタ・クルス・デ・テネリフェ県
+ES	Segovia	세고비아	セゴビア県
+ES	Seville	세비야	セビリア県		Sevilla	Sevilla
+ES	Soria	소리아	ソリア県
+ES	Tarragona	타라고나	タラゴナ県
+ES	Teruel	테루엘	テルエル県
+ES	Toledo	톨레도	トレド県
+ES	Valencia	발렌시아도	バレンシア県
+ES	Valladolid	바야돌리드	バリャドリッド県
+ES	Biscay	비스카야	ビスカヤ県		Vizcaya	Vizcaya
+ES	Zamora	사모라	サモラ県
+ES	Zaragoza	사라고사	サラゴサ県
+ET	Amhara	암하라	アムハラ州
+ET	Tigray	티그레	ティグレ州
+ET	Afar	아파르	アファール州
+ET	Southern Nations	남부 국가 민족	南部諸民族州
+ET	Gambela	감벨라	ガンベラ州
+ET	Oromia	오로미아	オロミア州		Oromía
+ET	Benishangul-Gumuz	베니샹굴구무즈	ベニシャングル・グムズ州		Benishangul-Gumaz	Benishangul-Gumaz
+ET	Addis Ababa	아디스아바바	アディスアベバ		Adís Abeba
+ET	Somali	소말리	ソマリ州
+ET	Dire Dawa	디레다와	ディレ・ダワ
+ET	Harari	하라리	ハラリ州		Harar
+FI	Lapland	라피 지역	ラッピ県		Laponia finlandesa	Laplandia
+FI	Central Finland	중앙수오미 지역	中央スオミ県		Finlandia Central	Finlandia Tengah
+FI	Northern Savonia	북사보 지역	北サヴォ県		Savonia del Norte	Savonia Utara
+FI	Kainuu	카이누 지역	カイヌー県
+FI	Northern Ostrobothnia	북포흐얀마 지역	北ポフヤンマー県		Ostrobotnia del Norte	Ostrobothnia Utara
+FI	Central Ostrobothnia	중부 포흐얀마 지역	中部ポフヤンマー県		Ostrobotnia Central	Central
+FI	Ostrobothnia	포흐얀마 지역	ポフヤンマー県		Ostrobotnia
+FI	Southern Ostrobothnia	남포흐얀마 지역	南ポフヤンマー県		Ostrobotnia del Sur	Ostrobothnia Selatan
+FI	Päijänne Tavastia	페이예트헤메 지역	パイヤト＝ハメ県
+FI	Tavastia Proper	칸타헤메 지역	カンタ＝ハメ県		Tavastia Propia
+FI	Pirkanmaa	피르칸마 지역	ピルカンマー県
+FI	Kymenlaakso	퀴멘락소 지역	キュメンラークソ県
+FI	South Karelia	남카리알라 지역	南カルヤラ県		Karelia del Sur	Karelia Selatan
+FI	Southern Savonia	남사보 지역	南サヴォ県		Savonia del Sur	Savonia Selatan
+FI	North Karelia	북카리알라 지역	北カルヤラ県		Carelia del Norte
+FI	Finland Proper	남서수오미 지역	南西スオミ県		Finlandia Propia
+FI	Satakunta	사타쿤타 지역	サタクンタ県
+FI	Uusimaa	우시마 지역	ウーシマー県
+FJ	Central	중부구	中央地域		División Central
+FJ	Eastern	동부구	東部地域		División Este	Divisi Timur
+FJ	Northern	북부구	北部地域		División Norte	Divisi Utara
+FJ	Western	서부구	西部地域		División Oeste	Divisi Barat
+FJ	Rotuma	로투마섬	ロツマ属領
+FK	Falkland Islands	포클랜드 아일랜즈	フォークランド諸島		Islas Malvinas	Kepulauan Falkland
+FM
+FM	Pohnpei State	폰페이	ポンペイ州		Pohnpei	Negara bagian Pohnpei
+FM	Yap State	야프	ヤップ州		Estado de Yap	Yap
+FM	Kosrae	코스라에	コスラエ州
+FO
+FO	Eysturoy	에스투로이섬	エストゥロイ島
+FR	Ain	앵	アン県
+FR	Aisne	엔	エーヌ県
+FR	Allier	알리에	アリエ県
+FR	Alpes-de-Haute-Provence	알프드오트프로방스	アルプ＝ド＝オート＝プロヴァンス県		Alpes de Alta Provenza
+FR	Alpes-Maritimes	알프마리팀	アルプ＝マリティーム県		Alpes Marítimos
+FR	Ardèche	아르데슈	アルデシュ県		Ardecha
+FR	Ardennes	아르덴	アルデンヌ県		Ardenas
+FR	Ariège	아리에주	アリエージュ県
+FR	Aube	오브	オーブ県
+FR	Aude	오드	オード県
+FR	Aveyron	아베롱	アヴェロン県
+FR	Bas-Rhin	바랭	バ＝ラン県		Bajo Rin
+FR	Bouches-du-Rhône	부슈뒤론	ブーシュ＝デュ＝ローヌ県		Bocas del Ródano
+FR	Calvados	칼바도스	カルヴァドス県
+FR	Cantal	캉탈	カンタル県
+FR	Charente	샤랑트	シャラント県
+FR	Charente-Maritime	샤랑트마리팀	シャラント＝マリティーム県		Charente Marítimo
+FR	Cher	셰르	シェール県
+FR	Corrèze	코레즈	コレーズ県		Corréze
+FR	Corse-du-Sud	코르스뒤쉬드	コルス＝デュ＝シュド県		Córcega del Sur
+FR	Côte-d’Or	코트도르	コート＝ドール県
+FR	Côtes-d'Armor	코트다르모르	コート＝ダルモール県
+FR	Creuse	크뢰즈	クルーズ県
+FR	Deux-Sèvres	되세브르	ドゥー＝セーヴル県
+FR	Dordogne	도르도뉴	ドルドーニュ県		Dordoña
+FR	Doubs	두	ドゥー県
+FR	Drôme	드롬	ドローム県
+FR	Essonne	에손	エソンヌ県
+FR	Eure	외르	ウール県
+FR	Eure-et-Loir	외르에루아르	ウール＝エ＝ロワール県		Eure y Loir
+FR	Finistère	피니스테르	フィニステール県		Finisterre
+FR	Gard	가르	ガール県
+FR	Gers	제르	ジェール県
+FR	Gironde	지롱드	ジロンド県		Gironda
+FR	Haut-Rhin	오랭	オー＝ラン県		Alto Rin
+FR	Haute-Corse	오트코르스	オート＝コルス県		Alta Córcega
+FR	Haute-Garonne	오트가론	オート＝ガロンヌ県		Alto Garona
+FR	Haute-Loire	오트루아르	オート＝ロワール県		Alto Loira
+FR	Haute-Marne	오트마른	オート＝マルヌ県		Alto Marne
+FR	Haute-Saône	오트손	オート＝ソーヌ県		Alto Saona
+FR	Haute-Savoie	오트사부아	オート＝サヴォワ県		Alta Saboya
+FR	Haute-Vienne	오트비엔	オート＝ヴィエンヌ県		Alto Vienne
+FR	Hautes-Alpes	오트잘프	オート＝アルプ県		Altos Alpes
+FR	Hautes-Pyrénées	오트피레네	オート＝ピレネー県		Altos Pirineos
+FR	Hauts-de-Seine	오드센	オー＝ド＝セーヌ県		Altos del Sena
+FR	Hérault	에로	エロー県
+FR	Ille-et-Vilaine	일에빌렌	イル＝エ＝ヴィレーヌ県		Ille y Vilaine
+FR	Indre	앵드르	アンドル県
+FR	Indre-et-Loire	앵드르에루아르	アンドル＝エ＝ロワール県		Indre y Loira
+FR	Isère	이제르	イゼール県
+FR	Jura	쥐라	ジュラ県
+FR	Landes	랑드	ランド県		Landas
+FR	Loir-et-Cher	루아르에셰르	ロワール＝エ＝シェール県		Loir y Cher
+FR	Loire	루아르	ロワール県		Loira
+FR	Loire-Atlantique	루아르아틀랑티크	ロワール＝アトランティック県		Loira Atlántico
+FR	Loiret	루아레	ロワレ県
+FR	Lot	로트	ロット県
+FR	Lot-et-Garonne	로트에가론	ロット＝エ＝ガロンヌ県		Lot y Garona
+FR	Lozère	로제르	ロゼール県
+FR	Maine-et-Loire	멘에루아르	メーヌ＝エ＝ロワール県		Maine y Loira
+FR	Manche	망슈	マンシュ県		Mancha
+FR	Marne	마른	マルヌ県
+FR	Mayenne	마옌	マイエンヌ県
+FR	Meurthe-et-Moselle	뫼르트에모젤	ムルト＝エ＝モゼル県		Meurthe y Mosela
+FR	Meuse	뫼즈	ムーズ県		Mosa
+FR	Morbihan	모르비앙	モルビアン県
+FR	Moselle	모젤	モゼル県		Mosela
+FR	Nièvre	니에브르	ニエーヴル県
+FR	Nord	노르	ノール県		Norte
+FR	Oise	우아즈	オワーズ県
+FR	Orne	오른	オルヌ県
+FR	Paris	파리	パリ		París
+FR	Pas-de-Calais	파드칼레	パ＝ド＝カレー県		Paso de Calais
+FR	Puy-de-Dôme	퓌드돔	ピュイ＝ド＝ドーム県
+FR	Pyrenees-Atlantics	피레네자틀랑티크	ピレネー＝アトランティック県		Pirineos Atlánticos	Pyrénées-Atlantiques
+FR	Pyrénées-Orientales	피레네오리앙탈	ピレネー＝オリアンタル県		Pirineos Orientales
+FR	Rhône	론	ローヌ県		Ródano
+FR	Saône-et-Loire	손에루아르	ソーヌ＝エ＝ロワール県		Saona y Loira
+FR	Sarthe	사르트	サルト県
+FR	Savoie	사부아	サヴォワ県		Saboya
+FR	Seine-et-Marne	센에마른	セーヌ＝エ＝マルヌ県		Sena y Marne
+FR	Seine-Maritime	센마리팀	セーヌ＝マリティーム県		Sena Marítimo
+FR	Seine-Saint-Denis	센생드니	セーヌ＝サン＝ドニ県		Sena-Saint Denis
+FR	Somme	솜	ソンム県
+FR	Tarn	타른	タルヌ県
+FR	Tarn-et-Garonne	타른에가론	タルヌ＝エ＝ガロンヌ県		Tarn y Garona
+FR	Territoire de Belfort	테리투아르드벨포르	テリトワール・ド・ベルフォール県		Territorio de Belfort
+FR	Val-d'Oise	발두아즈	ヴァル＝ドワーズ県		Valle del Oise
+FR	Val-de-Marne	발드마른	ヴァル＝ド＝マルヌ県		Valle del Marne
+FR	Var	바르	ヴァール県
+FR	Vaucluse	보클뤼즈	ヴォクリューズ県
+FR	Vendée	방데	ヴァンデ県		Vandea
+FR	Vienne	비엔	ヴィエンヌ県
+FR	Vosges	보주	ヴォージュ県		Vosgos
+FR	Yonne	욘	ヨンヌ県
+FR	Yvelines	이블린	イヴリーヌ県
+GA	Estuaire	에스튀에르	エスチュエール州
+GA	Ogooué-Ivindo	오고웨이빈도	オゴウェ・イヴィンド州
+GA	Woleu-Ntem	월뢰은템	ウォレウ・ンテム州
+GA	Moyen-Ogooué	무아얭오고웨	モワイエン・オゴウェ州
+GA	Ngounié	응구니에	ングニエ州
+GA	Nyanga	냥가	ニャンガ州
+GA	Ogooué-Maritime	오고웨마리팀	オゴウェ・マリティム州
+GA	Haut-Ogooué	오트오고웨	オートオゴウェ州
+GA	Ogooué-Lolo	오고웨롤로	オゴウェ・ロロ州
+GB
+GB	England	잉글랜드	イングランド	อังกฤษ	Inglaterra	Inggris
+GB	Northern Ireland	북아일랜드	北アイルランド	ไอร์แลนด์เหนือ	Irlanda del Norte	Irlandia Utara
+GB	Scotland	스코틀랜드	スコットランド	สกอตแลนด์	Escocia	Skotlandia
+GB	Wales	웨일스	ウェールズ	เวลส์	Gales
+GD
+GD	Carriacou and Petite Martinique	카리아쿠 프티마르티니크	カリアク島		Carriacou et Petite Martinique	Carriacou dan Petite Martinique
+GD	Saint Andrew	세인트앤드루구	セント・アンドリューズ		Parroquia de Saint Andrew	Paroki Saint Andrew
+GD	Saint David	세인트데이비드구	セント・デイヴィッド郡		Parroquia de Saint David	Paroki Saint David
+GD	Saint John	세인트존구	セント・ジョン郡		Parroquia de Saint John	Paroki Saint John
+GD	Saint Mark	세인트마크구	セント・マーク		Parroquia de Saint Mark	Paroki Saint Mark
+GD	Saint Patrick	세인트패트릭구	セント・パトリック郡		Parroquia de Saint Patrick	Paroki Saint Patrick
+GE	Abkhazia	압하지야	アブハジア		Abjasia
+GE	Adjara	아자리야 공화국	アジャリア自治共和国		Ayaria	Ajaria
+GE	Guria	구리아	グリア州
+GE	Samegrelo-Zemo Svaneti	사메그렐로제모스바네티	サメグレロ＝ゼモ・スヴァネティ州
+GE	Imereti	이메레티	イメレティ州		Imericia
+GE	Kakheti	카헤티	カヘティ州		Kajetia
+GE	Mtskheta-Mtianeti	므츠헤타므티아네티	ムツヘタ＝ムティアネティ州		Mtsjeta-Mtianeti
+GE	Racha-Lechkhumi and Kvemo Svaneti	라차레츠후미크베모스바네티	ラチャ＝レチフミおよびクヴェモ・スヴァネティ州		Racha-Lechjumi y Kvemo Svaneti	Racha-Lechkhumi dan Kvemo Svaneti
+GE	Tbilisi	트빌리시	トビリシ		Tiflis
+GE	Kvemo Kartli	크베모카르틀리	クヴェモ・カルトリ州
+GE	Samtskhe–Javakheti	삼츠헤자바헤티	サムツヘ＝ジャヴァヘティ州		Samtsje-Yavajeti	Samtskhe-Javakheti
+GE	Shida Kartli	시다카르틀리	シダ・カルトリ州
+GF
+GG
+GG	Sark	사크	サーク
+GH	Northern	북부	ノーザン州		Norte	Utara
+GH	Upper East	어퍼이스트	アッパー・イースト州		Alta Oriental	Timur Atas
+GH	Upper West	어퍼웨스트	アッパー・ウエスト州		Alta Occidental	Barat Atas
+GH	Ashanti	아샨티	アシャンティ州
+GH	Brong-Ahafo	브롱아하포	ブロング＝アハフォ州
+GH	Central	중앙	セントラル州			Tengah
+GH	Eastern	동부	イースタン州		Oriental	Timur
+GH	Western	서부	ウェスタン州		Occidental	Barat
+GH	Greater Accra	그레이터아크라	グレーター・アクラ州		Gran Acra
+GH	Volta	볼타	ヴォルタ州
+GI
+GL
+GL	Qaasuitsup	카수이추프	カースートスップ
+GM	Central River	센트럴리버 구	ガンビア川中流地方		División Central River
+GM	Upper River	어퍼리버 구	ガンビア川上流地方		División Upper River
+GM	Banjul	반줄	バンジュール
+GM	Lower River	로어리버 구	ガンビア川下流地方		División Lower River
+GM	West Coast	웨스트코스트구	西部地方		División Western	Divisi Pantai Barat
+GM	North Bank	노스뱅크 구	ノースバンク地方		División North Bank	Divisi North Bank
+GN	Beyla Prefecture	베일라 지방 행정 구역	ベイラ県		Beyla	Prefektur Beyla
+GN	Boké	보케	ボケ州			Wilayah Boké
+GN	Conakry	코나크리	コナクリ		Conakri
+GN	Coyah Prefecture	코야 지방 행정 구역	コヤ県		Coyah	Prefektur Coyah
+GN	Dabola Prefecture	다보라 지방 행정 구역	ダボラ県		Ayuntamiento del Dabola	Prefektur Dabola
+GN	Dalaba Prefecture	달라바 지방 행정 구역	ダラバ県		Ayuntamiento del Dalaba	Prefektur Dalaba
+GN	Dinguiraye Prefecture	딩기라예 지방 행정 구역	ダンギレ県		Ayuntamiento del Dinguiraye	Prefektur Dinguiraye
+GN	Dubréka Prefecture	두브레카 지방 행정 구역	ドュブレカ県		Dubréka	Prefektur Dubréka
+GN	Faranah	파라나	ファラナ州
+GN	Forécariah Prefecture	포레카리아	フォレカリア県		Forécariah	Forecariah
+GN	Fria Prefecture	프리아 지방 행정 구역	フリア県		Fria	Prefektur Fria
+GN	Gaoual Prefecture	가우알 지방 행정 구역	ガワル県		Ayuntamiento Gaoual	Prefektur Gaoual
+GN	Guéckédou Prefecture	게케두 지방 행정 구역	ゲケドゥ県		Guéckédou	Prefektur Guéckédou
+GN	Kankan	캉칸	カンカン州			Wilayah Kankan
+GN	Kérouané Prefecture	케로우아네 지방 행정 구역	ケルワヌ県		Kérouané	Prefektur Kérouané
+GN	Kindia	킨디아	キンディア州			Wilayah Kindia
+GN	Kissidougou Prefecture	키시두구 지방 행정 구역	キシドゥグ県		Kissidougou	Prefektur Kissidougou
+GN	Koubia Prefecture	쿠비아 지방 행정 구역	クビア県		Ayuntamiento Koubia	Prefektur Koubia
+GN	Koundara Prefecture	쿤다라 지방 행정 구역	クンダラ県		Ayuntamiento Koundara	Prefektur Koundara
+GN	Kouroussa Prefecture	쿠루사 지방 행정 구역	クールーサ県		Kouroussa	Prefektur Kouroussa
+GN	Labé Prefecture	라베 지방 행정 구역	ラベ県		Labé	Prefektur Labé
+GN	Lélouma Prefecture	렐루마 지방 행정 구역	レルーマ県		Ayuntamiento del Lélouma	Prefektur Lélouma
+GN	Macenta Prefecture	마센타 지방 행정 구역	マサンタ県		Macenta	Prefektur Macenta
+GN	Mali Prefecture	말리 지방 행정 구역	マリ県		Ayuntamiento del Mali	Prefektur Mali
+GN	Mamou Prefecture	마모우	マムー県		Mamou	Mamou
+GN	Mandiana Prefecture	만디아나 지방 행정 구역	マンディアナ県		Ayuntamiento Mandiana	Prefektur Mandiana
+GN	Nzérékoré Prefecture	은제레코레	ンゼレコレ県		Nzérékoré	Nzerekore
+GN	Pita Prefecture	피타 지방 행정 구역	ピタ県		Ayuntamiento Pita	Prefektur Pita
+GN	Siguiri Prefecture	시기리 현	シギリ県		Siguiri	Prefektur Siguiri
+GN	Tougué Prefecture	투구 지방 행정 구역	トゥゲ県		Tougué	Prefektur Tougué
+GN	Yomou Prefecture	요무 지방 행정 구역	ヨムー県		Yomou	Prefektur Yomou
+GN	Télimélé Prefecture	텔리멜리 지방 행정 구역	テリメレ県		Télimélé	Prefektur Télimélé
+GP
+GQ	Annobón	안노본	アンノボン県
+GQ	Centro Sur	중남부	中南部県
+GQ	Kié-Ntem	키에은템	キエンテム県
+GQ	Litoral	리토랄	リトラル県
+GQ	Wele-Nzas	웰레은사스	ウェレンザス県
+GQ	Bioko Norte	북비오코	北ビオコ県
+GQ	Bioko Sur	남비오코	南ビオコ県
+GR	Ionian Islands	이오니아 제도	イオニア諸島		Periferia de Islas Jónicas	Ionioi Nisoi
+GR	Attica	아티키	アッティキ		Ática	Wilayah Attica
+GR	Peloponnese	펠로폰네소스	ペロポネソス		Periferia de Peloponeso	Peloponnesa
+GR	West Greece	서그리스	西ギリシャ		Grecia Occidental	Yunani Barat
+GR	West Macedonia	서마케도니아	西マケドニア		Macedonia Occidental	Makedonia Barat
+GR	Thessalia	테살리아	テッサリア		Tesalia
+GR	Epirus	이피로스	イピロス		Epiro
+GR	North Aegean	북에게	北エーゲ		Egeo Septentrional	Aegea Utara
+GR	Central Greece	중앙그리스	中央ギリシャ		Grecia Central	Yunani Tengah
+GR	Crete	크레타	クレタ島		Creta	Kreta
+GR	Centre Macedonia	중앙마케도니아	中央マケドニア		Macedonia Central	Makedonia Tengah
+GR	Mount Athos	아토스산	アトス山		Monte Athos	Gunung Athos
+GR	East Macedonia and Thrace	동마케도니아 트라키	東マケドニア・トラキア		Macedonia Oriental y Tracia	Makedonia Timur dan Trasia
+GR	South Aegean	남에게	南エーゲ		Egeo Meridional	Aegea Selatan
+GS	South Georgia and the South Sandwich Islands	사우스 조지아 앤 더 사우스 샌드위치	サウスジョージア・サウスサンドウィッチ諸島		Islas Georgias del Sur y Sandwich del Sur	Georgia Selatan dan Kepulauan Sandwich Selatan
+GT	Baja Verapaz	바하베라파스	バハ・ベラパス県
+GT	Huehuetenango	우에우에테낭고	ウェウェテナンゴ県			Departemen Huehuetenango
+GT	Petén	페텐	ペテン県			Departemen El Petén
+GT	Quetzaltenango	케트살테낭고	ケツァルテナンゴ県			Departemen Quetzaltenango
+GT	Retalhuleu	레탈룰레우	レタルレウ県			Departemen Retalhuleu
+GT	San Marcos	산마르코스	サン・マルコス県			Departemen San Marcos
+GT	Alta Verapaz	알타베라파스	アルタ・ベラパス県
+GT	Chimaltenango	치말테낭고	チマルテナンゴ県			Departemen Chimaltenango
+GT	Escuintla	에스쿠인틀라	エスクィントラ県			Departemen Escuintla
+GT	Guatemala	과테말라	グアテマラ県			Departemen Guatemala
+GT	Suchitepéquez	수치테페케스	スチテペケス県			Departemen Suchitepequez
+GT	Sacatepéquez	사카테페케스	サカテペケス県			Departemen Sacatepéquez
+GT	Sololá	솔롤라	ソロラ県			Departemen Sololá
+GT	Totonicapán	토토니카판	トトニカパン県
+GT	El Progreso	엘프로그레소	エル・プログレソ県			Departemen El Progreso
+GT	Santa Rosa	산타로사	サンタ・ローサ県			Departemen Santa Rosa
+GT	Izabal	이사발	イサバル県			Departemen Izabal
+GT	Chiquimula	치키물라	チキムラ県			Departemen Chiquimula
+GT	Jalapa	할라파	ハラパ県			Departemen Jalapa
+GT	Jutiapa	후티아파	フティアパ県
+GT	Zacapa	사카파	サカパ県			Departemen Zacapa
+GT	Quiché	키체	キチェ県			Departemen El Quiché
+GU
+GU	Guam	괌	グアム
+GW	Biombo	비옴부	ビオンボ州			Wilayah Biombo
+GW	Bissau	비사우	ビサウ		Bisáu
+GW	Bolama	볼라마	ボラマ州			Wilayah Bolama
+GW	Cacheu	카셰우	カシェウ州			Wilayah Cacheu
+GW	Oio	오이우	オイオ州			Wilayah Oio
+GW	Quinara	키나라	キナラ州			Wilayah Quinara
+GW	Bafatá	바파타	バファタ州			Wilayah Bafatá
+GW	Gabú	가부	ガブ州			Wilayah Gabú
+GW	Tombali	톰발리	トンバリ州			TombaliWilayah
+GY	Mahaica-Berbice	마하이카버비스	マハイカ＝ベルビセ州
+GY	Potaro-Siparuni	포타로시파루니	ポタ＝シパルニ州
+GY	Upper Takutu-Upper Essequibo	어퍼타쿠투어퍼에세키보	アッパー・タクトゥ＝アッパー・エセキボ州		Alto Tacutu-Alto Esequibo	Takutu Hulu-Essequibo Hulu
+GY	Upper Demerara-Berbice	어퍼데메라라버비스	アッパー・デメララ＝ベルビセ州		Alto Demerara-Berbice	Demerara Hulu-Berbice
+GY	Barima-Waini	바리마와이니	バリマ・ワイニ州
+GY	Pomeroon-Supenaam	포메룬수페남	ポメローン＝スペナーム州
+GY	East Berbice-Corentyne	이스트버비스코렌타인	東ベルビセ＝コレンティネ州		Berbice Oriental-Corentyne	Berbice-Corentyne Timur
+GY	Demerara-Mahaica	데메라라마하이카	デメララ・マハイカ州
+GY	Mahaica-Berbice	마하이카버비스	マハイカ＝ベルビセ州
+GY	Cuyuni-Mazaruni	쿠유니마자루니	クユニ＝マザルニ州
+HK	Central and Western District	센트럴 앤 웨스턴	中西区		Central y Occidental	Central and Western
+HK	Wan Chai	완 차이	湾仔
+HK	Siu Ma Shan	이스턴	イースタン		Oriental	Eastern
+HK	Southern District	사우던	サザン		Meridional	Southern
+HK	Yau Tsim Mong	야우 침 몽	油尖旺区
+HK	Kowloon City	코룽 시티	九龍市		Ciudad de Kowloon	Kota Kowloon
+HK	Sham Shui Po	샴 수이 포	深水埗
+HK	Wong Tai Sin District	웡 타이 신	黄大仙		Wong Tai Sin	Wong Tai Sin
+HK	Kwun Tong	쿤 통	観塘
+HK	Sai Kung	사이 쿵	西貢
+HK	Sha Tin	샤틴	沙田
+HK	Kwai Tsing	콰이 칭	葵青区
+HK	Tsuen Wan	취엔 완	荃湾
+HK	Tuen Mun	툰 문	屯門
+HK	Yuen Long	위엔 롱	元朗
+HK	North District	노스	ノース		Norte	North
+HK	Tai Po	타이 포	タイポー
+HK	Lantau Island	아일랜즈	アイランズ		Islas	Islands
+HN	Atlántida	아틀란티다	アトランティダ県			Departemen Atlántida
+HN	Colón	콜론	コロン県			Departemen Colón
+HN	Francisco Morazán	프란시스코모라산	フランシスコ・モラサン県			Departemen Francisco Morazán
+HN	Gracias a Dios	그라시아스아디오스	グラシアス・ア・ディオス県			Departemen Gracias a Dios
+HN	Bay Islands	이슬라스데라바이아	イスラス・デ・ラ・バイア県		Islas de la Bahía	Islas de la Bahía
+HN	Olancho	올란초	オランチョ県			Departemen Olancho
+HN	Yoro	요로	ヨロ県			Departemen Yoro
+HN	Valle	바예	バジェ県			Departemen Valle
+HN	Comayagua	코마야과	コマヤグア県			Departemen Comayagua
+HN	Cortés	코르테스	コルテス県			Departemen Cortés
+HN	Intibucá	인티부카	インティブカ県			Departemen Intibucá
+HN	La Paz	라파스	ラパス県			Departemen La Paz
+HN	Santa Bárbara	산타바르바라	サンタ・バルバラ県			Departemen Santa Bárbara
+HN	Copán	코판	コパン県			Departemen Copán
+HN	Lempira	렘피라	レンピーラ県			Departemen Lempira
+HN	Ocotepeque	오코테페케	オコテペケ県			Departemen Ocotepeque
+HN	Choluteca	촐루테카	チョルテカ県			Departemen Choluteca
+HN	El Paraíso	엘파라이소	エル・パライソ県			Departemen El Paraíso
+HR	Dubrovnik-Neretva	두브로브니크네레트바	ドゥブロヴニク＝ネレトヴァ郡			Kabupaten Dubrovnik-Neretva
+HR	Šibenik-Knin	시베니크크닌	シベニク＝クニン郡
+HR	Split-Dalmatia	스플리트달마티아	スプリト＝ダルマチア郡		Split-Dalmacia	Kabupaten Split-Dalmatia
+HR	Zadar	자다르	ザダル郡			Kabupaten Zadar
+HR	Krapina-Zagorje	크라피나자고레	クラピナ＝ザゴリエ郡			Kabupaten Krapina-Zagorje
+HR	Karlovac	카를로바츠	カルロヴァツ郡			Wilayah Karlovac
+HR	Lika-Senj	리카센	リカ＝セニ郡			Kabupaten Lika-Senj
+HR	Primorje-Gorski	프리모레고르스키코타르	プリモリェ＝ゴルスキ・コタル郡			Kabupaten Primorje-Gorski
+HR	Sisak-Moslavina	시사크모슬라비나	シサク＝モスラヴィナ郡			Kabupaten Sisak-Moslavina
+HR	Zagreb	자그레브	ザグレブ郡			Kabupaten Zagreb
+HR	Zagreb	자그레브	ザグレブ
+HR	Istria	이스트라	イストラ郡			Kabupaten Istria
+HR	Brod-Posavina	브로드포사비나	ブロド＝ポサヴィナ郡			Kabupaten Brod-Posavina
+HR	Osijek-Baranja	오시예크바라냐	オシエク＝バラニャ郡			Kabupaten Osijek-Baranja
+HR	Požega-Slavonia	포제가슬라보니아	ポジェガ＝スラヴォニア郡
+HR	Vukovar-Syrmia	부코바르스리옘	ヴコヴァル＝スリイェム郡		Vukovar-Srijem	Kabupaten Vukovar-Syrmia
+HR	Virovitica-Podravina	비로비티차포드라비나	ヴィロヴィティツァ＝ポドラヴィナ郡			Kabupaten Virovitica-Podravina
+HR	Bjelovar-Bilogora	벨로바르빌로고라	ビェロヴァル＝ビロゴラ郡			Kabupaten Bjelovar-Bilogora
+HR	Koprivnica-Križevci	코프리브니차크리제브치	コプリヴニツァ＝クリジェヴツィ郡
+HR	Međimurje	메지무레	メジムリェ郡
+HR	Varaždin	바라주딘	ヴァラジュディン郡
+HT	Grand'Anse	그랑당스	グランダンス県		Grand’Anse	Departemen Grand'Anse
+HT	Nippes	니프	ニップ県
+HT	Nord-Ouest	북서부	北西県		Noroeste
+HT	Sud	남부	南県		Sur
+HT	Artibonite	아르티보니트	アルティボニット県		Artibonito	Departemen Artibonite
+HT	Centre	중앙	中央県		Centro	Departemen Centre
+HT	Nord-Est	북동부	北東県		Noreste
+HT	Nord	북부	北県		Norte
+HT	Ouest	서부	ウエスト県		Oeste
+HT	Sud-Est	남동부	南東県		Sureste
+HU	Vas	버시	ヴァシュ県
+HU	Baranya	버러녀	バラニャ県
+HU	Győr-Moson-Sopron	죄르모숀쇼프론	ジェール・モション・ショプロン県
+HU	Somogy	쇼모지	ショモジ県
+HU	Veszprém	베스프렘	ヴェスプレーム県
+HU	Zala	절러	ザラ県
+HU	Budapest	부다페스트	ブダペスト
+HU	Bács-Kiskun	바치키슈쿤	バーチ・キシュクン県
+HU	Fejér	페예르	フェイェール県
+HU	Komárom-Esztergom	코마롬에스테르곰	コマーロム・エステルゴム県
+HU	Pest	페슈트	ペシュト県
+HU	Tolna	톨너	トルナ県
+HU	Nógrád	노그라드	ノーグラード県
+HU	Borsod-Abaúj-Zemplén	보르쇼드어버우이젬플렌	ボルショド・アバウーイ・ゼンプレーン県
+HU	Szabolcs-Szatmár-Bereg	서볼치서트마르베레그	サボルチ・サトマール・ベレグ県
+HU	Békés	베케시	ベーケーシュ県
+HU	Csongrád-Csanád	촌그라드처나드	チョングラード・チャナード県
+HU	Hajdú-Bihar	허이두비허르	ハイドゥー・ビハール県
+HU	Heves	헤베시	ヘヴェシュ県
+HU	Jász-Nagykun-Szolnok	야스너지쿤솔노크	ヤース・ナジクン・ソルノク県
+HU	Szombathely	솜버트헤이	ソンバトヘイ
+HU	Sopron	쇼프론	ショプロン
+HU	Győr	죄르	ジェール
+HU	Tatabánya	터터바녀	タタバーニャ
+HU	Érd	에르드	エールド			Erd
+HU	Székesfehérvár	세케슈페헤르바르	セーケシュフェヘールヴァール
+HU	Veszprém	베스프렘	ヴェスプレーム
+HU	Zalaegerszeg	절러에게르세그	ザラエゲルセグ
+HU	Nagykanizsa	나기카니자	ナジカニジャ
+HU	Kaposvár	커포슈바르	カポシュヴァール
+HU	Pécs	페치	ペーチ
+HU	Szekszárd	섹사르드	セクサールド
+HU	Kecskemét	케치케메트	ケチケメート
+HU	Szeged	세게드	セゲド
+HU	Hódmezővásárhely	호드메죄바샤르헤이	ホードメゼーヴァーシャールヘイ
+HU	Szolnok	솔노크	ソルノク
+HU	Békéscsaba	베케슈처버	ベーケーシュチャバ
+HU	Eger	에게르	エゲル
+HU	Salgótarján	셜고터랸	シャルゴータルヤーン
+HU	Miskolc	미슈콜츠	ミシュコルツ
+HU	Nyíregyháza	니레지하저	ニーレジハーザ
+HU	Debrecen	데브레첸	デブレツェン
+HU	Dunaújváros	두너우이바로시	ドゥナウーイヴァーロシュ
+ID	Aceh	아체	アチェ州
+ID	East Kalimantan	동칼리만탄	東カリマンタン州		Kalimantan Oriental	Kalimantan Timur
+ID	West Java	자와바랏	西ジャワ州		Java Occidental	Jawa Barat
+ID	Central Java	중앙자와	中部ジャワ州		Java Central	Jawa Tengah
+ID	Bengkulu	븡쿨루	ブンクル州
+ID	Banten	반텐	バンテン州		Bantén
+ID	Jakarta	자카르타	ジャカルタ		Yakarta
+ID	West Kalimantan	서칼리만탄	西カリマンタン州		Borneo Occidental	Kalimantan Barat
+ID	Lampung	람풍	ランプン州
+ID	South Sumatra	남수마트라	南スマトラ州		Sumatra Meridional	Sumatra Selatan
+ID	Bangka Belitung Islands	방카벨리퉁	バンカ・ブリトゥン州		Bangka-Belitung	Kepulauan Bangka Belitung
+ID	Bali	발리	バリ州
+ID	East Java	동자와	東ジャワ州		Java Oriental	Jawa Timur
+ID	South Kalimantan	남칼리만탄	南カリマンタン州		Borneo Meridional	Kalimantan Selatan
+ID	East Nusa Tenggara	동누사틍가라	東ヌサ・トゥンガラ州		Nusatenggara Oriental	Nusa Tenggara Timur
+ID	South Sulawesi	남술라웨시	南スラウェシ州		Célebes Meridional	Sulawesi Selatan
+ID	West Sulawesi	서술라웨시	西スラウェシ州		Célebes Occidental	Sulawesi Barat
+ID	Riau Islands	리아우 제도	リアウ諸島州		Islas Riau	Kepulauan Riau
+ID	Gorontalo	고론탈로	ゴロンタロ州
+ID	Jambi	잠비	ジャンビ州
+ID	Central Kalimantan	중앙칼리만탄	中部カリマンタン州		Borneo Central	Kalimantan Tengah
+ID	West Papua	서파푸아	西パプア州		Papúa Occidental	Papua Barat
+ID	North Sumatra	북수마트라	北スマトラ州		Sumatra Septentrional	Sumatra Utara
+ID	Riau	리아우	リアウ州
+ID	North Sulawesi	북술라웨시	北スラウェシ州		Célebes Septentrional	Sulawesi Utara
+ID	North Maluku	북말루쿠	北マルク州		Molucas Septentrional	Maluku Utara
+ID	West Sumatra	서수마트라	西スマトラ州		Sumatra Occidental	Sumatra Barat
+ID	Yogyakarta	욕야카르타	ジョグジャカルタ特別州		Especial de Yogyakarta
+ID	Maluku	말루쿠	マルク州		Molucas
+ID	West Nusa Tenggara	서누사틍가라	西ヌサ・トゥンガラ州		Nusatenggara Occidental	Nusa Tenggara Barat
+ID	Southeast Sulawesi	동남술라웨시	南東スラウェシ州		Célebes Suroriental	Sulawesi Tenggara
+ID	Central Sulawesi	중앙술라웨시	中部スラウェシ州		Célebes Central	Sulawesi Tengah
+ID	Papua	파푸아	パプア州		Papúa
+IE	Waterford	워터퍼드	ウォーターフォード県
+IE	Monaghan	모나한	モナハン県
+IE	Galway	골웨이	ゴールウェイ県
+IE	Cork	코크	コーク県
+IE	Limerick	리머릭	リムリック県
+IE	Tipperary	티퍼레리	ティペラリー県
+IE	South Dublin	사우스 더블린	サウス・ダブリン		Dublín Sur
+IE	Fingal	핑갈	フィンガル市
+IE	Dublin	더블린	ダブリン県		Dublín
+IE	Dún Laoghaire–Rathdown	던 라오게어-래스다운	ダン・レアリー・ラスダウン		Dún Laoghaire-Rathdown
+IE	Louth	라우스	ラウス県
+IE	Galway	골웨이	ゴールウェイ県
+IE	Mayo	메이요	メイヨー県
+IE	Meath	미스	ミーズ県
+IE	Offaly	오펄리	オファリー県
+IE	Westmeath	웨스트미스	ウェストミーズ県
+IE	Wexford	웩스퍼드	ウェックスフォード県
+IE	Wicklow	위클로	ウィックロー県
+IE	Kildare	킬데어	キルデア県
+IE	Kilkenny	킬케니	キルケニー県
+IE	Laois	레이시	リーシュ県
+IE	Tipperary	티퍼레리	ティペラリー県
+IE	Kerry	케리	ケリー県
+IE	Limerick	리머릭	リムリック県
+IE	Roscommon	로스커먼	ロスコモン県
+IE	Sligo	슬라이고	スライゴ県
+IE	Donegal	도니골	ドニゴール県
+IE	Longford	롱퍼드	ロングフォード県
+IE	Clare	클래어	クレア県
+IE	Carlow	칼로	カーロウ県
+IE	Cork	코크	コーク県
+IE	Cavan	캐번	キャバン県
+IL
+IL	Southern	남부구	南部地区		Meridional	Selatan
+IL	Haifa	하이파구	ハイファ地区
+IL	Central	중부구	中央地区			Tengah
+IL	Northern	북부구	北部地区		Norte	Utara
+IL	Tel Aviv	텔아비브구	テルアビブ地区
+IL	Jerusalem	예루살렘구	エルサレム地区		Jerusalén	Yerusalem
+IM	Isle of Man	아일 오브 맨	マン島		Isla de Man	Pulau Man
+IN	Telangana	텔랑가나	テランガナ
+IN	Ladakh	라다크	ラダック
+IN	Chandigarh	찬디가르	チャンディーガル
+IN	Delhi	델리	デリー
+IN	Himachal Pradesh	히마찰프라데시	ヒマーチャル・プラデーシュ州
+IN	Haryana	하리아나	ハリヤーナー州
+IN	Jammu and Kashmir	잠무 카슈미르	ジャンムー・カシミール州		Jammu y Cachemira	Jammu dan Kashmir
+IN	Andhra Pradesh	안드라프라데시	アーンドラ・プラデーシュ州
+IN	Kerala	케랄라	ケーララ州
+IN	Lakshadweep	락샤드위프 제도	ラクシャディープ諸島		Laquedivas
+IN	Odisha	오디샤	オリッサ州		Orissa	Orissa
+IN	Dadra and Nagar Haveli and Daman and Diu	다드라 나가르하벨리 다만 디우	ダードラー・ナガル・ハヴェーリーおよびダマン・ディーウ連邦直轄領		Dadra y Nagar Haveli y Damán y Diu
+IN	Karnataka	카르나타카	カルナータカ州
+IN	Maharashtra	마하라슈트라	マハーラーシュトラ州
+IN	Andaman and Nicobar Islands	안다만 니코바르 제도	アンダマン・ニコバル諸島		Islas Andamán y Nicobar	Kepulauan Andaman dan Nikobar
+IN	Assam	아삼	アッサム州
+IN	Manipur	마니푸르	マニプル州
+IN	Nagaland	나갈랜드	ナガランド州
+IN	Meghalaya	메갈라야	メーガーラヤ州		Megalaya
+IN	Punjab	펀자브	パンジャーブ州		Panyab
+IN	Rajasthan	라자스탄	ラージャスターン州		Rajastán
+IN	Uttar Pradesh	우타르프라데시	ウッタル・プラデーシュ州
+IN	Uttarakhand	우타라칸드	ウッタラーカンド州
+IN	Jharkhand	자르칸드	ジャールカンド州
+IN	West Bengal	서벵골	西ベンガル州		Bengala Occidental	Benggala Barat
+IN	Bihar	비하르	ビハール州
+IN	Sikkim	시킴	シッキム州
+IN	Chhattisgarh	차티스가르	チャッティースガル州
+IN	Madhya Pradesh	마디아프라데시	マディヤ・プラデーシュ州
+IN	Puducherry	푸두체리	ポンディシェリ連邦直轄領
+IN	Tamil Nadu	타밀나두	タミル・ナードゥ州
+IN	Gujarat	구자라트	グジャラート州		Guyarat
+IN	Goa	고아	ゴア州
+IN	Arunachal Pradesh	아루나찰프라데시	アルナーチャル・プラデーシュ州
+IN	Mizoram	미조람	ミゾラム州
+IN	Tripura	트리푸라	トリプラ州
+IQ	Duhok	다후크	ドホーク県			Dahuk
+IQ	Kirkuk	키르쿠크	キルクーク県
+IQ	Erbil	아르빌	アルビール県			Arbil
+IQ	Nineveh	니나와	ニーナワー県		Nínive	Ninawa
+IQ	Saladin	살라딘	サラーフッディーン県		Saladino	Salah ad Din
+IQ	Najaf	나자프	ナジャフ県		Nayaf
+IQ	Karbala	카르발라	カルバラー県		Kerbala
+IQ	Baghdad	바그다드	バグダード県		Bagdad	Bagdad
+IQ	Basra	바스라	バスラ県		Basora
+IQ	Al Muthanna	무탄나	ムサンナー県		Mutana
+IQ	Al-Qādisiyyah	카디시야	カーディーシーヤ県		Cadisia
+IQ	Dhi Qar	디카르	ジーカール県		Di Car
+IQ	Maysan	마이산	マイサーン県		Mesena
+IQ	Wasit	와시트	ワーシト県
+IQ	Sulaymaniyah	술라이마니야	スレイマニヤ県		Solimania	As Sulaymaniyah
+IQ	Diyala	디얄라	ディヤーラー県		Diala
+IQ	Al Anbar	안바르	アンバール県		Ambar
+IQ	Babylon	바빌	バービル県		Babilonia	Babil
+IR	Kohgiluyeh and Boyer-Ahmad	코길루예부예르아마드	コフギールーイェ・ブーイェル＝アフマド州		Kohkiluyeh y Buyer Ahmad	Kohgiluyeh dan Boyer-Ahmad
+IR	Bushehr	부셰르	ブーシェフル州
+IR	Isfahan	이스파한	エスファハーン州		Isfahán
+IR	Fars	파르스	ファールス州
+IR	Golestan	골레스탄	ゴレスターン州		Golestán
+IR	Mazandaran	마잔다란	マーザンダラーン州		Mazandarán
+IR	Semnan	셈난	セムナーン州		Semnán
+IR	Tehran	테헤란	テヘラン州		Teherán
+IR	Yazd	야즈드	ヤズド州
+IR	Chaharmahal and Bakhtiari	차하르마할에바흐티아리	チャハール＝マハール・バフティヤーリー州		Chahar y Bajtiari	Chaharmahal dan Bakhtiari
+IR	Khuzestan	후제스탄	フーゼスターン州		Juzestán
+IR	Lorestan	로레스탄	ロレスターン州		Lorestán
+IR	Ilam	일람	イーラーム州
+IR	Hormozgan	호르모즈간	ホルモズガーン州
+IR	Ardabil	아르다빌	アルダビール州		Ardebil
+IR	Markazi	마르카지	マルキャズィー州
+IR	Qom	쿰	ゴム州
+IR	Hamadan	하마단	ハマダーン州		Hamadán
+IR	Zanjan	잔잔	ザンジャーン州
+IR	Qazvin	카즈빈	ガズヴィーン州
+IR	West Azerbaijan	서아제르바이잔	西アーザルバーイジャーン州		Azerbaiyán Occidental	Azarbaijan Barat
+IR	East Azerbaijan	동아제르바이잔	東アーザルバーイジャーン州		Azerbaiyán Oriental	Azarbaijan Timur
+IR	Kermanshah	케르만샤	ケルマーンシャー州
+IR	Gilan	길란	ギーラーン州		Gilán
+IR	Kurdistan	코르데스탄	コルデスターン州		Kurdistán
+IR	South Khorasan	호라산에조누비	南ホラーサーン州		Jorasán del Sur	Khorasan Selatan
+IR	Razavi Khorasan	호라산에라자비	ラザヴィー・ホラーサーン州		Jorasán Razaví
+IR	North Khorasan	호라산에쇼말리	北ホラーサーン州		Jorasán del Norte	Khorasan Utara
+IR	Sistan and Baluchestan	시스탄오발루체스탄	スィースターン・バルーチェスターン州		Sistán y Baluchistán	Sistan dan Baluchestan
+IR	Kerman	케르만	ケルマーン州		Kermán
+IR	Alborz	알보르즈	アルボルズ州		Elburz
+IS
+IS	Reykjavík	레이캬비크	レイキャヴィーク		Reikiavik
+IS	Westfjords	베스트피르디르	西部フィヨルド		Vestfirðir	Vestfirðir
+IS	Austurland	외이스튀를란드	東アイスランド
+IS	Northwestern	노르뒤를란드 베스트라	北アイスランド西部		Norðurland Vestra	Norðurland vestra
+IS	Southern Peninsula	쉬뒤르네스	南西アイスランド		Suðurnes	Suðurnes
+IS	Southern	쉬뒤를란드	南アイスランド		Suðurland	Suðurland
+IS	Western	베스튀를란드	西アイスランド		Vesturland	Vesturland
+IT	Modena	모데나도	モデナ県		Módena
+IT	Reggio Emilia	레조넬에밀리아도	レッジョ・エミリア県
+IT	Parma	파르마도	パルマ県
+IT	Piacenza	피아첸차도	ピアチェンツァ県
+IT	Bologna	볼로냐현	ボローニャ県		Bolonia
+IT	Ferrara	페라라도	フェラーラ県
+IT	Ravenna	라벤나도	ラヴェンナ県		Rávena
+IT	Forlì-Cesena	포를리체세나도	フォルリ＝チェゼーナ県
+IT	Rimini	리미니도	リミニ県		Rímini
+IT	Liguria	리구리아	リグーリア州
+IT	Savona	사보나도	サヴォーナ県
+IT	Imperia	임페리아도	インペリア県
+IT	La Spezia	라스페치아도	ラ・スペツィア県
+IT	Carbonia-Iglesias	카르보니아이글레시아스현	カルボーニア＝イグレージアス県
+IT	Medio Campidano	메디오캄피다노현	メディオ・カンピダーノ県
+IT	Oristano	오리스타노도	オリスターノ県		Oristán
+IT	Sassari	사사리도	サッサリ県
+IT	Olbia-Tempio	올비아템피오현	オルビア＝テンピオ県
+IT	Nuoro	누오로도	ヌーオロ県
+IT	Ogliastra	올리아스트라현	オリアストラ県
+IT	Cagliari	칼리아리현	カリャリ県
+IT	Grosseto	그로세토도	グロッセート県
+IT	Livorno	리보르노도	リヴォルノ県
+IT	Pisa	피사도	ピサ県
+IT	Massa-Carrara	마사에카라라도	マッサ＝カッラーラ県		Massa y Carrara
+IT	Lucca	루카도	ルッカ県
+IT	Pistoia	피스토이아도	ピストイア県
+IT	Prato	프라토도	プラート県
+IT	Florence	피렌체현	フィレンツェ県		Florencia	Firenze
+IT	Arezzo	아레초도	アレッツォ県
+IT	Siena	시에나도	シエーナ県
+IT	Matera	마테라도	マテーラ県
+IT	Potenza	포텐차도	ポテンツァ県
+IT	Cosenza	코센차도	コゼンツァ県
+IT	Crotone	크로토네도	クロトーネ県		Crotona
+IT	Catanzaro	카탄차로도	カタンザーロ県
+IT	Vibo Valentia	비보발렌티아도	ヴィボ・ヴァレンツィア県
+IT	Reggio Calabria	레조칼라브리아도	レッジョ・カラブリア県
+IT	Caserta	카세르타도	カゼルタ県
+IT	Naples	나폴리도	ナポリ県		Nápoles	Napoli
+IT	Benevento	베네벤토도	ベネヴェント県
+IT	Avellino	아벨리노도	アヴェッリーノ県
+IT	Salerno	살레르노도	サレルノ県
+IT	Campobasso	캄포바소도	カンポバッソ県
+IT	Isernia	이세르니아도	イゼルニア県
+IT	Bari	바리현	バーリ県
+IT	Foggia	포자도	フォッジャ県
+IT	Barletta-Andria-Trani	바를레타안드리아트라니도	バルレッタ＝アンドリア＝トラーニ県
+IT	Brindisi	브린디시도	ブリンディジ県
+IT	Lecce	레체도	レッチェ県
+IT	Taranto	타란토도	ターラント県		Tarento
+IT	Trapani	트라파니도	トラーパニ県
+IT	Palermo	팔레르모현	パレルモ県
+IT	Messina	메시나현	メッシーナ県		Mesina
+IT	Enna	엔나도	エンナ県
+IT	Catania	카타니아현	カターニア県
+IT	Syracuse	시라쿠사도	シラクーザ県		Siracusa	Sirakusa
+IT	Ragusa	라구사도	ラグーザ県
+IT	Caltanissetta	칼타니세타도	カルタニッセッタ県
+IT	Agrigento	아그리젠토도	アグリジェント県
+IT	Pescara	페스카라도	ペスカーラ県
+IT	Teramo	테라모도	テーラモ県
+IT	L'Aquila	라퀼라도	ラクイラ県
+IT	Chieti	키에티도	キエーティ県
+IT	Rome	로마도	ローマ県		Roma	Roma
+IT	Viterbo	비테르보도	ヴィテルボ県
+IT	Rieti	리에티도	リエーティ県
+IT	Frosinone	프로시노네도	フロジノーネ県
+IT	Latina	라티나도	ラティーナ県
+IT	Ancona	안코나도	アンコーナ県
+IT	Pesaro and Urbino	페사로에우르비노도	ペーザロ・エ・ウルビーノ県		Pesaro y Urbino	Pesaro dan Urbino
+IT	Macerata	마체라타도	マチェラータ県
+IT	Fermo	페르모도	フェルモ県
+IT	Ascoli Piceno	아스콜리피체노도	アスコリ・ピチェーノ県
+IT	Perugia	페루자도	ペルージャ県
+IT	Terni	테르니도	テルニ県
+IT	Turin	토리노현	トリノ県		Turín	Torino
+IT	Biella	비엘라도	ビエッラ県
+IT	Vercelli	베르첼리도	ヴェルチェッリ県
+IT	Verbano-Cusio-Ossola	베르바노쿠시오오솔라도	ヴェルバーノ・クジオ・オッソラ県
+IT	Novara	노바라도	ノヴァーラ県
+IT	Alessandria	알레산드리아도	アレッサンドリア県
+IT	Asti	아스티도	アスティ県
+IT	Cuneo	쿠네오도	クーネオ県
+IT	Aosta	아오스타	アオスタ
+IT	Bergamo	베르가모도	ベルガモ県		Bérgamo
+IT	Sondrio	손드리오도	ソンドリオ県
+IT	Brescia	브레시아도	ブレシア県
+IT	Mantua	만토바도	マントヴァ県			Mantova
+IT	Cremona	크레모나도	クレモナ県
+IT	Lodi	로디도	ローディ県
+IT	Pavia	파비아도	パヴィーア県		Pavía
+IT	Milan	밀라노현	ミラノ県		Milán
+IT	Varese	바레세도	ヴァレーゼ県
+IT	Como	코모도	コモ県
+IT	Lecco	레코도	レッコ県
+IT	Monza and Brianza	몬차에브리안차도	モンツァ・エ・ブリアンツァ県		Monza y Brianza	Monza dan Brianza
+IT	Udine	우디네도	ウーディネ県
+IT	Pordenone	포르데노네도	ポルデノーネ県
+IT	Gorizia	고리치아도	ゴリツィア県
+IT	Trieste	트리에스테도	トリエステ県
+IT	Trentino-South Tyrol	트렌티노알토아디제	トレンティーノ＝アルト・アディジェ州		Trentino-Alto Adigio	Trentino-Alto Adige
+IT	Trentino	트렌토도	トレン			Trento
+IT	Venice	베네치아현	ヴェネツィア県		Venecia	Venezia
+IT	Rovigo	로비고도	ロヴィーゴ県
+IT	Padua	파도바도	パドヴァ県			Padova
+IT	Verona	베로나도	ヴェローナ県
+IT	Vicenza	비첸차도	ヴィチェンツァ県
+IT	Treviso	트레비소도	トレヴィーゾ県
+IT	Belluno	벨루노도	ベッルーノ県
+JE
+JE	Jersey	저지섬	ジャージー
+JM
+JM	Clarendon	클래런던구	クラレンドン教区		Parroquia de Clarendon	Paroki Clarendon
+JM	Manchester	맨체스터구	マンチェスター教区		Parroquia de Manchester	Paroki Manchester
+JM	Saint Elizabeth	세인트엘리자베스구	セント・エリザベス教区		Parroquia de Saint Elizabeth	Paroki Saint Elizabeth
+JM	Saint James	세인트제임스구	セント・ジェームズ教区		Parroquia de Saint James	Paroki Saint James
+JM	Trelawny	트렐로니구	トレローニー教区		Parroquia de Trelawny	Paroki Trelawny
+JM	Westmoreland	웨스트모얼랜드구	ウェストモアランド教区		Parroquia de Westmoreland	Paroki Westmoreland
+JM	Kingston	킹스턴구	キングストン教区		Parroquia de Kingston	Paroki Kingston
+JM	Portland	포틀랜드구	ポートランド教区		Parroquia de Portland	Paroki Portland
+JM	Saint Ann	세인트앤구	セント・アン教区		Parroquia de Saint Ann	Paroki Saint Ann
+JM	Saint Catherine	세인트캐서린구	セント・キャサリン教区		Parroquia de Saint Catherine	Paroki Saint Catherine
+JM	Saint Mary	세인트메리구	セント・メアリー教区		Parroquia de Saint Mary	Paroki Saint Mary
+JM	Saint Andrew	세인트앤드루구	セント・アンドリュー教区		Parroquia de Saint Andrew
+JM	Saint Thomas	세인트토머스구	セント・トーマス教区		Parroquia de Saint Thomas	Paroki Saint Thomas
+JO	Aqaba	아카바	アカバ県
+JO	Mafraq	마프라크	マフラク県
+JO	Amman	암만	アンマン県		Ammán
+JO	Tafilah	타필라	タフィラ県		Tafila
+JO	Ma'an	마안	マアーン県
+JO	Irbid	이르비드	イルビド県
+JO	Ajloun	아질룬	アジュルン県		Ajlun
+JO	Jerash	제라시	ジェラシュ県		Gerasa
+JO	Balqa	발카	バルカ県		Balqa'
+JO	Madaba	마다바	マダバ県
+JO	Karak	카라크	カラク県
+JO	Zarqa	자르카	ザルカ県		Zarká
+JP	Hiroshima Prefecture	히로시마현	広島県		Hiroshima	Prefektur Hiroshima
+JP	Okayama Prefecture	오카야마현	岡山県		Okayama	Prefektur Okayama
+JP	Shimane Prefecture	시마네현	島根県		Shimane	Prefektur Shimane
+JP	Tottori Prefecture	돗토리현	鳥取県		Tottori	Prefektur Tottori
+JP	Yamaguchi Prefecture	야마구치현	山口県		Yamaguchi	Prefektur Yamaguchi
+JP	Saga Prefecture	사가현	佐賀県		Saga	Prefektur Saga
+JP	Fukuoka Prefecture	후쿠오카현	福岡県		Fukuoka	Prefektur Fukuoka
+JP	Kumamoto Prefecture	구마모토현	熊本県		Kumamoto	Prefektur Kumamoto
+JP	Miyazaki Prefecture	미야자키현	宮崎県		Miyazaki	Prefektur Miyazaki
+JP	Ehime Prefecture	에히메현	愛媛県		Ehime	Prefektur Ehime
+JP	Kagawa Prefecture	가가와현	香川県		Kagawa	Prefektur Kagawa
+JP	Kōchi Prefecture	고치현	高知県			Prefektur Kochi
+JP	Ōita Prefecture	오이타현	大分県			Prefektur Oita
+JP	Tokushima Prefecture	도쿠시마현	徳島県		Tokushima	Prefektur Tokushima
+JP	Aichi Prefecture	아이치현	愛知県		Aichi	Prefektur Aichi
+JP	Gifu Prefecture	기후현	岐阜県		Gifu	Prefektur Gifu
+JP	Ishikawa Prefecture	이시카와현	石川県		Ishikawa	Prefektur Ishikawa
+JP	Mie Prefecture	미에현	三重県		Mie	Prefektur Mie
+JP	Nagano Prefecture	나가노현	長野県		Nagano	Prefektur Nagano
+JP	Shizuoka Prefecture	시즈오카현	静岡県		Shizuoka	Prefektur Shizuoka
+JP	Toyama Prefecture	도야마현	富山県		Toyama	Prefektur Toyama
+JP	Hokkaidō	홋카이도	北海道
+JP	Fukui Prefecture	후쿠이현	福井県		Fukui	Prefektur Fukui
+JP	Hyōgo Prefecture	효고현	兵庫県			Prefektur Hyogo
+JP	Kyōto Prefecture	교토부	京都府		Kioto	Prefektur Kyoto
+JP	Nara Prefecture	나라현	奈良県		Nara	Prefektur Nara
+JP	Ōsaka Prefecture	오사카부	大阪府		Osaka	Prefektur Osaka
+JP	Shiga Prefecture	시가현	滋賀県		Shiga	Prefektur Shiga
+JP	Wakayama Prefecture	와카야마현	和歌山県		Wakayama	Prefektur Wakayama
+JP	Chiba Prefecture	지바현	千葉県		Chiba	Prefektur Chiba
+JP	Ibaraki Prefecture	이바라키현	茨城県		Ibaraki	Prefektur Ibaraki
+JP	Kanagawa Prefecture	가나가와현	神奈川県		Kanagawa	Prefektur Kanagawa
+JP	Saitama Prefecture	사이타마현	埼玉県		Saitama	Prefektur Saitama
+JP	Tochigi Prefecture	도치기현	栃木県		Tochigi	Prefektur Tochigi
+JP	Tokyo	도쿄도	東京都		Tokio
+JP	Yamanashi Prefecture	야마나시현	山梨県		Yamanashi	Prefektur Yamanashi
+JP	Akita Prefecture	아키타현	秋田県		Akita	Prefektur Akita
+JP	Aomori Prefecture	아오모리현	青森県		Aomori	Prefektur Aomori
+JP	Fukushima Prefecture	후쿠시마현	福島県		Fukushima	Prefektur Fukushima
+JP	Iwate Prefecture	이와테현	岩手県		Iwate	Prefektur Iwate
+JP	Miyagi Prefecture	미야기현	宮城県		Miyagi	Prefektur Miyagi
+JP	Niigata Prefecture	니가타현	新潟県		Niigata	Prefektur Niigata
+JP	Yamagata Prefecture	야마가타현	山形県		Yamagata	Prefektur Yamagata
+JP	Nagasaki Prefecture	나가사키현	長崎県		Nagasaki	Prefektur Nagasaki
+JP	Kagoshima Prefecture	가고시마현	鹿児島県		Kagoshima	Prefektur Kagoshima
+JP	Okinawa Prefecture	오키나와현	沖縄県		Okinawa	Prefektur Okinawa
+JP	Gunma Prefecture	군마현	群馬県		Gunma	Prefektur Gunma
+KE
+KE	Coast	해안	海岸州		Costera
+KE	Central	중부	中央州
+KE	Nairobi	나이로비	ナイロビ
+KE	Nyanza	니안자	ニャンザ州
+KE	Eastern	동부	東部州		Oriental	Timur
+KE	Rift Valley	리프트밸리	リフトバレー州		Valle del Rift
+KE	Western	서부	西部州		Occidental	Barat
+KE	North Eastern	북동부	北東州		Nororiental	Timur Laut
+KG	Bishkek	비슈케크	ビシュケク		Biskek
+KG	Chuy	추이	チュイ州			Chui
+KG	Issyk-Kul	이식쿨	イシク・クル州		Ysyk-Kol	Issyk Kul
+KG	Naryn	나린	ナルイン州
+KG	Batken	밧켄	バトケン州
+KG	Jalal-Abad	잘랄아바트	ジャララバード州
+KG	Talas	탈라스	タラス州
+KG	Osh	오시	オシ
+KH	Banteay Meanchey	반테아이메안체이	バンテイメンチェイ州		Banteay Mean Chey
+KH	Battambang	바탐방	バタンバン州
+KH	Koh Kong	코콩	ココン州
+KH	Pursat	푸르사트	ポーサット州
+KH	Siem Reap	시엠레아프	シェムリアップ州		Siem Riep
+KH	Oddar Meanchey	오다르메안체이	ウドーミアンチェイ州		Oddar Mean Chey
+KH	Pailin	파일린	パイリン		Pailín
+KH	Kampong Cham	캄퐁참	コンポンチャム州		Kompung Cham
+KH	Kampong Chhnang	캄퐁치낭	コンポンチュナン州		Kompung Chinang
+KH	Kandal	칸달	カンダル州
+KH	Kam	캄퐁스페우	コンポンスプー州		Kompung Speu	Kampong Speu
+KH	Kampong Thom	캄퐁톰	コンポントム州		Kompung Thom
+KH	Phnom Penh	프놈펜	プノンペン		Nom Pen
+KH	Prey Veng	프레이벵	プレイベン州
+KH	Preah Vihear	프레아비헤아르	プリアヴィヒア州		Preah Wijía
+KH	Stung Treng	스퉁트렝	ストゥントレン州
+KH	Kratié	크라티에	クラチエ州
+KH	Mondulkiri	몬둘키리	モンドルキリ州		Mondol Kirí
+KH	Ratanakiri	라타나키리	ラタナキリ州		Ratanak Kirí
+KH	Kampot	캄포트	カンポット州		Kompot
+KH	Kep	케프	ケップ
+KH	Sihanoukville	시아누크빌	シアヌークビル
+KH	Svay Rieng	스바이리엥	スヴァイリエン州
+KH	Takéo	타케오	タケオ州
+KI	Kiribati	키리바시	キリバス
+KM	Mohéli	모엘리섬	モヘリ島
+KM	Andjazîdja	안자지자	ンジャジジャ島
+KM	Anjouan	앙주앙섬	アンジュアン島
+KN
+KN	Saint Anne Sandy Point	세인트앤샌디포인트구	セントアン・サンディポイント		Parroquia de Saint Anne Sandy Point	Paroki Saint Anne Sandy Point
+KN	Saint George Basseterre	세인트조지바스테르구	セントジョージ・バセテール		Parroquia de Saint George Basseterre	Paroki Saint George Basseterre
+KN	Saint George Gingerland	세인트조지진절랜드구	セント・ジョージ・ジンジャーランド教区		Parroquia de Saint George Gingerland	Paroki Saint George Gingerland
+KN	Saint James Windward	세인트제임스윈드워드구	セントジェームズ・ウィンドワード		Parroquia de Saint James Windward	Paroki Saint James Windward
+KN	Saint John Figtree	세인트존피그트리구	セント・ジョン・フィグツリー教区		Parroquia de Saint John Figtree	Paroki Saint John Figtree
+KN	Saint Mary Cayon	세인트메리카욘구	セント・メアリー・カヨン教区		Parroquia de Saint Mary Cayon	Paroki Saint Mary Cayon
+KN	Saint Paul Charlestown	세인트폴찰스타운구	セント・ポール・チャールスタウン教区		Parroquia de Saint Paul Charlestown	Paroki Saint Paul Charlestown
+KN	Saint Peter Basseterre	세인트피터바스테르구	セントピーター・バセテール		Parroquia de Saint Peter Basseterre	Paroki Saint Peter Basseterre
+KN	Saint Thomas Lowland	세인트토머스롤런드구	セント・トーマス・ロウランド教区		Parroquia de Saint Thomas Lowland	Paroki Saint Thomas Lowland
+KN	Saint Thomas Middle Island	세인트토머스미들아일랜드구	セント・トーマス・ミドル・アイランド教区		Parroquia de Saint Thomas Middle Island	Paroki Saint Thomas Middle Island
+KP	North Hwanghae	황해북도	黄海北道		Hwanghae del Norte	Hwanghae Utara
+KP	South Hwanghae	황해남도	黄海南道		Hwanghae del Sur	Hwanghae Selatan
+KP	Pyongyang	평양직할시	平壌		Pionyang
+KP	North Hamgyong	함경북도	咸鏡北道			Hamgyong Utara
+KP	Kangwon	강원도	江原道		Kangwon-do	Kangwon-do
+KP	Chagang	자강도	慈江道
+KP	South Hamgyong	함경남도	咸鏡南道			Hamgyong Selatan
+KP	North Pyongan	평안북도	平安北道
+KP	South Pyongan	평안남도	平安南道
+KP	Ryanggang	량강도	両江道
+KP	Rason	라선특별시	羅先特別市
+KW	Capital	수도	アースィマ県			Al-Asimah
+KW	Al Farwaniyah	알파르와니야	ファルワーニーヤ県			Al-Farwaniyah
+KW	Al Ahmadi	알아마디	アハマディ県		Ahmadí	Al-Ahmadi
+KW	Mubarak Al-Kabeer	무바라크알카비르	ムバーラク・アル＝カビール県		Mubarak el Grande
+KW	Al Jahra	알자라	ジャハラー県		Yahra	Al-Jahra
+KW	Hawally	하왈리	ハワリ県		Hawalli	Hawalli
+KY
+KY	Cayman Islands	케이맨 아일랜즈	ケイマン諸島		Islas Caimán	Kepulauan Cayman
+KZ
+KZ	Aktobe	악퇴베	アクトベ州			Aqtöbe
+KZ	Kostanay	코스타나이	コスタナイ州			Qostanay
+KZ	Kyzylorda	키질로르다	クズロルダ州			Qyzylorda
+KZ	Atyrau	아티라우	アティラウ州
+KZ	West Kazakhstan	바티스카작스탄	西カザフスタン州		Kazajistán Occidental	Kazakhstan Barat
+KZ	Akmola	아크몰라	アクモラ州			Aqmola
+KZ	Karaganda	카라간다	カラガンダ州		Karagandá	Qaraghandy
+KZ	North Kazakhstan	솔튀스틱카작스탄	北カザフスタン州		Kazajistán Septentrional	Kazakhstan Utara
+KZ	Pavlodar	파블로다르	パブロダール州
+KZ	East Kazakhstan	시기스카작스탄	東カザフスタン州		Kazajistán Oriental	Kazakhstan Timur
+KZ	Almaty	알마티	アルマトイ州
+KZ	Mangystau	망기스타우	マンギスタウ州			Mangghystau
+KZ	Turkistan	옹튀스틱카작스탄	南カザフスタン州		Kazajistán Meridional
+KZ	Jambyl	잠빌	ジャンブール州		Zhambyl	Zhambyl
+KZ	Almaty	알마티	アルマトイ		Alma Ata
+KZ	Nur-Sultan	누르술탄	ヌル-スルタン		Nur-Sultán
+LA	Bokeo	보케오	ボーケーオ県
+LA	Luang Namtha	루앙남타	ルアンナムター県		Louang Namtha	Louang Namtha
+LA	Sainyabuli	사이냐불리	サイニャブーリー県			Xaignabouli
+LA	Champasak	참빠삭	チャンパーサック県
+LA	Salavan	살라완	サーラワン県
+LA	Savannakhet	사완나켓	サワンナケート県
+LA	Vientiane Prefecture	비엔티안 도	ヴィエンチャン都		Vientián	Prefektur Vientiane
+LA	Vientiane	비엔티안	ヴィエンチャン県		Vientián
+LA	Xiangkhouang	씨앙쿠앙	シエンクワーン県		Xiangkhoang	Xiangkhoang
+LA	Houaphanh	후아판	フアパン県		Houaphan	Houaphan
+LA	Luang Prabang	루앙프라방	ルアンパバーン県			Louangphabang
+LA	Oudomxay	우돔싸이	ウドムサイ県			Oudomxai
+LA	Phongsaly	퐁살리	ポンサーリー県		Phongsali	Phongsali
+LA	Bolikhamsai	볼리캄사이	ボーリカムサイ県		Bolikhamxai
+LA	Khammouane	캄무안	カムムアン県		Khammouan	Khammouan
+LA	Attapeu	앗타푸	アッタプー県			Attapu
+LA	Sekong	세콩	セーコーン県			Xekong
+LB	Beqaa	베카	ベッカー県		Becá
+LB	North	북부	北レバノン県		Líbano-Norte	Utara
+LB	Beirut	베이루트	ベイルート県
+LB	Mount Lebanon	레바논산맥	山岳レバノン県		Monte Líbano	Gunung Lebanon
+LB	Nabatieh	나바티예	ナバティーエ県		Nabatiye	Nabatiye
+LB	South	남부	南レバノン県		Líbano-Sur	Selatan
+LC	Anse la Raye Quarter	앙스라레 구	アンス・ラ・レイ地区		Anse La Raye
+LC	Castries Quarter	캐스트리스 구	カストリーズ地区		Castries	Kuarter Castries
+LC	Choiseul Quarter	슈아죌 구	ショゼール地区		Choiseul	Kuarter Choiseul
+LC	Dennery Quarter	데네리 구	デナリー地区		Dennery
+LC	Gros Islet Quarter	그로스아일렛 구	グロス・イスレット地区		Gros Islet
+LC	Laborie Quarter	라보리 구	ラボリー地区		Laborie
+LC	Micoud Quarter	미쿠 구	ミクッド地区		Micoud
+LC	Soufrière Quarter	수프리에르 구	スフレ		Soufrière	Kuarter Soufrière
+LC	Vieux Fort Quarter	비외포르 구	ビュー・フォート		Vieux Fort
+LI
+LI	Triesenberg	트리젠베르크	トリーゼンベルク
+LI	Triesen	트리젠	トリーゼン
+LI	Balzers	발처스	バルザース
+LI	Vaduz	파두츠	ファドゥーツ
+LI	Gamprin	감프린	ガンプリン
+LI	Ruggell	루겔	ルッゲル
+LI	Mauren	마우렌	マウレン
+LI	Planken	플랑켄	プランケン
+LI	Eschen	에셴	エッシェン
+LK	Kandy	마하누바라	マハヌヴァラ		Mahanuvara	Mahanuvara
+LK	Matale	마탈레 구	マータレー県
+LK	Nuwara Eliya	누와라엘리야 구	ヌワラ・エリヤ県
+LK	Ampara	암파라 구	アンパーラ県
+LK	Batticaloa	바티칼로아 구	バッティカロア県
+LK	Polonnaruwa	폴론나루와 구	ポロンナルワ県
+LK	Trincomalee	트링코말리 구	トリンコマリー県
+LK	Anuradhapura	아누라다푸라 구	アヌラーダプラ県
+LK	Vavuniya	바부니야 구	バブニヤ県
+LK	Mannar	만나르 구	マンナール県
+LK	Mullaitivu	물라이티부 구	ムッライッティーヴー県
+LK	Jaffna	자프나 구	ジャフナ県			Yapanaya
+LK	Kilinochchi	킬리노치치 구	キリノッチ県
+LK	Kurunegala	쿠루네갈라 구	クルネーガラ県
+LK	Puttalam	푸탈람 구	プッタラム県
+LK	Ratnapura	라트나푸라 구	ラトゥナプラ県
+LK	Galle	갈 구	ゴール県
+LK	Hambantota	함반토타 구	ハンバントタ県
+LK	Matara	마타라 구	マータラ県
+LK	Badulla	바둘라 구	バドゥッラ県
+LK	Monaragala	모나라갈라 구	モナラーガラ県		Moneragala
+LK	Kegalle	케갈레 구	ケーガッラ県
+LK	Colombo	콜롬보 구	コロンボ県			Kolombo
+LK	Gampaha	감파하 구	ガンパハ県
+LK	Kalutara	칼루타라 구	カルタラ県
+LR
+LR	River Gee	리버지	リバージー郡
+LR	Gbarpolu	바르폴루	バルポル郡
+LR	Grand Kru	그랜드크루	グランドクル郡
+LR	Maryland	메릴랜드	メリーランド郡
+LR	Sinoe	시노에	シノエ郡
+LR	Bomi	보미	ボミ郡
+LR	Bong	봉	ボン郡
+LR	Grand Cape Mount	그랜드케이프마운트	グランドケープマウント郡
+LR	Lofa	로파	ロファ郡
+LR	Montserrado	몽세라도	モンセラード郡
+LR	Margibi	마르지비	マージビ郡
+LR	Nimba	님바	ニンバ郡
+LR	River Cess	리버세스	リバーセス郡		Rivercess	Rivercess
+LR	Grand Gedeh	그랜드게데	グランドゲデ郡
+LS
+LS	Berea	베레아 구	ベレア県
+LS	Maseru	마세루 구	マセル県
+LS	Mohale's Hoek	모할레스후크 구	モハレス・フーク県
+LS	Quthing	쿠팅 구	クティング県
+LS	Leribe	레리베 구	レリベ県
+LS	Mokhotlong	모코틀롱 구	モコトロング県
+LS	Thaba-Tseka	타바체카 구	ターバ・ツェーカ県
+LS	Mafeteng	마페텡 구	マフェテング県
+LT	Alytus	알리타우스	アリートゥス郡			Alytaus
+LT	Kaunas	카우나스	カウナス県
+LT	Marijampolė	마리얌폴레	マリヤーンポレ県
+LT	Panevėžys	파네베지스	パネヴェジース県
+LT	Šiauliai	샤울랴이	シャウレイ県
+LT	Tauragė	타우라게	タウラゲ県
+LT	Utena	우테나	ウテナ県
+LT	Vilnius	빌뉴스	ヴィリニュス県		Vilna
+LT	Klaipėda	클라이페다	クライペダ県
+LT	Telšiai	텔샤이	テルシェイ県
+LU
+LU	Diekirch	디키르히 구	ディーキルヒ広域行政区
+LU	Luxembourg	룩셈부르크	ルクセンブルグ		Luxemburgo
+LV	Balvi	발비 시	バルヴィ
+LV	Krāslava	크라슬라바 시	クラスラヴァ
+LV	Ludza	루자 시	ルヅァ
+LV	Saldus	살두스 시	サルドゥス
+LV	Alūksne	알룩스네 시	アルークスネ
+LV	Valka	발카스	ヴァルカス		Valkas	Valkas
+LV	Bauska	바우스카 시	バウスカ
+LV	Cēsis	체시스 시	ツェースィス
+LV	Dobele	도벨레 시	ドベレ
+LV	Gulbene	굴베네 시	グルベネ
+LV	Jēkabpils	예캅필스	イェーカブピルス
+LV	Limbaži	림바지 시	リンバジ
+LV	Madona	마도나 시	マドゥアナ
+LV	Ogre	오그레 시	ウアグレ
+LV	Preiļi	프레일리 시	プレイリ
+LV	Talsi	탈시 시	タルスィ
+LV	Tukums	투쿰스 시	トゥクムス
+LV	Valmiera	발미에라	ヴァルミエラ
+LV	Riga	리가	リガ
+LV	Liepāja	리예파야	リエパーヤ
+LV	Jelgava	옐가바	イェルガヴァ
+LV	Daugavpils	다우가프필스	ダウガフピルス
+LV	Rēzekne	레제크네	レーゼクネ
+LV	Ventspils	벤츠필스	ヴェンツピルス
+LV	Kuldīga	쿨디가 시	クルディーガ
+LV	Aizpute	아이스푸테 시	アイズプテ
+LV	Aizkraukle	아이스크라우클레 시	アイズクラウクレ		Municipio de Aizkraukle
+LV	Kārsava	카르사바 시	カールサヴァ
+LV	Līvāni	리바니 시	リーヴァーニ
+LV	Ādaži	아다지 시	アーダジ
+LV	Ikskile	익스킬레스	イクシレ			Ikskiles
+LV	Jūrmala	유르말라	ユールマラ
+LV	Ķekava	체카바 시	キェカワ
+LV	Lielvārde	리엘바르데 시	リエルワールデ
+LV	Olaine	올라이네 시	ウアライネ
+LV	Salaspils	살라스필스 시	サラスピルス
+LV	Saulkrasti	사울크라스티 시	サウルクラスチ
+LV	Sigulda	시굴다 시	スィグルダ
+LV	Stopiņi	스토피니 시	ストゥアピニ
+LV	Valmiera	발미에라	ヴァルミエラ
+LV	Valmiera	발미에라	ヴァルミエラ
+LY	Ghadames	가다미스	グダーミス		Ghadamis	Ghadamis
+LY	Jufra	알주프라	ジュフラ県		Al Jufrah
+LY	Kufra	알쿠프라	クフラ県		Al Kufrah	Al Kufrah
+LY	Murqub	알무르굽	ムルクブ県		Al Murgub
+LY	Ash Shati	애쉬 샤티	アッシュシャチ
+LY	Ghat	가트	ガート県
+LY	Murzuq	무르주크	ムルズク県		Murzuk
+LY	Misrata	미스라타	ミスラタ県		Misurata
+LY	Sabha	세바	サブハー県
+LY	Jafara	알즈파라	ジファーラ県		Al Jfara
+LY	Nuqat al Khams	안누카트알캄스	ヌカート・アル・ハムス県		An Nuqat al Khams	An Nuqat al Khams
+LY	Zawiya	앗자위야	ザーウィヤ県		Zauiya
+LY	Mizdah	미즈다	メスダ
+LY	Tripoli District	타주라 와 안 나와히 알 아르바	タジュラ・ワアン・ナワヒ・アル・アルバ		Tajura' wa an Nawahi al Arba	Tajura wa an Nawahi al Arba
+LY	Marj	알마르즈	マルジュ県		Al Marj
+LY	Jabal al Akhdar	알자발알아크다르	ジャバル・アル・アフダル県		Al Jabal al Akhdar	Al Jabal al Akhdar
+LY	Ajdabiya	아즈다비야 지구	アジュダービヤー
+LY	Benghazi	벵가지	ベンガジ		Bengasi
+LY	Sirte	시르테	スルト県			Surt
+LY	Al Qubbah	알 쿠바	アル・クバ		Al Quba
+LY	Butnan	알부트난	ブトナーン県		Al Butnan	Al Butnan
+LY	Wadi al Hayaa	와디알하야	ワジ・アル・ハヤー県		Wadi Al Hayaa
+MA	Tangier-Tetouan	탕헤르테투안 지방	タンジェ＝テトゥアン地方		Tánger-Tetuán	Tangier-Tétouan
+MA	Fès-méknas-boulmane	페스불만 지방	フェズ・ブルマーヌ地方		Fez-Bulmán	Fès-Boulemane
+MA	Taza-Al Hoceïma-Taounate	타자알호세이마타우나트 지방	タザ＝アル・ホセイマ＝タウナート地方		Taza-Alhucemas-Taunat	Taza-Al Hoceima-Taounate
+MA	Gharb-Chrarda-Béni Hssen	가르브슈라르다베니흐센 지방	ガルブ＝チャラルダ＝ベニ・ハッセン地方		Garb-Chrarda-Beni Hsen
+MA	Chaouia-Ouardigha	샤위야와르디가 지방	シャウイア＝ウアルディガ地方		Chauía-Uardiga
+MA	Grand Casablanca	대카사블랑카 지방	グラン・カサブランカ地方		Gran Casablanca
+MA	Rabat-Salé-Zemmour-Zaër	라바트살레젬무르자에르 지방	ラバト＝サレ＝ゼムール＝ザイール地方		Rabat-Salé-Zemur-Zaer	Rabat-Salé-Zemmour-Zaer
+MA	Meknès-Tafilalet	메크네스타필랄레트 지방	メクネス＝タフィラルト地方		Mequinez-Tafilalet
+MA	Tadla-Azilal	타들라아질랄 지방	タドラ＝アジラル地方
+MA	Oriental	오리앙탈 지방	オリアンタル地方
+MA	Suss-Massa-Draa	수스마사드라 지방	スース＝マサ＝ドラア地方		Sus-Masa-Draa	Souss-Massa-Draâ
+MA	Marrakesh-Tensift-El Haouz	마라케시텐시프트엘하우즈 지방	マラケシュ＝タンシフト＝アルハウズ地方		Marrakech-Tensift-Al Hauz	Marrakech-Tensift-El Haouz
+MA	Doukkala Abda	두칼라압다 지방	ドゥカラ＝アブダ地方		Dukala-Abda	Doukkala-Abda
+MA	Laâyoune-Boujdour-Sakia El Hamra	라윤부즈두르사키아엘함라 지방	アイウン＝ブジュール＝サキア・エル・ハムラ地方		El Aaiún-Bojador-Saguia el Hamra
+MA	Guelmim-Es Semara	겔밈에스스마라 지방	ゲルミン＝エス・スマラ地方		Guelmim-Esmara
+MA	Oued Ed-Dahab	우에드 에드 다합	オウィド・エッ＝ダハブ州		Río de Oro-Dajla
+MC	Monaco	모나코빌	モナコ・ヴィル		Monaco-Ville	Monako
+MD
+MD	Briceni	브리체니 구	ブリチェニー県
+MD	Dondușeni	돈두셰니 구	ドンドゥセニ県
+MD	Edineț	에디네츠 구	エディネツ県
+MD	Ocnița	오크니차 구	オクニタ県
+MD	Rîșcani	르슈카니 구	リスカニ県
+MD	Bălți	벌치	バルツィ
+MD	Drochia	드로키아 구	ドロキア県
+MD	Fălești	펄레슈티 구	ファレシュティ県
+MD	Glodeni	글로데니 구	グロデニ県
+MD	Sîngerei	슨제레이 구	シンジェレイ県
+MD	Ungheni	운게니 구	ウンゲニ県
+MD	Cahul	카훌 구	カフル県
+MD	Taraclia	타라클리아 구	タラクリア県
+MD	Comrat	콤랫	コムラト
+MD	Chișinău	키시너우	キシナウ		Chisináu	Kishinev
+MD	Transnistria	스틴가 니스트룰루이	スティンガ・ニストゥルルイ		Stînga Nistrului	Stinga Nistrului
+MD	Anenii Noi	아네니노이 구	アネニイ・ノイ県
+MD	Cantemir	칸테미르 구	カンテミール県
+MD	Călărași	컬러라시	カララシ県
+MD	Cimișlia	치미슐리아 구	チミシリア県
+MD	Criuleni	크리울레니 구	クリウレニ県
+MD	Florești	플로레슈티 구	フロレシュティ県
+MD	Grigoriopol	그리고리오폴	グリゴリオポル
+MD	Transnistria	트란스니스트리아	トランスニストリア
+MD	Hîncești	흔체슈티 구	ヒンチェシュティ県
+MD	Ialoveni	이알로베니 구	ヤロベニ県
+MD	Leova	레오바 구	レオバ県
+MD	Nisporeni	니스포레니 구	ニスポレニ県
+MD	Orhei	오르헤이 구	オルゲイ県
+MD	Rezina	레지나 구	レジナ県
+MD	Rezina	레지나	レジナ
+MD	Șoldănești	숄더네슈티 구	ソルダネシュティ県
+MD	Strășeni	스트러셰니 구	ストラセニ県
+MD	Telenești	텔레네슈티 구	テレネシュティ県
+MD	Căușeni	커우셰니 구	カウシェニ県
+MD	Bender	벤데르	ベンデル
+MD	Ștefan Vodă	슈테판보더 구	シュテファン・ボーダ県
+MD	Camenca	카멩카	カメンカ
+MD	Soroca	소로카 구	ソロカ県
+ME
+ME	Bar	바 지방 자치제	バール		Municipio de Bar
+ME	Ulcinj	울치니 지방 자치제	ウルツィニ		Municipio de Ulcinj
+ME	Budva	부드바 지방 자치제	ブドヴァ		Municipio de Budva
+ME	Cetinje	체티녜 지방 자치제	ツェティニェ		Municipio de Cetinje
+ME	Rožaje	로자제	ロジャイェ
+ME	Plav	플라브 지방 자치제	プラヴ		Municipio de Plav
+ME	Herceg Novi	헤르체그노비	ヘルツェグ・ノヴィ		Municipio de Herceg Novi
+ME	Kotor	코토르	コトル		Municipio de Kotor
+ME	Andrijevica	안드리예비차 지방 자치제	アンドリイェヴィツァ		Municipio de Andrijevica
+ME	Berane	베라네 지방 자치제	ベラネ		Municipio de Berane
+ME	Bijelo Polje	비옐로폴레	ビイェロ・ポリェ		Municipio de Bijelo Polje
+ME	Danilovgrad	다닐로브그라드 지방 자치제	ダニロヴグラード		Municipio de Danilovgrad
+ME	Kolašin	콜라신 지방 자치제	コラシン
+ME	Mojkovac	모이코바츠 지방 자치제	モイコヴァツ		Municipio de Mojkovac
+ME	Nikšić	닉시치 지방 자치제	ニクシチ
+ME	Plužine	플루지네 지방 자치제	プルジネ
+ME	Pljevlja	플레블라 지방 자치제	プリェヴリャ		Municipio de Pljevlja
+ME	Podgorica	포드고리차	ポドゴリツァ		Municipio de Podgorica
+ME	Šavnik	샤브니크 지방 자치제	シャヴニク
+ME	Žabljak	자블라크 지방 자치제	ジャブリャク
+MF	Saint Martin	생마르탱	サン・マルタン		San Martín
+MG	Toamasina	토아마시나	トアマシナ州
+MG	Amoron'i Mania	아모로니 매니아	アモロニ・マニア
+MG	Antananarivo	안타나나리보	アンタナナリボ州
+MG	Toamasina	토아마시나	トアマシナ州
+MG	Androy	안드로이	アンドロワ
+MG	Anosy	아노시	アノジー
+MG	Atsimo-Andrefana	아시모-안드레파나	アンモ・アンドルファナ		Atsimo-Atsinanana
+MG	Atsimo-Atsinanana	아시모-앗시나나나	アンモ・アットナーナナ
+MG	Toamasina	토아마시나	トアマシナ州
+MG	Betsiboka	벳시보카	ベシボカ
+MG	Boeny	보니	ブニー
+MG	Antananarivo	안타나나리보	アンタナナリボ州
+MG	Diana	다이아나	ダイアナ
+MG	Haute Matsiatra	오트 마티아트라	オート・マジーアラ
+MG	Ihorombe	이호롬베	イオロンブ
+MG	Antananarivo	안타나나리보	アンタナナリボ州
+MG	Melaky	멜라키	メラキー
+MG	Menabe	메나베	メナベ
+MG	Sava	사바	サバ
+MG	Sofia	소피아	ソフィア
+MG	Antananarivo	안타나나리보	アンタナナリボ州
+MG	Vatovavy-Fitovinany	바토바비-피토비나니	ヴァトヴァヴィー・フィトヴィナニー
+MH
+MH	Ralik Chain	라일릭 체인	ラリック列島		Cadena Ralik	Railik Chain
+MH	Ratak Chain	라타크 열도	ラタック列島
+MK	Resen	레센 시	レセン
+MK	Vevčani	베브차니 시	ヴェヴチャニ
+MK	Bitola	비톨라 시	ビトラ
+MK	Demir Hisar	데미르히사르 시	デミル・ヒサル
+MK	Ohrid	오흐리드 시	オフリド
+MK	Debarca	데바르차 시	デバルツァ
+MK	Plasnica	플라스니차 시	プラスニツァ
+MK	Prilep	프릴레프 시	プリレプ
+MK	Probištip	프로비슈티프 시	プロビシュティプ
+MK	Radoviš	라도비시 시	ラドヴィシュ
+MK	Kriva Palanka	크리바팔란카 시	クリヴァ・パランカ
+MK	Rosoman	로소만 시	ロソマン
+MK	Staro Nagoričane	스타로나고리차네 시	スタロ・ナゴリチャネ
+MK	Štip	슈티프 시	シュティプ
+MK	Čair	차이르 시	チャイル
+MK	Sveti Nikole	스베티니콜레 시	スヴェティ・ニコレ
+MK	Veles	벨레스 시	ヴェレス
+MK	Zelenikovo	젤레니코보 시	ゼレニコヴォ
+MK	Želino	젤리노 시	ジェリノ
+MK	Aračinovo	아라치노보 시	アラチノヴォ
+MK	Lipkovo	립코보 시	リプコヴォ
+MK	Butel	부텔 시	ブテル
+MK	Čaška	차슈카 시	チャシュカ
+MK	Zrnovci	즈르노프치 시	ズルノヴツィ
+MK	Čučer-Sandevo	추체르산데보 시	チュチェル・サンデヴォ
+MK	Demir Kapija	데미르카피야 시	デミル・カピヤ
+MK	Dolneni	돌네니 시	ドルネニ
+MK	Gradsko	그라드스코 시	グラドスコ
+MK	Lozovo	로조보 시	ロゾヴォ
+MK	Konče	콘체 시	コンチェ
+MK	Ilinden	일린덴 시	イリンデン
+MK	Karbinci	카르빈치 시	カルビンツィ
+MK	Kavadarci	카바다르치 시	カヴァダルツィ
+MK	Aerodrom	아에로드롬 시	アエロドロム
+MK	Kisela Voda	키셀라보다 시	キセラ・ボーダ
+MK	Kočani	코차니 시	クアツェーニ
+MK	Kratovo	크라토보 시	クラトヴォ
+MK	Krivogaštani	크리보가슈타니 시	クリヴォガシュタニ
+MK	Kruševo	크루셰보 시	クルシェヴォ
+MK	Kumanovo	쿠마노보 시	クマノヴォ
+MK	Makedonski Brod	마케돈스키브로드 시	マケドンスキ・ブロド
+MK	Mogila	모길라 시	モギラ
+MK	Negotino	네고티노 시	ネゴティノ
+MK	Novaci	노바치 시	ノヴァツィ
+MK	Gjorče Petrov	조르체페트로프 시	ジョルチェ・ペトロフ
+MK	Zajas	자야스 시	ザヤス
+MK	Centar Župa	첸타르주파 시	ツェンタル・ジュパ
+MK	Debar	데바르 시	デバル
+MK	Kičevo	키체보 시	キチェボ
+MK	Mavrovo and Rostuša	마브로보 로스투샤 시	マヴロヴォ・ロストゥシャ
+MK	Tearce	테아르체 시	テアルツェ
+MK	Tetovo	테토보 시	テトヴォ
+MK	Vrapčište	브랍치슈테 시	ヴラプチシュテ
+MK	Bogovinje	보고비네 시	ボゴヴィニェ
+MK	Gostivar	고스티바르 시	ゴスティヴァル
+MK	Strumica	스트루미차 시	ストルミツァ
+MK	Valandovo	발란도보 시	ヴァランドヴォ
+MK	Vasilevo	바실레보 시	ヴァシレヴォ
+MK	Bogdanci	보그단치 시	ボグダンツィ
+MK	Bosilovo	보실로보 시	ボシロヴォ
+MK	Gevgelija	게브겔리야 시	ゲヴゲリヤ
+MK	Novo Selo	노보셀로 시	ノヴォ・セロ
+MK	Dojran	도이란 시	ドイラン
+MK	Vinica	비니차 시	ヴィニツァ
+MK	Berovo	베로보 시	ベロヴォ
+MK	Delčevo	델체보 시	デルチェヴォ
+MK	Makedonska Kamenica	마케돈스카카메니차 시	マケドンスカ・カメニツァ
+MK	Pehčevo	페흐체보 시	ペフチェヴォ
+MK	Struga	스트루가 시	ストルガ基礎自治体
+MK	Rankovce	란코프체 시	ランコヴツェ
+ML	Tombouctou	통북투	トンブクトゥ州		Tombuctú	Timbuktu
+ML	Kidal	키달	キダル州
+ML	Gao	가오	ガオ州
+ML	Bamako	바마코	バマコ
+ML	Kayes	케이스	カイ州
+ML	Wassoulou	시카소	シカソ州			Sikasso
+ML	Mopti	몹티	モプティ州
+ML	Ségou	세구	セグー州		Segú
+ML	Koulikoro	쿨리코로	クリコロ州		Kulikoró
+MM	Kayah State	카야	カヤー州		Kayah	Negara Bagian Kayah
+MM	Kayin State	카인	カレン州		Kayin	Negara Bagian Kayin
+MM	Mandalay	만달레이 구	マンダレー管区
+MM	Bago	바고 구	バゴー管区
+MM	Yangon	양곤 구	ヤンゴン管区
+MM	Mon State	몬	モン州		Estado Mon
+MM	Rakhine State	라카인	ラカイン州		Rakhine	Negara Bagian Rakhine
+MM	Chin State	친	チン州		Chin	Negara Bagian Chin
+MM	Ayeyarwady	에야와디 구	エーヤワディ管区
+MM	Magway	마궤 구	マグウェ管区
+MM	Shan State	샨	シャン州		Shan	Negara Bagian Shan
+MM	Tanintharyi	타닌타리 구	タニンダーイー管区
+MM	Kachin State	카친	カチン州		Estado Kachin	Negara Bagian Kachin
+MM	Sagaing	사가잉 구	ザガイン管区		División de Sagaing
+MN	Bayan-Ölgii	바잉울기	バヤン・ウルギー県		Bayan-Ölgiy
+MN	Dornogovi	더르너고비	ドルノゴビ県
+MN	Ömnögovi	으므느고비	ウムヌゴビ県
+MN	Khentii	헹티	ヘンティー県		Hentiy
+MN	Arkhangai	아르항가이	アルハンガイ県		Arhangay
+MN	Bayankhongor	바잉헝거르	バヤンホンゴル県		Bayanhongor
+MN	Zavkhan	자브항	ザブハン県		Zavhan
+MN	Govi-Altai	고비알타이	ゴビ・アルタイ県		Govi-Altay
+MN	Khovd	허브드	ホブド県		Hovd
+MN	Khövsgöl	흐브스글	フブスグル県		Hövsgöl
+MN	Uvs	오브스	オブス県
+MN	Bulgan	볼간	ボルガン県
+MN	Orkhon	오르홍	オルホン県		Orhon
+MN	Dundgovi	동드고비	ドンドゴビ県
+MN	Selenge	셀렝게	セレンゲ県
+MN	Övörkhangai	으브르항가이	ウブルハンガイ県		Övörhangay
+MN	Darkhan-Uul	다르항올	ダルハン・オール県		Darhan-Uul
+MN	Töv	투브	トゥブ県
+MN	Ulaanbaatar	울란바토르	ウランバートル		Ulán Bator	Ulan Bator
+MN	Dornod	더르너드	ドルノド県
+MN	Sükhbaatar	수흐바타르	スフバートル県		Sühbaatar
+MO	Macau	마카오	マカオ		Macao	Makau
+MP	Tinian	티니안	テニアン		Tinián
+MP	Saipan	사이판	サイパン		Saipán
+MQ
+MR	Tiris Zemmour	티리스젬무르	ティリス・ゼムール州		Tiris Zemmur
+MR	Brakna	브라크나	ブラクナ州
+MR	Dakhlet Nouadhibou	다클레트누아디부	ダフレト・ヌアジブ州		Dajlet Nuadibú
+MR	Inchiri	인시리	インシリ州
+MR	Nouakchott	누악쇼트	ヌアクショット		Nuakchot
+MR	Trarza	트라르자	トラルザ州
+MR	Assaba	아사바	アサバ州
+MR	Guidimaka	기디마카	ギディマカ州
+MR	Gorgol	고르골	ゴルゴル州
+MR	Adrar	아드라르	アドラル州
+MR	Hodh Ech Chargui	호드에슈샤르기	ホズ・エッ・シャルギ州		Hod Oriental
+MR	Hodh El Gharbi	호드엘가르비	ホズ・エル・ガルビ州		Hod Occidental
+MR	Tagant	타간트	タガント州
+MS	Saint Anthony	세인트 안토니오	セントアンソニー		San Antonio
+MS	Saint Peter	세인트 피터	セントピーター		San Pedro
+MT
+MT	Attard	아타르트	アタード
+MT	Mtarfa	므타르파	イムタルファ
+MT	Rabat	라바트	ラバト
+MT	Mġarr	므자르	イムジャー
+MT	Mellieħa	멜리하	メリッハ
+MT	St. Paul's Bay	산파울일바하르	セントポールズ・ベイ
+MT	Mosta	모스타	モスタ
+MT	Naxxar	나샤르	ナッシャー
+MT	Lija	리야	リーヤ
+MT	Iklin	이클린	イキリン
+MT	Għargħur	아르우르	アーウール
+MT	Pembroke	펨브로크	ペンブローク
+MT	St. Julian's	산질리안	センジュリアン		San Julián
+MT	Sliema	슬리마	スリマ
+MT	San Ġwann	산즈완	サンジュワン
+MT	Gżira	그지라	グジラ
+MT	Birkirkara	비르키르카라	ビルキルカラ
+MT	Msida	므시다	イムシーダ
+MT	Ta' Xbiex	타시비시	タシビイシェ
+MT	Santa Venera	산타베네라	サンタヴェネラ
+MT	Ħamrun	함룬	ハムルーン
+MT	Qormi	오르미	オルミ
+MT	Żebbuġ Gozo	제부치	ゼブージ
+MT	Dingli	딩글리	ディングリ
+MT	Siġġiewi	시지위	シッジウィー
+MT	Valletta	발레타	バレッタ		La Valeta
+MT	Kalkara	칼카라	カルカラ
+MT	Birgu	비르구	ビルグ
+MT	Xgħajra	샤이라	シャイラ
+MT	Senglea	셍글레아	イシーラ
+MT	Żabbar	자바르	ザッパール
+MT	Marsa	마르사	マルサ
+MT	Fgura	프구라	フグーラ
+MT	Tarxien	타르신	タルシーン
+MT	Żejtun	제이툰	ゼイトゥン
+MT	Marsaxlokk	마르사실로크	マルサシロク
+MT	Luqa	루아	ルア
+MT	Santa Luċija	산타루치야	サンタルーチャ
+MT	Għaxaq	아샤	アーシャ
+MT	Birżebbuġa	비르제부자	ビルゼブジャ
+MT	Mqabba	므아바	アッバ
+MT	Kirkop	키르코프	キルコップ
+MT	Safi	사피	サーフィ
+MT	Qrendi	렌디	レンディ
+MT	Żurrieq	주리	ズッリー
+MT	Saint Lawrence	산라우렌츠	サン・ローレンツ		San Lawrenz
+MT	Għarb	아르프	アーブ
+MT	Żebbuġ	세부에	ゼバグ		Zebbug	Zebbug
+MT	Xagħra	샤라	シャーラ
+MT	Nadur	나두르	ナドゥール
+MT	Kerċem	케르쳄	ケルチャム
+MT	Victoria	빅토리아	ラバット
+MT	Munxar	문샤르	ムンシー
+MT	Sannat	산나트	サンナット
+MT	Xewkija	셰우키야	シェウキーヤ
+MT	Għajnsielem	아인실렘	アインシーレム
+MU
+MU	Beau Bassin-Rose Hill	보베이신로즈힐	ボーバッサン・ローズヒル
+MU	Curepipe	쿠레피페	キュールピップ
+MU	Flacq	플라크 구	フラック県
+MU	Grand Port	그랑포르 구	グラン・ポール県
+MU	Moka	모카 구	モカ県
+MU	Pamplemousses	팜플레무스 구	パンプルムース県
+MU	Plaines Wilhems	플랭윌렐름 구	プレーン・ウィルヘルム県
+MU	Port Louis	포트루이스 구	ポートルイス県
+MU	Port Louis	포트루이스	ポートルイス
+MU	Quatre Bornes	쿠아트레 보르네	カトル・ボルヌ
+MU	Rivière du Rempart	리비에르뒤랑파르 구	リヴィエール・デュ・ランパール県
+MU	Rivière Noire	블랙리버 구	ブラックリバー県		Black River
+MU	Rodrigues	로드리게스섬	ロドリゲス島
+MU	Savanne	사반 구	サバンナ県
+MU	Vacoas-Phoenix	바코아스피닉스	ヴァコア・フェニックス
+MV
+MV	Malé	말레	マレ
+MV	Laamu Atoll	라무 환초	ラーム環礁		Atolón Laamu	Atol Laamu
+MW	Chitipa	치티파 현	チティパ県
+MW	Chitipa	치티파 현	チティパ県
+MW	Kasungu	카숭구 현	カスング県
+MW	Mzimba	음짐바 현	ムジンバ県
+MW	Nkhata Bay	은카타베이 현	カタベイ県
+MW	Nkhotakota	은코타코타 현	コタコタ県
+MW	Rumphi	룸피 현	ルンピ県
+MW	Dedza	데자 현	デッザ県
+MW	Dowa	도와 현	ドーワ県
+MW	Lilongwe	릴롱궤 현	リロングウェ県
+MW	Mangochi	망고치 현	マンゴチ県
+MW	Mchinji	음친지 현	ムチンジ県
+MW	Ntcheu	은체우 현	ンチェウ県
+MW	Ntchisi	은치시 현	ンチシ県
+MW	Salima	살리마 현	サリマ県
+MW	Balaka	발라카 현	バラカ県
+MW	Chikwawa	치콰와 현	チクワワ県
+MW	Thyolo	티올로 현	チョロ県
+MW	Nsanje	은산제 현	ンサンジェ県
+MW	Zomba	좀바 현	ゾンバ県
+MW	Blantyre	블랜타이어 현	ブランタイヤ県
+MW	Mwanza	음완자 현	ムワンザ県
+MW	Mulanje	물란제 현	ムランジェ県
+MW	Phalombe	팔롬베 현	パロンベ県
+MW	Likoma	리코마 현	リコマ県
+MX	Baja California	바하칼리포르니아	バハ・カリフォルニア州
+MX	Baja California Sur	바하칼리포르니아수르	バハ・カリフォルニア・スル州
+MX	Coahuila	코아우일라	コアウイラ州		Coahuila de Zaragoza
+MX	Chihuahua	치와와	チワワ州
+MX	Durango	두랑고	ドゥランゴ州
+MX	Sinaloa	시날로아	シナロア州
+MX	Sonora	소노라	ソノラ州
+MX	Zacatecas	사카테카스	サカテカス州
+MX	Nuevo León	누에보레온	ヌエボ・レオン州			León Baru
+MX	San Luis Potosí	산루이스포토시	サン・ルイス・ポトシ州
+MX	Tamaulipas	타마울리파스	タマウリパス州
+MX	Aguascalientes	아과스칼리엔테스	アグアスカリエンテス州
+MX	Colima	콜리마	コリマ州
+MX	Jalisco	할리스코	ハリスコ州
+MX	Michoacán	미초아칸	ミチョアカン州
+MX	Nayarit	나야리트	ナヤリット州
+MX	Campeche	캄페체	カンペチェ州
+MX	Oaxaca	오아하카	オアハカ州
+MX	Puebla	푸에블라	プエブラ州
+MX	Tabasco	타바스코	タバスコ州
+MX	Tlaxcala	틀락스칼라	トラスカラ州
+MX	Mexico	멕시코시티	メキシコシティ		México	Kota Meksiko
+MX	Guanajuato	과나후아토	グアナフアト州
+MX	Guerrero	게레로	ゲレーロ州
+MX	Hidalgo	이달고	イダルゴ州
+MX	State of Mexico	멕시코	メヒコ州		Estado de México	Meksiko
+MX	Morelos	모렐로스	モレロス州
+MX	Querétaro	케레타로	ケレタロ州
+MX	Veracruz	베라크루스	ベラクルス州		Estado de Veracruz
+MX	Chiapas	치아파스	チアパス州
+MX	Quintana Roo	킨타나로오	キンタナ・ロー州
+MX	Yucatán	유카탄	ユカタン州
+MY	Perak	페락	ペラ州
+MY	Penang	피낭	ペナン州			Pulau Pinang
+MY	Kedah	크다	ケダ州
+MY	Perlis	프를리스	プルリス州
+MY	Johor	조호르	ジョホール州
+MY	Kelantan	클란탄	クランタン州
+MY	Melaka	믈라카	ムラカ州		Malaca
+MY	Negeri Sembilan	느그리슴빌란	ヌグリ・スンビラン州
+MY	Pahang	파항	パハン州
+MY	Selangor	슬랑오르	セランゴール州
+MY	Terengganu	트렝가누	トレンガヌ州
+MY	Sabah	사바	サバ州
+MY	Sarawak	사라왁	サラワク州			Serawak
+MY	Kuala Lumpur	쿠알라룸푸르	クアラルンプール
+MY	Putrajaya	푸트라자야	プトラジャヤ
+MY	Labuan	라부안	ラブアン
+MZ	Tete	테트	テテ州
+MZ	Manica	마니카	マニッカ州
+MZ	Cabo Delgado	카부델가두	カボ・デルガード州
+MZ	Niassa	니아사	ニアサ州
+MZ	Nampula	남풀라	ナンプーラ州
+MZ	Gaza	가자	ガザ州
+MZ	Sofala	소팔라	ソファラ州
+MZ	Zambezia	잠베지아	ザンベジア州
+MZ	Inhambane	이냠바느	イニャンバネ州
+MZ	Maputo	마푸토	マプート州
+MZ	Maputo	마푸투	マプト
+NA	Karas	카라스	カラス州			Wilayah Karas
+NA	Hardap	하르다프	ハルダプ州			Wilayah Hardap
+NA	Khomas	호마스	ホマス州			Wilayah Khomas
+NA	Kunene	쿠네네	クネネ州			Wilayah Kunene
+NA	Erongo	에롱고	エロンゴ州			Wilayah Erongo
+NA	Otjozondjupa	오초존주파	オチョソンデュパ州			Wilayah Otjozondjupa
+NA	Omusati	오무사티	オムサティ州			Wilayah Omusati
+NA	Oshana	오샤나	オシャナ州			Wilayah Oshana
+NA	Ohangwena	오항궤나	オハングウェナ州			Wilayah Ohangwena
+NA	Omaheke	오마헤케	オマヘケ州
+NA	Kavango	카방고	カバンゴ州			Wilayah Kavango
+NA	Oshikoto	오시코토	オシコト州			Wilayah Oshikoto
+NA	Zambezi	카프리비	カプリビ州		Caprivi	Wilayah Zambezi
+NC	Loyalty Islands	로열티 제도	ロイヤルティ諸島		La Loyalty Islands	Kepulauan Loyalty
+NC	South	남쪽	南部州		Sur	Sud
+NC	North	북쪽	北部州		Norte	Nord
+NE	Tillabéri	틸라베리	ティラベリ州
+NE	Diffa	디파	ディファ州
+NE	Agadez	아가데즈	アガデス州
+NE	Maradi	마라디	マラディ州
+NE	Zinder	잔데르	ザンデール州
+NE	Dosso	도소	ドッソ州
+NE	Niamey	니아메	ニアメ
+NE	Tahoua	타우아	タウア州
+NF	Norfolk Island	노퍽 아일랜드	ノーフォーク島		Isla Norfolk	Pulau Norfolk
+NG	Borno State	보르노	ボルノ州		Borno	Borno
+NG	Abia State	아비아	アビア州		Abia	Abia
+NG	Akwa Ibom State	아콰이봄	アクワ・イボム州		Akwa Ibom	Akwa Ibom
+NG	Imo State	이모	イモ州		Imo	Imo
+NG	Rivers State	리버스	リバーズ州		Rivers	Rivers
+NG	Bayelsa State	바이엘사	バイエルサ州		Bayelsa	Bayelsa
+NG	Benue State	베누에	ベヌエ州		Benue	Benue
+NG	Cross River State	크로스리버	クロスリバー州		Cross River	Cross River
+NG	Taraba State	타라바	タラバ州		Taraba	Taraba
+NG	Kwara State	콰라	クワラ州		Kwara	Kwara
+NG	Lagos	라고스	ラゴス州		Estado de Lagos
+NG	Niger State	나이저	ナイジャ州		Níger	Niger
+NG	Ogun State	오군	オグン州		Ogun	Ogun
+NG	Ondo State	온도	オンド州		Ondo	Ondo
+NG	Ekiti State	에키티	エキティ州		Ekiti	Ekiti
+NG	Osun State	오순	オスン州		Osun	Osun
+NG	Oyo State	오요	オヨ州		Oyo	Oyo
+NG	Anambra State	아남브라	アナンブラ州		Anambra	Anambra
+NG	Bauchi State	바우치	バウチ州		Bauchi	Bauchi
+NG	Gombe State	곰베	ゴンベ州		Gombe	Gombe
+NG	Delta State	델타	デルタ州		Delta	Delta
+NG	Edo State	에도	エド州		Edo	Edo
+NG	Enugu State	에누구	エヌグ州		Enugu	Enugu
+NG	Ebonyi State	에보니	エボニ州		Ebonyi	Ebonyi
+NG	Kaduna State	카두나	カドゥナ州		Kaduna	Kaduna
+NG	Kogi State	코기	コギ州		Kogi	Kogi
+NG	Plateau State	플래토	プラトー州		Plateau	Plateau
+NG	Nasarawa State	나사라와	ナサラワ州		Nasarawa	Nassarawa
+NG	Jigawa State	지가와	ジガワ州		Jigawa	Jigawa
+NG	Kano State	카노	カノ州		Estado de Kano	Kano
+NG	Katsina State	카치나	カツィナ州		Katsina	Katsina
+NG	Sokoto State	소코토	ソコト州		Sokoto	Sokoto
+NG	Zamfara State	잠파라	ザムファラ州		Zamfara	Zamfara
+NG	Yobe State	요베	ヨベ州		Yobe	Yobe
+NG	Kebbi State	케비	ケビ州		Kebbi	Kebbi
+NG	Adamawa State	아다마와	アダマワ州		Adamawa	Adamawa
+NG	Federal Capital Territory	연방 수도 지구	連邦首都地区		Territorio de la Capital Federal	Wilayah Ibu Kota Federal
+NI	Rivas	리바스	リバス県			Departemen Rivas
+NI	Río San Juan	리오산후안	リオ・サン・フアン県			Departemen Río San Juan
+NI	South Caribbean Coast	남아틀란티코 자치구	南アトランティコ自治地域		Autónoma de la Costa Caribe Sur	Atlántico Sur
+NI	Carazo	카라소	カラソ県			Departemen Carazo
+NI	Granada	그라나다	グラナダ県			Departemen Granada
+NI	Jinotega	히노테가	ヒノテガ県			Departemen Jinotega
+NI	North Caribbean Coast	북아틀란티코 자치구	北アトランティコ自治地域		Atlántico Norte	Atlántico Norte
+NI	León	레온	レオン県			Departemen León
+NI	Managua	마나과	マナグア県			Departemen Managua
+NI	Masaya	마사야	マサヤ県			Departemen Masaya
+NI	Chinandega	치난데가	チナンデガ県			Departemen Chinandega
+NI	Estelí	에스텔리	エステリ県			Departemen Estelí
+NI	Madriz	마드리스	マドリス県			Departemen Madriz
+NI	Matagalpa	마타갈파	マタガルパ県			Departemen Matagalpa
+NI	Nueva Segovia	누에바세고비아	ヌエバ・セゴビア県			Departemen Nueva Segovia
+NI	Boaco	보아코	ボアコ県			Departemen Boaco
+NI	Chontales	촌탈레스	チョンタレス県			Departemen Chontales
+NL	North Brabant	노르트브라반트	北ブラバント州		Brabante Septentrional	Brabant Utara
+NL	Utrecht	위트레흐트	ユトレヒト州
+NL	South Holland	자위트홀란트	南ホラント州		Holanda Meridional	Holland Selatan
+NL	North Holland	노르트홀란트	北ホラント州		Holanda Septentrional	Holland Utara
+NL	Drenthe	드렌터	ドレンテ州		Drente
+NL	Friesland	프리슬란트	フリースラント州		Frisia
+NL	Gelderland	헬데를란트	ヘルダーラント州		Güeldres
+NL	Groningen	흐로닝언	フローニンゲン州		Groninga
+NL	Limburg	림뷔르흐	リンブルフ州		Limburgo
+NL	Overijssel	오버레이설	オーファーアイセル州
+NL	Flevoland	플레볼란트	フレヴォラント州
+NL	Zeeland	제일란트	ゼーラント州		Zelanda
+NO	Finnmark	핀마르크	フィンマルク県
+NO	Nordland	노를란	ヌールラン県
+NO	Troms	트롬스	トロムス県
+NO	Møre og Romsdal	뫼레오그롬스달	ムーレ・オ・ロムスダール県
+NO	Sør-Trøndelag	쇠르트뢰넬라그	ソール・トロンデラーグ県
+NO	Aust-Agder	에우스트아그데르	アウスト・アグデル県
+NO	Hordaland	호르달란	ホルダラン県
+NO	Rogaland	로갈란	ローガラン県
+NO	Sogn og Fjordane	송노피오라네	ソグン・オ・フィヨーラネ県
+NO	Vest-Agder	베스트아그데르	ヴェスト・アグデル県
+NO	Akershus	아케르스후스	アーケシュフース県
+NO	Buskerud	부스케루	ブスケルー県
+NO	Hedmark	헤드마르크	ヘードマルク県
+NO	Oppland	오플란	オップラン県
+NO	Oslo	오슬로	オスロ
+NO	Telemark	텔레마르크	テレマルク県
+NO	Vestfold	베스트폴	ヴェストフォル県
+NO	Østfold	외스트폴	エストフォル県
+NO	Nord-Trøndelag	노르트뢰넬라그	ヌール・トロンデラーグ県
+NP	Gandaki Zone	간다키 구	ガンダキ県		Zona de Gandaki
+NP	Bheri Zone	베리 구	ベリ県		Zona de Bheri
+NP	Dhaulagiri Zone	다울라기리 구	ダウラギリ県		Zona de Dhawalagiri
+NP	Karnali Zone	카르날리 구	カルナリ県		Zona de Karnali
+NP	Lumbini Zone	룸비니 구	ルンビニ県		Zona de Lumbini	Lumbini
+NP	Mahakali Zone	마하칼리 구	マハカリ県		Zona de Mahakali
+NP	Seti Zone	세티 구	セティ県		Zona de Seti
+NP	Bagmati Zone	바그마티 구	バグマティ県		Zona de Bagmati	Zona Bagmati
+NP	Janakpur Zone	자낙푸르 구	ジャナクプル県		Zona de Janakpur
+NP	Narayani Zone	나라야니 구	ナラヤニ県		Zona de Narayani
+NP	Sagarmatha Zone	사가르마타 구	サガルマタ県		Zona de Sagarmatha
+NP	Bhojpur	보지푸르 지구	ボージプル郡
+NP	Mechi Zone	메치 구	メチ県		Zona de Mechi
+NP	Rapti Zone	랍티 구	ラプティ県		Zona de Rapti
+NR
+NR	Nibok	니보크 구	ニボク地区
+NR	Baiti	바이티 구	バイチ地区
+NR	Ijuw	이유브 구	イジュウ地区
+NR	Anibare	아니바레 구	アニバレ地区
+NU	Niue	니우에	ニウエ
+NZ	Manawatū-Whanganui	마너와투왕거누이 지방	マナワツ・ワンガヌイ地方		Manawatu-Wanganui	Wilayah Manawatu-Wanganui
+NZ	Gisborne	기즈번 지방	ギズボーン地方			Wilayah Gisborne
+NZ	Hawke's Bay	호크스베이 지방	ホークス・ベイ地方			Wilayah Hawke's Bay
+NZ	Auckland	오클랜드 지방	オークランド地方
+NZ	Bay of Plenty	베이오브플렌티 지방	ベイ・オブ・プレンティ			Wilayah Bay of Plenty
+NZ	Canterbury	캔터베리 지방	カンタベリー地方
+NZ	Marlborough	말버러 지방	マールボロ地方			Wilayah Marlborough
+NZ	Nelson	넬슨	ネルソン
+NZ	Tasman	태즈먼 지방	タスマン地方
+NZ	Northland	노스랜드 지방	ノースランド地方
+NZ	Taranaki	타라나키 지방	タラナキ地方
+NZ	West Coast	웨스트코스트 지방	ウェスト・コースト地方
+NZ	Otago	오타고 지방	オタゴ地方			Wilayah Otago
+NZ	Southland	사우스랜드 지방	サウスランド地方			Wilayah Southland
+NZ	Waikato	와이카토 지방	ワイカト地方
+NZ	Wellington	웰링턴 지방	ウェリントン地方			Wilayah Wellington
+NZ	Chatham Islands	채텀 제도	チャタム諸島		Islas Chatham	Kepulauan Chatham
+OM
+OM	Ad Dakhiliyah	다킬리야	ダーヒリーヤ行政区		Interior	Ad-Dakhiliyah
+OM	Al Wusta	중부	ウスタ行政区		Central	Al-Wusta
+OM	Dhofar	도파르	ドファール特別行政区
+OM	Ad Dhahirah	다히라	ザーヒラ行政区			Azh-Zhahirah Utara
+OM	Al Batinah North	알 바트나 노스	北バーティナ		Al Batnah North	Al Batinah Utara
+OM	Musandam	무산담	ムサンダム特別行政区
+OM	Muscat	무스카트	マスカット特別行政区			Muskat
+OM	Al Buraimi	부라이미	ブライミ特別行政区		Buraimi	Al-Buraimi
+OM	Ash Sharqiyah North	북동부	北シャルキーヤ地方		Norte del Ash Sharqiyah	Asy-Syarqiyah Utara
+OM	Al Batinah South	남바티나	南バーティナ地方		Al Batinah Sur	Al-Batinah Selatan
+PA
+PA	Chiriquí	치리키	チリキ県
+PA	Coclé	코클레	コクレ県
+PA	Colón	콜론	コロン県
+PA	Herrera	에레라	エレーラ県
+PA	Los Santos	로스산토스	ロス・サントス県
+PA	Panamá	파나마	パナマ県
+PA	Veraguas	베라과스	ベラグアス県
+PA	comarca Ngäbe-Buglé	보카스델토로	ボカス・デル・トーロ県			Bocas del Toro
+PA	Ngöbe-Buglé Comarca	응가베부글레 특구	ノベ・ブグレ自治区		Ngäbe-Buglé
+PA	Emberá-Wounaan Comarca	엠베라워우난 특구	エンベラ自治区		Emberá-Wounaan
+PE	Callao	칼라오	カヤオ特別区
+PE	Lambayeque	람바예케	ランバイエケ県
+PE	Piura	피우라	ピウラ県
+PE	Tumbes	툼베스	トゥンベス県
+PE	Apurímac	아푸리막	アプリマク県
+PE	Arequipa	아레키파	アレキパ県
+PE	Cusco Departament	쿠스코	クスコ県		Cusco	Cusco
+PE	Madre de Dios	마드레데디오스	マードレ・デ・ディオス県
+PE	Puno	푸노	プーノ県
+PE	Moquegua	모케과	モケグア県
+PE	Tacna	타크나	タクナ県
+PE	Áncash	앙카시	アンカシュ県			Ancash
+PE	Cajamarca	카하마르카	カハマルカ県
+PE	Huanuco	우아누코	ワヌコ県		Huánuco	Huánuco
+PE	La Libertad	라리베르타드	ラ・リベルタ県
+PE	Pasco	파스코	パスコ県
+PE	San Martín	산마르틴	サン・マルティン県
+PE	Ucayali	우카얄리	ウカヤリ県
+PE	Amazonas	아마소나스	アマソナス県
+PE	Loreto	로레토	ロレート県
+PE	Ayacucho	아야쿠초	アヤクーチョ県
+PE	Lima	리마 군	リマ郡
+PE	Huancavelica	우앙카벨리카	ワンカベリカ県
+PE	Ica	이카	イカ県
+PE	Junín	후닌	フニン県
+PE	Lima	리마 군	リマ郡
+PF
+PF	Windward Islands	윈드워드 아일랜즈	ウィンドワード諸島		Islas de Barlovento	Kepulauan Windward
+PF	Marquesas Islands	마르키즈 아일랜즈	マルキーズ諸島		Islas Marquesas	Kepulauan Marquesas
+PG
+PG	Enga	엥가	エンガ州
+PG	Madang	마당	マダン州
+PG	Sandaun	산다운	サンダウン州
+PG	Chimbu	심부	シンブ州		Simbu	Simbu
+PG	Eastern Highlands	이스턴하일랜즈	東部山岳州		Tierras Altas Orientales	Dataran Tinggi Timur
+PG	of Bougainville	부건빌 자치	ブーゲンビル州		Bougainville	Daerah Otonom Bougainville
+PG	Southern Highlands	서던하일랜즈	南部山岳州		Tierras Altas del Sur	Pegunungan Selatan
+PG	Western Highlands	웨스턴하일랜즈	西部山岳州		Tierras Altas Occidentales	Dataran Tinggi Barat
+PG	Western	서부	西部州		Occidental	Barat
+PG	East New Britain	동뉴브리튼	東ニューブリテン州		Nueva Bretaña del Este	Britania Baru Timur
+PG	Manus	마누스	マヌス州
+PG	Morobe	모로베	モロベ州
+PG	Port Moresby	포트모르즈비	ポートモレスビー		Puerto Moresby
+PG	Oro	오로	オロ州
+PG	West New Britain	서뉴브리튼	西ニューブリテン州		Nueva Bretaña del Oeste	Britania Baru Barat
+PH
+PH	Tawi-Tawi	타위타위	タウイタウイ
+PH	Bohol	보홀	ボホール
+PH	Cebu	세부	セブ		Cebú
+PH	Negros Oriental	동네그로스	東ネグロス
+PH	Siquijor	시키호르	シキホル
+PH	Negros Occidental	서네그로스	西ネグロス
+PH	Basilan	바실란	バシラン		Basilán
+PH	Zamboanga del Norte	북삼보앙가	北サンボアンガ
+PH	Zamboanga Sibugay	삼보앙가시부가이	サンボアンガ・シブガイ
+PH	Zamboanga del Sur	남삼보앙가	南サンボアンガ
+PH	Misamis Occidental	서미사미스	西ミサミス
+PH	Sulu	술루	スールー		Sulú
+PH	Aklan	아클란	アクラン
+PH	Antique	안티케	アンティーケ
+PH	Capiz	카피스	カピス		Cápiz
+PH	Iloilo	일로일로	イロイロ		Iloílo
+PH	Guimaras	기마라스	ギマラス		Guimarás
+PH	Palawan	팔라완	パラワン
+PH	Romblon	롬블론	ロンブロン		Romblón
+PH	Albay	알바이	アルバイ
+PH	Camarines Norte	북카마리네스	北カマリネス
+PH	Camarines Sur	남카마리네스	南カマリネス
+PH	Catanduanes	카탄두아네스	カタンドゥアネス
+PH	Masbate	마스바테	マスバテ
+PH	Sorsogon	소르소곤	ソルソゴン		Sorsogón
+PH	Abra	아브라	アブラ
+PH	Batanes	바타네스	バタネス
+PH	Cagayan	카가얀	カガヤン		Cagayán
+PH	Ilocos Norte	북일로코스	北イロコス
+PH	Ilocos Sur	남일로코스	南イロコス
+PH	Aurora	아우로라	アウロラ
+PH	Isabela	이사벨라	イサベラ
+PH	Ifugao	이푸가오	イフガオ
+PH	Mountain	마운틴	マウンテン州		La Montaña	Pegunungan
+PH	Nueva Vizcaya	누에바비스카야	ヌエヴァ・ヴィスカヤ
+PH	Quirino	키리노	キリノ
+PH	Bataan	바탄	バターン		Bataán
+PH	Tarlac	타를라크	タルラック
+PH	Nueva Ecija	누에바에시하	ヌエヴァ・エシハ		Nueva Écija
+PH	Pampanga	팜팡가	パンパンガ
+PH	Benguet	벵게트	ベンゲット
+PH	Zambales	잠발레스	サンバレス
+PH	La Union	라우니온	ラウニオン		La Unión
+PH	Pangasinan	팡가시난	パンガシナン		Pangasinán
+PH	Cavite	카비테	カヴィテ
+PH	Batangas	바탕가스	バタンガス
+PH	Bulacan	불라칸	ブラカン		Bulacán
+PH	Laguna	라구나	ラグナ		La Laguna
+PH	Rizal	리살	リサール
+PH	Marinduque	마린두케	マリンドゥケ
+PH	Occidental Mindoro	서민도로	西ミンドロ		Mindoro Occidental
+PH	Oriental Mindoro	동민도로	東ミンドロ		Mindoro Oriental
+PH	Quezon	케손	ケソン
+PH	Lanao del Norte	북라나오	北ラナオ
+PH	Lanao del Sur	남라나오	南ラナオ
+PH	Maguindanao	마긴다나오	マギンダナオ
+PH	Cotabato	코타바토	コタバト
+PH	Sultan Kudarat	술탄쿠다라트	スルタン・クダラット		Sultán Kudarat
+PH	Biliran	빌리란	ビリラン		Bilirán
+PH	Eastern Samar	동사마르	東サマル		Sámar Oriental	Samar Timur
+PH	Leyte	레이테	レイテ
+PH	Samar	사마르	サマル		Sámar
+PH	Southern Leyte	남레이테	南レイテ		Leyte del Sur	Leyte Selatan
+PH	Northern Samar	북사마르	北サマル		Sámar del Norte	Samar Utara
+PH	Agusan del Norte	북아구산	北アグサン
+PH	Agusan del Sur	남아구산	南アグサン
+PH	Bukidnon	부키드논	ブキドノン
+PH	Davao del Norte	북다바오	北ダバオ
+PH	Davao de Oro	콤포스텔라밸리	ダバオ・デ・オロ
+PH	Dinagat Islands	디나가트 제도	ディナガット諸島		Islas Dinagat	Kepulauan Dinagat
+PH	Surigao del Sur	남수리가오	南スリガオ
+PH	Misamis Oriental	동미사미스	東ミサミス
+PH	Davao del Sur	남다바오	南ダバオ			Davao Selatan
+PH	Davao Oriental	동다바오	東ダバオ
+PH	Sarangani	사랑가니	サランガニ
+PH	South Cotabato	남코타바토	南コタバト		Cotabato del Sur	Cotabato Selatan
+PH	Kalinga	칼링가	カリンガ
+PH	Zamboanga Peninsula	삼보앙가반도 지방	サンボアンガ半島地方		Península de Zamboanga	Semenanjung Zamboanga
+PH	Cebu	세부	セブ		Cebú
+PH	Mandaue	만다웨	マンダウエ
+PH	Bacolod	바콜로드	バコロド		Bacólod
+PH	Iloilo	일로일로	イロイロ		Iloílo
+PH	Cotabato	코타바토	コタバト
+PH	Davao	다바오 지방	ダバオ地方
+PH	General Santos	제너럴 산토스	ヘネラル・サントス
+PH	Iligan	일리간	イリガン
+PH	Cagayan de Oro	카가얀 데 오로	カガヤン・デ・オロ		Cagayán de Oro
+PH	Butuan	부투안	ブトゥアン		Butuán
+PH	Puerto Princesa	푸에르토 프린세사	プエルト・プリンセサ
+PH	Ormoc	오르목	オルモック
+PH	Tacloban	타클로반	タクロバン
+PH	Naga	나가	ナが
+PH	Santiago	산티아고	サンティアゴ
+PH	Angeles	앤젤러스	アンヘレス
+PH	Baguio	바기오	バギオ
+PH	Olongapo	올롱가포	オロンガポ		Olóngapo
+PH	Dagupan	다구판	ダグパン		Dagupán
+PH	Mandaluyong	만달루용 시티	マンダルヨン		Ciudad de Mandaluyong	Kota Mandaluyong
+PH	Metro Manila	마닐라 대도시	マニラ首都圏		Gran Manila
+PH	Navotas	나보타스	ナボタス
+PH	Caloocan	칼로오칸	カローカン
+PH	Malabon	말라본	マラボン		Malabón
+PH	Valenzuela City	발렌수엘라	ヴァレンズエラ		Valenzuela	Valenzuela
+PH	Quezon City	케손 시티	ケソン市		Ciudad Quezon	Kota Quezon
+PH	Marikina	마리키나	マリキナ		Mariquina
+PH	San Juan	산 후안	サンフアン
+PH	Pasig	파시그	パシッグ		Pásig
+PH	Makati	마카티	マカティ		Macati
+PH	Pasay	파사이	パサイ		Pásay
+PH	Parañaque	파라냐케	パラニャーケ			Paranaque
+PH	Las Pinas	라스 피나스	ラス・ピニャス		Las Piñas
+PH	Muntinlupa	문틴루파	モンティンルパ
+PH	Taguig City	타기그	タギッグ		Taguig	Taguig
+PH	Lucena	루세나	ルセナ
+PK	Balochistan	발루치스탄	バローチスターン州		Baluchistán
+PK	Azad Kashmir	아자드 카슈미르	アザド・カシミール		Azad Cachemira
+PK	Islamabad Capital Territory	이슬라마바드 수도권	イスラーマーバード首都圏		F.C.T.	Wilayah Ibu Kota Islamabad
+PK	Gilgit-Baltistan	길기트발티스탄	ギルギット・バルティスタン州		Gilgit-Baltistán
+PK	Federally Administered Tribal Areas	연방 직할 부족 지역	連邦直轄部族地域		Áreas tribales
+PK	Punjab	펀자브	パンジャーブ州		Punyab
+PK	Sindh	신드	シンド州
+PK	Khyber Pakhtunkhwa	카이베르파크툰크와	カイバル・パクトゥンクワ州
+PL	Warmian-Masurian Voivodeship	바르미아마주리	ヴァルミア＝マズールィ県		Voivodato de Varmia y Masuria	Warmia-Mazury
+PL	Pomeranian Voivodeship	포모제	ポモージェ県		Voivodato de Pomerania	Pomerania
+PL	Lower Silesian Voivodeship	돌니실롱스크	ドルヌィ・シロンスク県		Voivodato de Baja Silesia
+PL	West Pomeranian Voivodeship	서포모제	西ポモージェ県		Voivodato de Pomerania Occidental	Pomerania Barat
+PL	Lubusz Voivodeship	루부시	ルブシュ県		Voivodato de Lubusz	Lubusz
+PL	Greater Poland Voivodeship	비엘코폴스카	ヴィエルコポルスカ県		Voivodato de Gran Polonia	Polandia Besar
+PL	Kuyavian-Pomeranian Voivodeship	쿠야비포모제	クヤヴィ＝ポモージェ県		Cuyavia y Pomerania	Kujawy-Pomorze
+PL	Silesian Voivodeship	실롱스크	シロンスク県		Voivodato de Silesia	Silesia
+PL	Łódź Voivodeship	우치	ウッチ県
+PL	Masovian Voivodeship	마조프셰	マゾフシェ県		Voivodato de Mazovia	Mazowsze
+PL	Świętokrzyskie Voivodeship	시비엥토크시스키에	シフィェンティクシシュ県		Voivodato de Santa Cruz
+PL	Podlaskie Voivodeship	포들라스키에	ポドラシェ県		Voivodato de Podlaquia	Podlasie
+PL	Lublin Voivodeship	루블린	ルブリン県		Lublin	Lublin
+PL	Podkarpackie Voivodeship	포드카르파츠키에	ポトカルパチェ県		Voivodato de Subcarpacia	Podkarpacie
+PL	Opole Voivodeship	오폴레	オポーレ県		Opole	Opole
+PL	Lesser Poland Voivodeship	마워폴스카	マウォポルスカ県		Voivodato de Pequeña Polonia	Polandia Kecil
+PM	Saint Pierre and Miquelon	생피에르 미클롱	サンピエール島・ミクロン島		San Pedro y Miquelón	Saint Pierre dan Miquelon
+PM	Miquelon-Langlade	미클롱-랭글레이드	ミクロン＝ラングラード		Miquelón-Langlade
+PN	Pitcairn Islands	핏케언 아일랜즈	ピトケアン諸島		Islas Pitcairn	Kepulauan Pitcairn
+PR
+PR	Puerto Rico	푸에르토리코	プエルトリコ			Puerto Riko
+PS	Gaza	가자	ガザ県
+PS	West Bank	웨스트 뱅크	ウェストバンク		Ribera Occidental
+PT	Setúbal	세투발현	セトゥーバル県
+PT	Azores	아소르스 제도	アゾレス諸島
+PT	Madeira	마데이라 제도	マデイラ諸島
+PT	Aveiro	아베이루현	アヴェイロ県
+PT	Leiria	레이리아현	レイリア県		Leiría
+PT	Viana do Castelo	비아나두카스텔루현	ヴィアナ・ド・カステロ県
+PT	Beja	베자현	ベージャ県
+PT	Évora	에보라현	エヴォラ県
+PT	Faro	파루현	ファーロ県
+PT	Lisbon	리스보아현	リスボン県		Lisboa	Lisboa
+PT	Portalegre	포르탈레그르현	ポルタレグレ県
+PT	Santarém	산타렝현	サンタレン県
+PT	Braga	브라가현	ブラガ県
+PT	Bragança	브라간사현	ブラガンサ県		Braganza
+PT	Castelo Branco	카스텔루브랑쿠현	カステロ・ブランコ県
+PT	Coimbra	코임브라현	コインブラ県		Coímbra
+PT	Guarda	구아르다현	グアルダ県
+PT	Porto	포르투현	ポルト県		Oporto
+PT	Viseu	비제우현	ヴィゼウ県
+PT	Vila Real	빌라헤알현	ヴィラ・レアル県
+PW
+PW	Kayangel	카양겔	カヤンゲル州
+PW	Melekeok	멜레케오크	マルキョク州
+PW	Ngaraard	가라르드	ガラルド州
+PW	Ngardmau	가르드마우	ガラスマオ州
+PW	Ngchesar	체사르	エサール州
+PW	Ngeremlengui	가렘렝구이	アルモノグイ州			Ngaremlengui
+PW	Ngiwal	기왈	オギワル州
+PW	Peleliu	펠렐리우	ペリリュー州
+PY	Asunción	아순시온	アスンシオン
+PY	Alto Paraguay	알토파라과이	アルト・パラグアイ県			Departemen Alto Paraguay
+PY	Boquerón	보케론	ボケローン県			Departemen Boquerón
+PY	Concepción	콘셉시온	コンセプシオン県			Departemen Concepción
+PY	Cordillera	코르디예라	コルディリェラ県			Departemen Cordillera
+PY	Presidente Hayes	프레시덴테아예스	プレシデンテ・アジェス県			Departemen Presidente Hayes
+PY	San Pedro	산페드로	サン・ペドロ県			Departemen San Pedro
+PY	Central	센트랄	セントラル県			Departemen Central
+PY	Guairá	과이라	グアイラー県			Departemen Guairá
+PY	Misiones	미시오네스	ミシオネス県			Departemen Misiones
+PY	Ñeembucú	녬부쿠	ニェエンブクー県			Departemen Ñeembucú
+PY	Paraguarí	파라과리	パラグアリー県			Departemen Paraguarí
+PY	Amambay	아맘바이	アマンバイ県			Departemen Amambay
+PY	Alto Paraná	알토파라나	アルト・パラナ県			Departemen Alto Paraná
+PY	Caaguazú	카과수	カアグアスー県			Departemen Caaguazú
+PY	Caazapá	카사파	カアサパー県			Departemen Caazapá
+PY	Canindeyú	카닌데유	カニンデジュ県			Departemen Canindeyú
+PY	Itapúa	이타푸아	イタプア県			Departemen Itapúa
+QA	Doha	도하	ドーハ
+QA	Al Rayyan	알라이얀	ライヤーン		Rayán	Ar-Rayyan
+QA	Al Wakrah	알와크라	アル＝ワクラ市			Al-Wakrah
+QA	Al Khor	알코르	アル＝ハウル		Jor
+QA	Madinat ash Shamal	아시샤말	アッ＝シャマール			Madinat ash-Shamal
+QA	Umm Salal	움살랄	ウンム・サラール
+QA	Al Daayen	알다옌	アッ＝ザアーイン
+RE
+RO	Dolj	돌지	ドルジュ県
+RO	Gorj	고르지	ゴルジュ県
+RO	Mehedinți	메헤딘치	メヘディンチ県
+RO	Olt	올트	オルト県
+RO	Teleorman	텔레오르만	テレオルマン県
+RO	Bucharest	부쿠레슈티	ブカレスト		Bucarest	Bukares
+RO	Călărași	컬러라시	カララシ県
+RO	Dâmbovița	듬보비차	ドゥンボヴィツァ県
+RO	Giurgiu	지우르지우	ジュルジュ県
+RO	Ialomița	이알로미차	ヤロミツァ県
+RO	Constanța	콘스탄차	コンスタンツァ県
+RO	Arad	아라드	アラド県
+RO	Bihor	비호르	ビホル県
+RO	Caraș-Severin	카라슈세베린	カラシュ＝セヴェリン県
+RO	Timiș	티미슈	ティミシュ県
+RO	Botoșani	보토샤니	ボトシャニ県
+RO	Alba	알바	アルバ県
+RO	Bistrița-Năsăud	비스트리차너서우드	ビストリツァ＝ナサウド県
+RO	Cluj	클루지	クルジュ県
+RO	Hunedoara	후네도아라	フネドアラ県
+RO	Maramureș	마라무레슈	マラムレシュ県
+RO	Mureș	무레슈	ムレシュ県
+RO	Sălaj	설라지	サラージュ県
+RO	Satu Mare	사투마레	サトゥ・マーレ県
+RO	Argeș	아르제슈	アルジェシュ県
+RO	Sibiu	시비우	シビウ県
+RO	Vâlcea	블체아	ヴルチャ県
+RO	Brașov	브라쇼브	ブラショフ県
+RO	Covasna	코바스나	コヴァスナ県
+RO	Harghita	하르기타	ハルギタ県
+RO	Iași	이아시	ヤシ県
+RO	Neamț	네암츠	ネアムツ県
+RO	Prahova	프라호바	プラホヴァ県
+RO	Suceava	수체아바	スチャヴァ県
+RO	Bacău	바커우	バカウ県
+RO	Brăila	브러일라	ブライラ県
+RO	Buzău	부저우	ブザウ県
+RO	Galați	갈라치	ガラツィ県
+RO	Vaslui	바슬루이	ヴァスルイ県
+RO	Vrancea	브란체아	ヴランチャ県
+RO	Ilfov	일포브	イルフォヴ県
+RO	Tulcea	툴체아	トゥルチャ県
+RS	South Bačka	남바치카구	南バチュカ郡
+RS	South Banat	남바나트구	南バナト郡		Banato del Sur	Banat Selatan
+RS	Central Banat	중앙바나트구	中央バナト郡		Banato Central
+RS	Pirot	피로트구	ピロト郡
+RS	Bor	보르구	ボル郡
+RS	Zlatibor	즐라티보르구	ズラティボル郡
+RS	West Bačka	서바치카구	西バチュカ郡
+RS	North Bačka	북바치카구	北バチュカ郡
+RS	North Banat	북바나트구	北バナト郡		Banato del Norte	Banat Utara
+RS	Braničevo	브라니체보구	ブラニチェヴォ郡
+RS	Srem	스렘구	スレム郡		Sirmia
+RS	Moravica	모라비차구	モラヴィツァ郡
+RS	Nišava	니샤바구	ニシャヴァ郡
+RS	Podunavlje	포두나블레구	ポドゥナヴリェ郡
+RS	Pomoravski	포모라프스키	ポモラヴォスキー
+RS	Rasina	라시나구	ラシナ郡
+RS	Raška	라슈카구	ラシュカ郡
+RS	Toplica	토플리차구	トプリツァ郡
+RS	Belgrade	베오그라드	ベオグラード		Belgrado	Beograd
+RS	Kolubara	콜루바라구	コルバラ郡
+RS	Mačva	마치바구	マチュヴァ郡
+RS	Šumadija	슈마디야구	シュマディヤ郡
+RS	Pčinja	프치나구	プチニャ郡
+RS	Jablanica	야블라니차구	ヤブラニツァ郡
+RS	Zaječar	자예차르구	ザイェチャル郡
+RU	Tomsk	톰스크	トムスク州
+RU	Republic of Adygea	아디게야 공화국	アディゲ共和国		Adigueya	Adygea
+RU	Karachay-Cherkess Republic	카라차예보체르케스카야 공화국	カラチャイ・チェルケス共和国		Karacháyevo-Cherkesia	Karachay-Cherkessia
+RU	Republic of Ingushetia	인구시 공화국	イングーシ共和国		Ingusetia	Ingushetia
+RU	Kabardino-Balkaria	카바르디노발카르 공화국	カバルダ・バルカル共和国		Kabardia-Balkaria
+RU	Republic of North Ossetia-Alania	세베로오세티야 공화국	北オセチア共和国		Osetia del Norte - Alania	Ossetia Utara-Alania
+RU	Stavropol Krai	스타브로폴 지방	スタヴロポリ地方		Stávropol	Krai Stavropol
+RU	Chukotka Autonomous Okrug	축치 자치구	チュクチ自治管区		Chukotka	Okrug otonom Chukotka
+RU	Kaliningrad	칼리닌그라드	カリーニングラード州		Kaliningrado
+RU	Murmansk	무르만스크	ムルマンスク州		Múrmansk
+RU	Novgorod	노브고로드	ノヴゴロド州		Nóvgorod
+RU	Pskov	프스코프	プスコフ州
+RU	Leningrad	레닌그라드	レニングラード州		Leningrado
+RU	Saint Petersburg	상트페테르부르크	サンクトペテルブルク		San Petersburgo	St. Petersburg
+RU	Bryansk	브랸스크	ブリャンスク州		Briansk
+RU	Smolensk	스몰렌스크	スモレンスク州
+RU	Karelia	카렐리야 공화국	カレリア共和国		Carelia	Republik Karelia
+RU	Arkhangelsk	아르한겔스크	アルハンゲリスク州		Arjánguelsk
+RU	Ivanovo	이바노보	イヴァノヴォ州		Ivánovo
+RU	Kostroma	코스트로마	コストロマ州		Kostromá
+RU	Nizhny Novgorod	니즈니노브고로드	ニジニ・ノヴゴロド州		Nizhni Nóvgorod
+RU	Tver	트베리	トヴェリ州
+RU	Vologda	볼로그다	ヴォログダ州		Vólogda
+RU	Yaroslavl	야로슬라블	ヤロスラヴリ州
+RU	Kaluga	칼루가	カルーガ州
+RU	Kursk	쿠르스크	クルスク州
+RU	Lipetsk	리페츠크	リペツク州		Lípetsk
+RU	Moscow	모스크바	モスクワ州		Moscú	Moskwa
+RU	Moscow	모스크바	モスクワ		Moscú	Moskwa
+RU	Oryol	오룔	オリョール州		Oriol
+RU	Rostov	로스토프	ロストフ州
+RU	Tula	툴라	トゥーラ州
+RU	Volgograd	볼고그라드	ヴォルゴグラード州		Volgogrado
+RU	Belgorod	벨고로드	ベルゴロド州		Bélgorod
+RU	Krasnodar Krai	크라스노다르 지방	クラスノダール地方		Krai de Krasnodar	Krai Krasnodar
+RU	Republic of Mordovia	모르도바 공화국	モルドヴィア共和国		Mordovia	Mordovia
+RU	Penza	펜자	ペンザ州
+RU	Ryazan	랴잔	リャザン州		Riazán
+RU	Tambov	탐보프	タンボフ州
+RU	Vladimir	블라디미르	ヴラジーミル州		Vladímir
+RU	Voronezh	보로네시	ヴォロネジ州		Vorónezh
+RU	Bashkortostan	바시키르 공화국	バシコルトスタン共和国		Bashkortostán
+RU	Chelyabinsk	첼랴빈스크	チェリャビンスク州		Cheliábinsk
+RU	Kurgan	쿠르간	クルガン州		Kurgán
+RU	Nenets Autonomous Okrug	네네츠 자치구	ネネツ自治管区		Nenetsia	Nenetsia
+RU	Yamalo-Nenets Autonomous Okrug	야말로네네츠 자치구	ヤマロ・ネネツ自治管区		Yamalia-Nenetsia	Yamalia
+RU	Komi Republic	코미 공화국	コミ共和国		Komi	Republik Komi
+RU	Kirov	키로프	キーロフ州		Kírov
+RU	Mari El Republic	마리옐 공화국	マリ・エル共和国		Mari-El	Mari El
+RU	Sverdlovsk	스베르들롭스크	スヴェルドロフスク州
+RU	Udmurt Republic	우드무르트 공화국	ウドムルト共和国		Udmurtia	Udmurtia
+RU	Astrakhan	아스트라한	アストラハン州		Astracán
+RU	Chuvash Republic	추바시 공화국	チュヴァシ共和国		Chuvasia	Chuvashia
+RU	Republic of Kalmykia	칼미크 공화국	カルムイク共和国		Kalmukia	Kalmykia
+RU	Orenburg	오렌부르크	オレンブルク州		Oremburgo
+RU	Samara	사마라	サマラ州
+RU	Saratov	사라토프	サラトフ州		Sarátov
+RU	Republic of Tatarstan	타타르 공화국	タタールスタン共和国		Tartaristán	Tatarstan
+RU	Ulyanovsk	울리야놉스크	ウリヤノフスク州		Uliánovsk
+RU	Khanty-Mansi Autonomous Okrug	한티만시 자치구	ハンティ・マンシ自治管区・ユグラ		Janti-Mansi	Khantia-Mansia
+RU	Omsk	옴스크	オムスク州
+RU	Tyumen	튜멘	チュメニ州		Tiumén
+RU	Altai Republic	알타이 공화국	アルタイ共和国		Altái	Republik Altai
+RU	Altai Republic	알타이 공화국	アルタイ共和国		Altái	Republik Altai
+RU	Kemerovo	케메로보	ケメロヴォ州		Kémerovo
+RU	Republic of Khakassia	하카스 공화국	ハカス共和国		Jakasia	Khakassia
+RU	Novosibirsk	노보시비르스크	ノヴォシビルスク州
+RU	Chechen Republic	체첸 공화국	チェチェン共和国		Chechenia	Chechnya
+RU	Republic of Dagestan	다게스탄 공화국	ダゲスタン共和国		Daguestán	Dagestan
+RU	Irkutsk	이르쿠츠크	イルクーツク州
+RU	Krasnoyarsk Krai	크라스노야르스크 지방	クラスノヤルスク地方		Krasnoyarsk	Krai Krasnoyarsk
+RU	Tuva Republic	투바 공화국	トゥヴァ共和国		Tuvá	Tuva
+RU	Republic of Buryatia	부랴트 공화국	ブリヤート共和国		Buriatia	Buryatia
+RU	Amur	아무르	アムール州
+RU	Zabaykalsky Krai	자바이칼 지방	ザバイカリエ地方		Zabaikalie	Krai Zabaykalsky
+RU	Primorsky Krai	프리모르스키 지방	沿海地方		Primorie	Krai Primorsky
+RU	Sakha Republic	사하 공화국	サハ共和国		Sajá	Sakha
+RU	Jewish	유대인 자치	ユダヤ自治州		Óblast Autónomo Hebreo	Otonom Yahudi
+RU	Khabarovsk Krai	하바롭스크 지방	ハバロフスク地方		Jabárovsk	Krai Khabarovsk
+RU	Magadan	마가단	マガダン州		Magadán
+RU	Sakhalin	사할린	サハリン州		Sajalín
+RU	Perm Krai	페름 지방	ペルミ地方		Perm	Krai Perm
+RU	Kamchatka Krai	캄차카 지방	カムチャツカ地方		Kamchatka	Krai Kamchatka
+RW	Southern	남부	南部州		Sur	Selatan
+RW	Western	서부	西部州		Oeste	Barat
+RW	Eastern	동부	東部州		Este	Timur
+RW	Northern	북부	北部州		Norte	Utara
+RW	Kigali	키갈리	キガリ
+SA	Najran	나즈란	ナジュラーン州		Najrán
+SA	Riyadh	리야드	リヤード州		Riad
+SA	Eastern	동부	東部州		Oriental	Syarqiyah
+SA	Al Madinah	메디나	マディーナ州		Medina	Madinah
+SA	Al-Qassim	알 콰심	カスィーム州		Casim	Qasim
+SA	Ha'il	하일	ハーイル州		Haíl
+SA	Tabuk	타부크	タブーク州
+SA	Northern Borders	북부 변경	北部国境州			Hududusy Syamaliyah
+SA	Al-Jowf	자우프	ジャウフ州		Yauf	Jauf
+SA	Al-Baha	바하	バーハ州		Baha	Bahah
+SA	'Asir	아시르	アスィール州		Asir
+SA	Jazan	지잔	ジーザーン州		Jizán	Jizan
+SA	Makkah	메카	マッカ州		La Meca
+SB
+SB	Guadalcanal	과달카날	ガダルカナル州
+SB	Temotu	테모투	テモツ州
+SB	Western	서부	西部州		Occidental	Barat
+SB	Makira-Ulawa	마키라울라와	マキラ・ウラワ州		Makira
+SB	Honiara	호니아라	ホニアラ
+SC
+SC	Anse Boileau	앙스부알로 구	アンセ・ボイレヤー
+SC	Anse Royale	앙스루아얄 구	アンセ・ロイヤル
+SC	Baie Lazare	베라자르 구	バイエ・ロザーレ
+SC	Baie Sainte Anne	베생트안 구	バイエ・セント・アンセ
+SC	Beau Vallon	보발롱 구	ベウ・バロン
+SC	Bel Air	벨에르 구	ベル・エアー
+SC	Bel Ombre	벨옴브르 구	ベル・オンブレ
+SC	Cascade	카스카드 구	カスカドゥ
+SC	La Digue	라디그섬	ラ・ディーグ島			La Digue dan Inner Island
+SC	Port Glaud	포르글로드 구	ポート・グランド
+SD	Blue Nile	청나일	青ナイル州		Nilo Azul	Nil Biru
+SD	Red Sea	홍해	紅海州		Mar Rojo	Laut Merah
+SD	South Darfur	남다르푸르	南ダルフール州		Darfur del Sur	Darfur Selatan
+SD	East Darfur	동다르푸르	東ダルフール州		Darfur del Este
+SD	West Soudan	서다르푸르	西ダルフール州		Soudan del Oeste	Darfur Barat
+SD	Central Darfur	중앙다르푸르	中部ダルフール州		Darfur Central
+SD	Khartoum	하르툼	ハルツーム州		Jartum	Khartum
+SD	Al Jazirah	알자지라	ジャジーラ州		Gezira
+SD	Al Qadarif	알카다리프	ガダーレフ州		Gadarif
+SD	River Nile	나일	ナイル川州		Río Nilo	Sungai Nil
+SD	Northern	북부	北部州		Norte	Asy-Syamaliyah
+SD	White Nile	백나일	白ナイル州		Nilo Blanco	Nil Putih
+SD	Sennar	센나르	センナール州			Sannar
+SD	North Darfur	북다르푸르	北ダルフール州		Darfur del Norte	Darfur Utara
+SD	South Kordofan	남쿠르두판	南コルドファン州		Kordofán del Sur	Kurdufan Selatan
+SD	North Kordofan	북쿠르두판	北コルドファン州		Kordofán del Norte	Kurdufan Utara
+SD	Kassala	카살라	カッサラ州		Kasala
+SE	Gävleborg	예블레보리	イェヴレボリ県			Daerah Gävleborg
+SE	Jönköping	옌셰핑	ヨンショーピング県			Daerah Jönköping
+SE	Kalmar	칼마르	カルマル県			Daerah Kalmar
+SE	Dalarna	달라르나	ダーラナ県			Daerah Dalarna
+SE	Kronoberg	크로노베리	クロノベリ県			Daerah Kronoberg
+SE	Örebro	외레브로	エレブルー県			Daerah Örebro
+SE	Östergötland	외스테르예틀란드	エステルイェータランド県			Daerah Östergötland
+SE	Södermanland	쇠데르만란드	セーデルマンランド県			Daerah Södermanland
+SE	Västmanland	베스트만란드	ヴェストマンランド県			Daerah Västmanland
+SE	Halland	할란드	ハッランド県			Daerah Halland
+SE	Värmland	베름란드	ヴェルムランド県			Daerah Värmland
+SE	Jämtland	옘틀란드	イェムトランド県			Daerah Jämtland
+SE	Norrbotten	노르보텐	ノールボッテン県			Daerah Norrbotten
+SE	Västernorrland	베스테르노를란드	ヴェステルノールランド県			Daerah Västernorrland
+SE	Västerbotten	베스테르보텐	ヴェステルボッテン県			Daerah Västerbotten
+SE	Gotland	고틀란드	ゴットランド県			Daerah Gotland
+SE	Stockholm	스톡홀름	ストックホルム県		Estocolmo	Daerah Stockholm
+SE	Uppsala	웁살라	ウプサラ県		Upsala	Daerah Uppsala
+SE	Blekinge	블레킹에	ブレーキンゲ県			Daerah Blekinge
+SE	Västra Götaland	베스트라예탈란드	ヴェストラ・イェータランド県			Daerah Västra Götaland
+SE	Skåne	스코네	スコーネ県		Escania
+SG
+SH
+SH	Saint Helena	세인트헬레나	セントヘレナ		Isla Santa Elena
+SI
+SI	Velike Lašče	벨리케라슈체 지방 자치제	ヴェリケ・ラシチェ
+SI	Velenje	벨레네	ヴェレニエ
+SI	Vitanje	비타네	ヴィタニェ
+SI	Vodice	보디체	ヴォディツェ
+SI	Vrhnika	브르흐니카 지방 자치제	ブルフニカ
+SI	Vuzenica	부제니차	ヴゼニツァ
+SI	Zagorje ob Savi	자사브스카	ザサヴスカ		Zasavska
+SI	Zreče	즈레체	ズレチェ
+SI	Bled	블레드 지방 자치제	ブレッド
+SI	Bohinj	보힌	ボーヒニ		Cayo
+SI	Cerkno	체르크노 지방 자치제	ツェルクノ
+SI	Občina Gorenja vas-Poljane	고레냐바스폴랴네	ゴレニャ・ヴァス＝ポリャネ		Gorenja vas-Poljane
+SI	Idrija	이드리야	イドリヤ
+SI	Kranj	크란	クラーニ
+SI	Kranjska Gora	크란스카고라	クランスカ・ゴーラ
+SI	Naklo	나클로 지방 자치제	ナクロ
+SI	Radovljica	라도울리차	ラドヴリツァ
+SI	Škofja Loka	슈코퍄로카 지방 자치제	シュコーフィア・ロカ
+SI	Tolmin	톨민	トールミン
+SI	Tržič	트르지치	トルジッチ
+SI	Železniki	젤레즈니키	ジェレズニキ
+SI	Žiri	지리	ジリ
+SI	Ajdovščina	아이도우슈치나	アイドフシュチナ
+SI	Bovec	보베츠 지방 자치제	ボヴェツ
+SI	Brda	브르다	ブルダ
+SI	Divača	디바차 지방 자치제	ディヴァーチャ
+SI	Hrpelje-Kozina	흐르펠레코지나	フルペリェ＝コジナ
+SI	Izola	이졸라	イゾラ
+SI	Kanal ob Soči	카날오브소치	カナル
+SI	Kobarid	코바리드 지방 자치제	コバリード
+SI	Komen	코멘	コメン
+SI	Koper	코페르	コペル		Municipio de Koper
+SI	Miren–Kostanjevica	미렌코스타네비차	ミレン＝コスタニェヴィツァ		Miren-Kostanjevica
+SI	Piran	피란	ピラン
+SI	Sežana	세자나 지방 자치제	セジャーナ
+SI	Vipava	비파바 지방 자치제	ヴィパーヴァ
+SI	Beltinci	벨틴치 지방 자치제	ベルティンツィ		Municipio de Beltinci
+SI	Dornava	도르나바	ドルナヴァ
+SI	Gorišnica	고리슈니차	ゴリシュニツァ
+SI	Juršinci	유르신치	ユルシンツィ
+SI	Kobilje	코빌레	コビリェ
+SI	Moravske Toplice	모라브스케 토플리체 지방 자치제	モラフスケ・トプリツェ
+SI	Murska Sobota	무르스카소보타 도시 지방 자치제	ムルスカ・ソボタ		Ciudad Municipalidad Murska Sobota
+SI	Odranci	오드란치	オドランツィ
+SI	Ormož	오르모	オルモジュ
+SI	Sveti Jurij ob Ščavnici	스베티유리오브슈차브니치	スヴェティ・ユリイ・オプ・シュチャヴニツィ		Sveti Jurij
+SI	Turnišče	투르니슈체	トゥルニシチェ
+SI	Šalovci	샬로우치	シャロフツィ
+SI	Kuzma	쿠즈마	クズマ
+SI	Cerkvenjak	체르크베냐크 지방 자치제	ツェルクヴェニャク
+SI	Benedikt	베네딕트 지방 자치제	ベネディクト
+SI	Sveta Ana	스베타아나	スヴェタ・アナ
+SI	Grad	그라드	グラード
+SI	Destrnik	데스트르니크	デストルニク
+SI	Dobrova–Polhov Gradec	도브로바폴호우그라데츠	ドブロヴァ＝ポルホフ・グラデツ		Dobrova-Polhov Gradec
+SI	Domžale	돔잘레	ドムジャレ
+SI	Kamnik	캄니크 지방 자치제	カムニーク		Municipalidad Kamnik
+SI	Kočevje	코체베	コチェーヴィエ
+SI	Lenart	레나르트 지방 자치제	レナルト
+SI	Loška Dolina	로슈카돌리나	ロシュカ・ドリナ
+SI	Luče	루체	ルチェ		Luce
+SI	Majšperk	마이슈페르크	マイシュペルク
+SI	Novo Mesto	노보메스토 지방 자치 도시	ノヴォ・メスト
+SI	Bistrica ob Sotli	비스트리차오브소틀리 지방 자치제	ビストリツァ・オプ・ソトリ		Municipio de Bistrica ob Sotli
+SI	Podvelka	포드벨카	ポドヴェルカ
+SI	Preddvor	프레드보르	プレッドヴォル
+SI	Ptuj	프투이	プトゥイ
+SI	Ravne na Koroškem	라우네나코로슈켐	ラヴネ・ナ・コロシュケム
+SI	Ribnica	리브니차	リブニツァ
+SI	Ruše	루셰 지방 자치제	ルシェ
+SI	Šentjur	센튜르 지방 자치제	シェントユル
+SI	Slovenska Bistrica	슬로벤스카비스트리차	スロヴェンスカ・ビストリツァ
+SI	Videm	비뎀	ヴィデム
+SI	Vojnik	보이니크 지방 자치제	ヴォイニク
+SI	Žalec	잘레츠	ジャレツ
+SI	Komenda	코멘다	コメンダ
+SI	Oplotnica	오플로트니차	オプロトニツァ
+SI	Hajdina	하이디나	ハイディナ		Municipalidade del Hajdina
+SI	Miklavž na Dravskem Polju	미클라우시나드라우스켐폴류	ミクラヴジュ・ナ・ドラフスケム・ポリュ
+SI	Hoče-Slivnica	호체슬리우니차	ホチェ＝スリヴニツァ
+SI	Trnovska Vas	트르노브스카바스	トルノフスカ・ヴァス		Trnovska vas
+SI	Žetale	제탈레	ジェタレ
+SI	Podlehnik	포들레흐니크	ポドレフニク
+SI	Prevalje	프레발레	プレヴァリェ
+SI	Selnica ob Dravi	셀니차오브드라비	セルニツァ・オブ・ドラヴィ
+SI	Lovrenc na Pohorju	로우렌츠나포호류	ロヴェンツェ・ナ・ポホリュ
+SI	Trzin	트르진	トルジン
+SI	Jezersko	예제르스코	イェゼルスコ
+SI	Žužemberk	주젬베르크	ジュジェンベルク
+SI	Dobrna	도브르나	ドブラナ
+SI	Tabor	타보르	タボル
+SI	Vransko	브란스코	ヴランスコ
+SI	Mirna Peč	미르나페치	ミルナ・ペチ
+SI	Prebold	프레볼트	プレボルド
+SI	Kostel	코스텔 지방 자치제	コステル
+SI	Braslovče	블라슬로브체 지방 자치제	ブラスロフチェ
+SI	Sodražica	소드라지차	ソドラジツァ
+SI	Dolenjske Toplice	돌렌스케토플리체	ドレーニスケ・トプリーツェ		Municipalidad Dolenjske Toplice
+SI	Horjul	호률	ホリュル
+SI	Solčava	솔카바	ソルチャヴァ		Solcava
+SI	Dobje	도베	ドビェ
+SI	Dobrepolje	도브레폴레	ドブレポリェ		Minicipalidad Dobrepolje
+SI	Bloke	블로케	ブロケ
+SI	Podčetrtek	포드체트르테크	ポッチェトルテク
+SI	Maribor	마리보르 도시 지방 자치제	マリボル		Ciudad Maribor
+SI	Ribnica na Pohorju	리브니차나포호류	リブニツァ・ナ・ポホリュ		Municipalidad Ribnica na Pohorju
+SI	Jesenice	예세니체	イェセニツェ
+SI	Žirovnica	지로우니차	ジロヴニツァ
+SI	Nova Gorica	노바고리차	ノヴァ・ゴリツァ
+SI	Šempeter–Vrtojba	솀페테르브르토이바	シェンペテル＝ヴロトイバ
+SI	Črenšovci	치렌쇼우치	チュレンショフツィ
+SI	Lendava	렌다바	レンダヴァ
+SI	Ljutomer	류토메르	リュトメル
+SI	Križevci	크리제우치	クリジェフツィ
+SI	Veržej	베르제이	ヴェルジェイ
+SI	Sveti Andraž v Slovenskih Goricah	스베티안드라시우슬로벤스키흐고리차흐	スヴェティ・アンドラジュ・フ・スロヴェンスキフ・ゴリツァフ
+SI	Razkrižje	라즈크리제 지방 자치제	ラスクリジイェ
+SI	Velika Polana	벨리카폴라나	ヴェリカ・ポラナ		Vekila Polana
+SI	Dobrovnik	도브로브니크	ドブロヴニク
+SI	Markovci	마르코우치	マルコフツィ
+SI	Apače	아페스	アパチェ
+SI	Šmartno pri Litiji	슈마르트노프리리티이	シュマルトノ・プリ・リティイ
+SI	Cankova	찬토바 지방 자치제	ツァンコヴァ
+SI	Gornja Radgona	고르냐 라드고나	ゴルニャ・ラドゴナ
+SI	Gornji Petrovci	고르니페트로브치 지방 자치제	ゴルニ・ペトロフツィ
+SI	Puconci	푸콘치	プツォンツィ
+SI	Radenci	라덴치	ラデンツィ
+SI	Rogašovci	로가쇼우치	ロガショフツィ
+SI	Borovnica	보로브니차 지방 자치제	ボロヴニツァ
+SI	Brežice	브레지체 지방 자치제	ブレージツェ
+SI	Brezovica	브레조비차	ブレゾヴィツァ
+SI	Celje	첼레의 도시 지방 자치제	ツェリエ		Ciudad del Celje
+SI	Cerklje na Gorenjskem	체르클레나고렌스켐	ツェルクニェ・ナ・ゴレニスケム
+SI	Cerknica	체르크니차 지방 자치제	ツェルクニツァ
+SI	Črna na Koroškem	치르나나코로슈켐	チュルナ・ナ・コロシュケム
+SI	Črnomelj	치르노멜 지방 자치제	チュルノメリ
+SI	Dol pri Ljubljani	돌프리류블랴니	ドル・プリ・リュブリャニ
+SI	Dravograd	드라보그라드 지방 자치제	ドラボグラード
+SI	Duplek	두플레크	ドゥプレク
+SI	Gornji Grad	고르니그라드	ゴルニ・グラード
+SI	Grosuplje	그로수플예 지방 자치제	グロースプリェ
+SI	Hrastnik	흐라스트니크 지방 자치제	フラストニク
+SI	Trbovlje	트르보블레	トルボヴリェ
+SI	Ig	이그	イグ
+SI	Ilirska Bistrica	일리르스카 비스트리카	イリルスカ・ビストリツァ		Municipio de Ilirska Bistrica	Kota praja Ilirska Bistrica
+SI	Ivančna Gorica	이반치나고리차	イヴァンチュナ・ゴリツァ
+SI	Kidričevo	키드리체보	キドリチェヴォ
+SI	Kozje	코제	コジエ
+SI	Krško	크르슈코 지방 자치제	クルシュコ
+SI	Kungota	쿤고타	クンゴタ
+SI	Laško	라슈코	ラーシュコ
+SI	Ljubljana	류블랴나	リュブリャナ
+SI	Ljubno	류브노	リュブノ
+SI	Logatec	로가테츠	ロガテツ
+SI	Loški Potok	로슈키포토크	ロシュキ・ポトク
+SI	Lukovica	루코비차	ルコヴィツァ
+SI	Medvode	메드보데	メドヴォデ
+SI	Mengeš	멘게시	メンゲシュ
+SI	Metlika	메틀리카	メトリカ
+SI	Mežica	메지카	メージツァ
+SI	Mislinja	미슬리냐	ミスリニャ
+SI	Moravče	모라우체	モラフチェ
+SI	Mozirje	모지레	モジリェ
+SI	Muta	무타	ムタ
+SI	Nazarje	나자레	ナザリェ
+SI	Pesnica	페스니차	ペスニツァ
+SI	Pivka	피우카	ピフカ
+SI	Postojna	포스토이나 지방 자치제	ポストイナ		Postojina
+SI	Rače–Fram	라체프람	ラチェ＝フラム
+SI	Radeče	라데체	ラデチェ
+SI	Radlje ob Dravi	라들레오브드라비	ラドリェ・オブ・ドラヴィ		Radjle del Dravi
+SI	Rogaška Slatina	로가슈카슬라티나	ロガーシュカ・スラティナ
+SI	Rogatec	로가테츠	ロガテツ
+SI	Semič	세미치	セミチ
+SI	Šenčur	셴추르	シェンチュル
+SI	Šentilj	셴틸	シェンティリ
+SI	Šentjernej	셴체르네이	シェントイェルニェイ
+SI	Sevnica	세브니차 지방 자치제	セヴニツァ
+SI	Škocjan	슈코찬	シュコツィアン
+SI	Škofljica	슈코플리차	シュコフリツァ
+SI	Slovenj Gradec	슬로벤그라데츠 도시 지방 자치제	スロヴェニ・グラデツ
+SI	Slovenske Konjice	슬로벤스케코니체	スロヴェンスケ・コニツェ
+SI	Šmarje pri Jelšah	슈마레프리옐샤흐	シュマリェ・プリ・イェルシャフ
+SI	Šmartno ob Paki	슈마르트노오브파키	シュマルトノ・オプ・パキ
+SI	Šoštanj	쇼슈탄	ショーシュタニ
+SI	Starše	스타르셰	スタルチェ
+SI	Štore	슈토레	シュトレ
+SI	Trebnje	트레브네 지방 자치제	トレビニェ
+SJ
+SK	Bratislava	브라티슬라바	ブラチスラヴァ県
+SK	Banská Bystrica	반스카비스트리차	バンスカー・ビストリツァ県
+SK	Žilina	질리나	ジリナ県
+SK	Nitra	니트라	ニトラ県
+SK	Trenčín	트렌친	トレンチーン県
+SK	Trnava	트르나바	トルナヴァ県
+SK	Košice	코시체	コシツェ県
+SK	Prešov	프레쇼우	プレショウ県
+SL	Southern	남부	南部州		Sur	Selatan
+SL	Western Area	서부구	西部地域		Área Occidental	Wilayah Barat
+SL	Northern	북부	北部州		Norte	Utara
+SL	Eastern	동부	東部州		Este	Timur
+SM
+SM	Borgo Maggiore	보르고마조레	ボルゴ・マッジョーレ
+SM	Serravalle	세라발레	セラヴァッレ
+SM	Domagnano	도마냐노	ドマニャーノ
+SM	Fiorentino	피오렌티노	フィオレンティーノ
+SM	Chiesanuova	키에사누오바	キエザヌオーヴァ
+SN	Sédhiou	세디우	セディウ州
+SN	Kédougou	케두구	ケドゥグ州
+SN	Kaffrine	카프린	カフリン州
+SN	Saint-Louis	생루이	サンルイ州
+SN	Dakar	다카르	ダカール州
+SN	Diourbel	디우르벨	ジュルベル州
+SN	Fatick	파티크	ファティック州
+SN	Kaolack	카올라크	カオラック州
+SN	Louga	루가	ルーガ州
+SN	Matam	마탐	マタム州
+SN	Thiès	티에스	ティエス州
+SN	Kolda	콜다	コルダ州
+SN	Ziguinchor	지긴쇼르	ジガンショール州
+SN	Tambacounda	탐바쿤다	タンバクンダ州
+SO
+SO	Bari	바리	バリ州
+SO	Bakool	바콜	バコール州
+SO	Bay	바이	ベイ州
+SO	Gedo	게도	ゲド州
+SO	Middle Juba	주바다데헤	中部ジュバ州		Jubbada Dhexe
+SO	Lower Shebelle	샤벨라하호세	下部シャベレ州		Shabeellaha Hoose
+SO	Banaadir	바나디르	バナディール州		Benadir
+SO	Galguduud	갈구두드	ガルグドゥード州
+SO	Hiran	히란	ヒーラーン州		Hiiraan	Hiiraan
+SO	Middle Shebelle	샤벨라하데헤	中部シェベリ州		Shabeellaha Dhexe
+SO	Mudug	무두그	ムドゥグ州
+SO	Nugal	누갈	ヌガール州		Nugaal
+SO	Lower Juba	주바다호세	下部ジュバ州		Jubbada Hoose
+SR	Nickerie	니케리 구	ニッケリ
+SR	Brokopondo	브로코폰도 구	ブロコポンド
+SR	Marowijne	마로베이너 구	マロウェイネ
+SR	Para	파라 구	パラ
+SR	Commewijne	코메베이너 구	コメウィン地方
+SR	Coronie	코로니 구	コロニー
+SR	Paramaribo	파라마리보 구	パラマリボ地方
+SR	Saramacca	사라마카 구	サラマッカ
+SR	Wanica	바니카 구	ワニカ
+SS	Northern Bahr el Ghazal	북바르알가잘	北バハル・アル・ガザール州		Bahr al-Gazal del Norte	Bahrul Ghazal Utara
+SS	Lakes	레이크스	レイク州		Lagos
+SS	Western Equatoria	서에콰토리아	西エクアトリア州		Ecuatoria Occidental	Khatulistiwa Barat
+SS	Central Equatoria	중앙에콰토리아	中央エクアトリア州		Ecuatoria Central	Khatulistiwa Tengah
+SS	Upper Nile	상나일	上ナイル州		Alto Nilo	Nil Hulu
+SS	Jonglei	종글레이	ジョングレイ州		Junqali	Junqali
+SS	Unity	유니티	ユニティ州		Unidad	Wahdah
+SS	Warrap	와랍	ワラブ州		Warab	Warab
+SS	Western Bahr el Ghazal	서바르알가잘	西バハル・アル・ガザール州		Bahr al-Gazal Occidental	Bahrul Ghazal Barat
+SS	Eastern Equatoria	동에콰토리아	東エクアトリア州		Ecuatoria Oriental	Khatulistiwa Timur
+ST	São Tomé	상 투메	サントメ川		Santo Tomé	Sao Tome
+ST	Príncipe	프린시페	プリンシペ州			Principe
+SV	Ahuachapán	아우아차판	アワチャパン県			Departemen Ahuachapán
+SV	Cabañas	카바냐스	カバーニャス県			Departemen Cabañas
+SV	Cuscatlán	쿠스카틀란	クスカトラン県			Departemen Cuscatlán
+SV	La Libertad	라리베르타드	ラリベルタ県			Departemen La Libertad
+SV	La Paz	라파스	ラ・パス県			Departemen La Paz
+SV	Sonsonate	손소나테	ソンソナーテ県			Departemen Sonsonate
+SV	San Salvador	산살바도르	サン・サルバドル県			Departemen San Salvador
+SV	La Unión	라우니온	ラ・ウニオン県			Departemen La Unión
+SV	Morazán	모라산	モラサン県			Departemen Morazán
+SV	San Miguel	산미겔	サンミゲル県			Departemen San Miguel
+SV	San Vicente	산비센테	サン・ビセンテ県			Departemen San Vicente
+SV	Usulután	우술루탄	ウスルタン県			Departemen Usulután
+SV	Chalatenango	찰라테낭고	チャラテナンゴ県			Departemen Chalatenango
+SV	Santa Ana	산타아나	サンタ・アナ県			Departemen Santa Ana
+SX	Sint Maarten	신트마르턴	シント・マールテン		San Martín
+SY	Latakia	라타키아	ラタキア県
+SY	Tartus	타르투스	タルトゥース県
+SY	Al-Raqqah	락까	ラッカ県		Ar-Raqqa	Ar-Raqqah
+SY	Aleppo	알레포	アレッポ県		Alepo
+SY	Hama	하마	ハマー県
+SY	Homs	홈스	ホムス県
+SY	Idlib	이들리브	イドリブ県
+SY	Al-Hasakah	하사카	ハサカ県		Hasaka
+SY	Deir ez-Zor	데이르에조르	デリゾール県			Dayr az-Zawr
+SY	As-Suwayda	수와이다	スワイダー県		Sueida
+SY	Rif Dimashq	리프디마슈크	ダマスカス郊外県
+SY	Quneitra	쿠네이트라	クネイトラ県
+SY	Daraa	다라	ダルアー県		Dar'a
+SY	Damascus	다마스쿠스	ダマスカス県		Damasco	Damaskus
+SY	Western al-Samadania	유엔디오에프	アンドフ		FNUOS	UNDOF
+SZ	Hhohho	호호 구	ホホ
+SZ	Lubombo	루봄보 구	ルボンボ
+SZ	Manzini	만지니 구	マンジニ地方
+SZ	Shiselweni	시셀웨니 구	シセルウェニ		Shishelweni
+TC	Providenciales and West Caicos	프로비덴시알레스 앤 웨스트 케이커스	プロビデンシアレスと西海岸		Providenciales y Caicos del Oeste	Providenciales dan West Caicos
+TC	Grand Turk	그랜드 터크	グランド・ターク		Gran Turca
+TD	Hadjer-Lamis	하제르라미	ハジェル＝ラミ州
+TD	Kanem	카넴	カネム州
+TD	Lac	라크	ラク州
+TD	Batha	바타	バタ州
+TD	Wadi Fira	와디피라	ワジ・フィラ州
+TD	Guéra	게라	ゲラ州			Wilayah Guéra
+TD	Ouaddaï	와다이	ワダイ州
+TD	Logone Occidental	로곤옥시당탈	ロゴン・オクシデンタル州
+TD	Logone Oriental	로곤오리앙탈	ロゴン・オリエンタル州
+TD	Mayo-Kebbi Est	마요케비에스트	東マヨ・ケッビ州		Mayo-Kebbi Este
+TD	Tandjilé	탕질레	タンジレ州
+TD	Mandoul	망둘	マンドゥル州
+TD	Salamat	살라마트	サラマト州
+TD	N'Djamena	은자메나	ンジャメナ		Yamena
+TD	Mayo-Kebbi Ouest	마요케비우에스트	西マヨ・ケッビ州		Mayo-Kebbi Oeste
+TD	Borkou	보르쿠	ボルク州			Wilayah Borkou
+TD	Tibesti	티베스티	ティベスティ州			Wilayah Tibesti
+TD	Ennedi	엔네디	エネディ州			Wilayah Ennedi
+TD	Chari-Baguirmi	샤리바기르미	シャリ＝バギルミ州
+TD	Bahr el Gazel	바르엘가젤	バル・エル＝ガゼル州		Barh El Gazel	Wilayah Bahr el Gazel
+TD	Sila	실라	シラ州			Wilayah Sila
+TD	Moyen-Chari	무아얭샤리	モワイヤン・シャリ州
+TF	Kerguelen Islands	아치펠 데 케르겔렌	ケルゲレン諸島		Archipiélago de las Kerguelen	Kepulauan Kerguelen
+TG	Plateaux	플라토	高原州		Altiplano
+TG	Maritime	마리팀	沿岸州		Marítima
+TG	Kara	카라	カラ州
+TG	Centre	중부	中部地方		Centro
+TG	Savanes	사반	サバナ州
+TH	Mae Hong Son	매홍손	メーホンソーン県	แม่ฮ่องสอน
+TH	Chumphon	춤폰	チュムポーン県	ชุมพร
+TH	Nakhon Si Thammarat	나콘시탐마랏	ナコーンシータンマラート県	นครศรีธรรมราช
+TH	Phuket	푸껫	プーケット県	ภูเก็ต
+TH	Phang Nga	팡응아	パンガー県	พังงา
+TH	Ranong	라농	ラノーン県	ระนอง
+TH	Surat Thani	수랏타니	スラートターニー県	สุราษฎร์ธานี
+TH	Krabi	끄라비	クラビー県	กระบี่
+TH	Phatthalung	파탈룽	パッタルン県	พัทลุง
+TH	Satun	사뚠	サトゥーン県	สตูล
+TH	Songkhla	송클라	ソンクラー県	สงขลา
+TH	Trang	뜨랑	トラン県	ตรัง
+TH	Yala	얄라	ヤラー県	ยะลา
+TH	Chiang Rai	치앙라이	チエンラーイ県	เชียงราย
+TH	Chiang Mai	치앙마이	チエンマイ県	เชียงใหม่
+TH	Lampang	람빵	ラムパーン県	ลำปาง
+TH	Lamphun	람푼	ラムプーン県	ลำพูน
+TH	Nan	난	ナーン県	น่าน
+TH	Phayao	파야오	パヤオ県	พะเยา
+TH	Phrae	프래	プレー県	แพร่
+TH	Phitsanulok	핏사눌록	ピッサヌローク県	พิษณุโลก
+TH	Sukhothai	수코타이	スコータイ県	สุโขทัย
+TH	Uttaradit	우따라딧	ウッタラディット県	อุตรดิตถ์
+TH	Kanchanaburi	깐짜나부리	カーンチャナブリー県	อำเภอเมืองกาญจนบุรี
+TH	Kamphaeng Phet	깜팽펫	カムペーンペット県	กำแพงเพชร
+TH	Phichit	피찟	ピチット県	พิจิตร
+TH	Phetchabun	펫차분	ペッチャブーン県	อำเภอเมืองเพชรบูรณ์
+TH	Suphan Buri	수판부리	スパンブリー県	สุพรรณบุรี	Suphanburi
+TH	Tak	딱	ターク県	ตาก
+TH	Uthai Thani	우타이타니	ウタイターニー県	อุทัยธานี
+TH	Ang Thong	앙통	アーントーン県	อ่างทอง
+TH	Chai Nat	차이낫	チャイナート県	ชัยนาท	Chainat
+TH	Lopburi	롭부리	ロッブリー県	ลพบุรี
+TH	Nakhon Nayok	나콘나욕	ナコーンナーヨック県	นครนายก
+TH	Prachin Buri	쁘라찐부리	プラーチーンブリー県	ปราจีนบุรี	Prachinburi
+TH	Nakhon Sawan	나콘사완	ナコーンサワン県	นครสวรรค์
+TH	Phra Nakhon Si Ayutthaya	아유타야	アユタヤ県	พระนครศรีอยุธยา
+TH	Pathum Thani	빠툼타니	パトゥムターニー県	ปทุมธานี
+TH	Sing Buri	싱부리	シンブリー県	สิงห์บุรี
+TH	Saraburi	사라부리	サラブリー県	สระบุรี
+TH	Bangkok	방콕	バンコク	เชียงใหม่
+TH	Nonthaburi	논타부리	ノンタブリー県	นนทบุรี
+TH	Nakhon Pathom	나콘빠톰	ナコーンパトム県	อำเภอเมืองนครปฐม
+TH	Phetchaburi	펫차부리	ペッチャブリー県	เพชรบุรี
+TH	Prachuap Khiri Khan	쁘라쭈압키리칸	プラチュワップキーリーカン県	ประจวบคีรีขันธ์
+TH	Ratchaburi	랏차부리	ラーチャブリー県	ราชบุรี
+TH	Samut Prakan	사뭇쁘라깐	サムットプラーカーン県	สมุทรปราการ
+TH	Samut Sakhon	사뭇사콘	サムットサーコーン県	สมุทรสาคร
+TH	Samut Songkhram	사뭇송크람	サムットソンクラーム県	สมุทรสงคราม
+TH	Si Sa Ket	시사껫	シーサケート県	ศรีสะเกษ	Sisaket	Sisaket
+TH	Ubon Ratchathani	우본랏차타니	ウボンラーチャターニー県	อุบลราชธานี
+TH	Amnat Charoen	암낫짜른	アムナートチャルーン県	อำนาจเจริญ
+TH	Yasothon	야소톤	ヤソートーン県	ยโสธร
+TH	Chon Buri	촌부리	チョンブリー県	ชลบุรี
+TH	Chachoengsao	차층사오	チャチューンサオ県	ฉะเชิงเทรา
+TH	Chanthaburi	짠타부리	チャンタブリー県	จันทบุรี
+TH	Sa Kaeo	사깨오	サケーオ県	สระแก้ว
+TH	Rayong	라영	ラヨーン県	ระยอง
+TH	Trat	뜨랏	トラート県	ตราด
+TH	Buri Ram	부리람	ブリーラム県	บุรีรัมย์		Buriram
+TH	Chaiyaphum	차이야품	チャイヤプーム県	ชัยนาท
+TH	Khon Kaen	콘깬	コーンケン県	ขอนแก่น
+TH	Kalasin	깔라신	カーラシン県	กาฬสินธุ์
+TH	Maha Sarakham	마하사라캄	マハーサーラカーム県	มหาสารคาม
+TH	Nakhon Ratchasima	나콘랏차시마	ナコーンラーチャシーマー県	นครราชสีมา
+TH	Roi Et	로이엣	ローイエット県	ร้อยเอ็ด
+TH	Surin	수린	スリン県	สุรินทร์
+TH	Loei	르이	ルーイ県	เลย
+TH	Nong Khai	농카이	ノーンカーイ県	หนองคาย
+TH	Sakon Nakhon	사꼰나콘	サコンナコーン県	สกลนคร
+TH	Udon Thani	우돈타니	ウドーンターニー県	อุดรธานี
+TH	Nong Bua Lam Phu	농부아람푸	ノーンブワラムプー県	หนองบัวลำภู	Nongbua Lamphu	Nong Bua Lamphu
+TH	Nakhon Phanom	나콘파놈	ナコーンパノム県	นครพนม
+TH	Mukdahan	묵다한	ムックダーハーン県	มุกดาหาร
+TH	Narathiwat	나라티왓	ナラーティワート県	นราธิวาส
+TH	Pattani	빠따니	パッターニー県	ปัตตานี
+TH	Bueng Kan	븡깐	ブンカーン県	หนองคาย
+TJ	Gorno-Badakhshan	고르노바다흐샨 자치	ゴルノ・バダフシャン自治州		Alto Badajshán	Otonom Gorno-Badakhshan
+TJ	Khatlon	하틀론	ハトロン州
+TJ	districts of Republican Subordination	공화국 직할구	共和国直轄地			Republik Subordinasi
+TJ	Khujand	후잔트	ホジェンド		Juyand	Leninabad
+TJ	Dushanbe	두샨베	ドゥシャンベ		Dusambé
+TK
+TL
+TL	Dili	딜리 현	ディリ県			Díli
+TL	Liquiçá	리키사 현	リキシャ県
+TL	Aileu	아일레우 현	アイレウ県
+TL	Ainaro	아이나루 현	アイナロ県
+TL	Baucau	바우카우 현	バウカウ県
+TL	Bobonaro	보보나루 현	ボボナロ県
+TL	Cova Lima	코바리마 현	コヴァ・リマ県		Cova-Lima	Cova-Lima
+TL	Ermera	에르메라 현	エルメラ県
+TL	Manatuto	마나투투 현	マナトゥト県
+TL	Manufahi	마누파이 현	マヌファヒ県
+TL	Viqueque	비케크 현	ヴィケケ県
+TL	Lautém	라우텡 현	ラウテン県		Lautem
+TM	Balkan	발칸	バルカン州
+TM	Ahal	아할	アハル州
+TM	Daşoguz	다쇼구즈	ダショグズ
+TM	Lebap	레바프	レバプ州
+TM	Mary	마리	マル州
+TN	Tozeur	토죄르	トズール県
+TN	Manouba	마누바	マヌーバ県
+TN	Beja	베자	ベジャ県		Béja	Béja
+TN	Ben Arous	벤아루스	ベンナラス県
+TN	Bizerte	비제르테	ビゼルト県		Bizerta
+TN	Jendouba	젠두바	ジェンドゥーバ県
+TN	Nabeul	나뵐	ナブール県
+TN	Tunis	튀니스	チュニス県		Túnez
+TN	Kef	케프	ケフ県
+TN	Kasserine	카세린	カスリーヌ県
+TN	Gabès	가베스	ガベズ県
+TN	Gafsa	가프사	ガフサ県
+TN	Sidi Bouzid	시디부지드	シディブジッド県			Sidi Bou Said
+TN	Sfax	스팍스	スファックス県
+TN	Siliana	실리아나	シリアナ県
+TN	Mahdia	마디아	マーディア県
+TN	Monastir	모나스티르	モナスティル県
+TN	Kairouan	카이르완	ケルアン県		Kairuán
+TN	Sousse	수스	スース県		Susa
+TN	Zaghouan	자구완	ザグアン県			Governorat Zaghouan
+TN	Medenine	메드닌	メドニン県
+TN	Kebili	케빌리	ケビリ県
+TN	Tataouine	타타우인	タタウイヌ県
+TO
+TO	Vavaʻu	바바우 제도	ヴァヴァウ諸島		Vava'u	Vava'u
+TR	Aydın	아이든	アイドゥン県		Aydin
+TR	İzmir	이즈미르	イズミル県		Esmirna
+TR	Balıkesir	발리케시르	バルケスィル県
+TR	Çanakkale	차나칼레	チャナッカレ県
+TR	Edirne	에디르네	エディルネ県
+TR	Kırklareli	키르클라렐리	クルクラーレリ県
+TR	Tekirdağ	테키르다	テキルダー県
+TR	Bilecik	빌레지크	ビレジク県
+TR	Bursa	부르사	ブルサ県
+TR	Istanbul	이스탄불	イスタンブール県		Estambul
+TR	Kocaeli	코자엘리	コジャエリ県
+TR	Sakarya	사카리아	サカリヤ県
+TR	Bolu	볼루	ボル県
+TR	Eskişehir	에스키셰히르	エスキシェヒル県
+TR	Kastamonu	카스타모누	カスタモヌ県
+TR	Antalya	안탈리아	アンタルヤ県
+TR	Afyonkarahisar	아피온카라히사르	アフィヨンカラヒサール県
+TR	Burdur	부르두르	ブルドゥル県
+TR	Denizli	데니즐리	デニズリ県
+TR	Isparta	이스파르타	ウスパルタ県
+TR	Kütahya	퀴타히아	キュタヒヤ県
+TR	Manisa	마니사	マニサ県
+TR	Muğla	물라	ムーラ県
+TR	Adıyaman	아디야만	アドゥヤマン県
+TR	Elazığ	엘라지	エラズー県
+TR	Kahramanmaraş	카라만마라슈	カフラマンマラシュ県
+TR	Malatya	말라티아	マラティヤ県
+TR	Mersin	메르신	メルスィン県
+TR	Kırşehir	키르셰히르	クルシェヒル県
+TR	Kayseri	카이세리	カイセリ県
+TR	Nevşehir	네브셰히르	ネヴシェヒル県
+TR	Hatay	하타이	ハタイ県
+TR	Amasya	아마시아	アマスィヤ県
+TR	Çorum	초룸	チョルム県
+TR	Giresun	기레순	ギレスン県
+TR	Ordu	오르두	オルドゥ県
+TR	Sinop	시노프	スィノプ県		Sinope
+TR	Sivas	시바스	スィヴァス県
+TR	Samsun	삼순	サムスン県
+TR	Tokat	토카트	トカト県
+TR	Artvin	아르트빈	アルトヴィン県
+TR	Erzurum	에르주룸	エルズルム県
+TR	Erzincan	에르진잔	エルズィンジャン県
+TR	Rize	리제	リゼ県
+TR	Trabzon	트라브존	トラブゾン県
+TR	Ağrı	아리	アール県
+TR	Bingöl	빙괼	ビンギョル県
+TR	Diyarbakır	디야르바키르	ディヤルバクル県
+TR	Muş	무슈	ムシュ県
+TR	Bitlis	비틀리스	ビトリス県
+TR	Ankara	앙카라	アンカラ県
+TR	Çankırı	창키리	チャンクル県
+TR	Zonguldak	종굴다크	ゾングルダク県
+TR	Konya	코니아	コンヤ県
+TR	Karaman	카라만	カラマン県
+TR	Uşak	우샤크	ウシャク県
+TR	Gaziantep	가지안테프	ガズィアンテプ県
+TR	Şanlıurfa	샨리우르파	シャンルウルファ県		Sanliurfa
+TR	Adana	아다나	アダナ県
+TR	Kırıkkale	키리칼레	クルッカレ県
+TR	Niğde	니데	ニーデ県
+TR	Aksaray	악사라이	アクサライ県
+TR	Yozgat	요즈가트	ヨズガト県
+TR	Gümüşhane	귀뮈샤네	ギュミュシュハーネ県
+TR	Bayburt	바이부르트	バイブルト県
+TR	Kars	카르스	カルス県
+TR	Mardin	마르딘	マルディン県
+TR	Batman	바트만	バトマン県
+TR	Siirt	시이르트	スィイルト県
+TR	Şırnak	시르나크	シュルナク県
+TR	Tunceli	툰젤리	トゥンジェリ県
+TR	Hakkâri	하카리	ハッキャリ県
+TR	Van	반	ヴァン県
+TR	Ardahan	아르다한	アルダハン県
+TR	Iğdır	이디르	ウードゥル県
+TR	Kilis	킬리스	キリス県
+TR	Osmaniye	오스마니예	オスマニエ県
+TR	Yalova	얄로바	ヤロヴァ県
+TR	Düzce	뒤즈제	デュズジェ県
+TR	Karabük	카라뷔크	カラビュック県
+TR	Bartın	바르틴	バルトゥン県
+TT	Tobago	토바고섬	トバゴ島
+TT	Diego Martin Regional Corporation	디에고마틴 지역	ディエゴ・マーティン地域自治体		Diego Martin	Korporasi Wilayah Diego Martin
+TT	Siparia Regional Corporation	시파리아 지역	シパリア地域自治体		Siparia	Korporasi Wilayah Siparia
+TT	Arima	아리마	アリマ
+TT	Sangre Grande Regional Corporation	상그레그란데 지역	サングレ・グランド地域自治体		Sangre Grande	Korporasi Wilayah Sangre Grande
+TT	Mayaro-Rio Claro	리오클라로마야로 지역	リオ・クラロー＝マヤロ		Río Claro-Mayaro	Korporasi Wilayah Rio Claro-Mayaro
+TT	Princes Town	프린세스타운 지역	プリンセス・タウン地域自治体			Korporasi Wilayah Princes Town
+TT	Couva-Tabaquite-Talparo	쿠바타바키테탈파로 지역	クーバ＝タバキテ＝タルパロ地域自治体			Korporasi Wilayah Couva-Tabaquite-Talparo
+TT	Penal-Debe Regional Corporation	페날데베 지역	ペナル＝デベ地域自治体		Penal-Debe	Korporasi Wilayah Penal-Debe
+TT	Point Fortin	포인트포르틴	ポイント・フォーティン
+TT	Tunapuna-Piarco Regional Corporation	투나푸나피아르코 지역	マコヤ		Tunapuna-Piarco	Korporasi Wilayah Tunapuna-Piarco
+TT	San Fernando	샌퍼넌도	サンフェルナンド
+TT	Chaguanas	차과나스	チャグアナス
+TT	Port of Spain	포트오브스페인	ポートオブスペイン		Puerto España
+TV
+TW	Kaohsiung	가오슝시	高雄市			Kota Kaohsiung
+TW	Pingtung	핑둥현	屏東県			Kabupaten Pingtung
+TW	Tainan	타이난시	台南市			Kota Tainan
+TW	Hsinchu	신주시	新竹市			Kota Hsinchu
+TW	Hsinchu	신주현	新竹県			Kabupaten Hsinchu
+TW	Yilan	이란현	宜蘭県			Kabupaten Yilan
+TW	Keelung	지룽시	基隆市			Kota Keelung
+TW	Miaoli	먀오리현	苗栗県			Kabupaten Miaoli
+TW	Taipei	타이베이시	台北市		Taipéi	Kota Taipei
+TW	New Taipei	신베이시	新北市		Nuevo Taipéi	Kabupaten Taipei
+TW	Taoyuan	타오위안시	桃園市			Kabupaten Taoyuan
+TW	Changhua	장화현	彰化県			Kabupaten Changhua
+TW	Chiayi	자이현	嘉義県			Kabupaten Chiayi
+TW	Chiayi	자이시	嘉義市			Kota Chiayi
+TW	Hualien	화롄현	花蓮県			Kabupaten Hualien
+TW	Nantou	난터우현	南投県			Kabupaten Nantou
+TW	Taichung City	타이중 시티	台中市		Ciudad de Taichung	Kota Taichung
+TW	Yunlin	윈린현	雲林県			Kabupaten Yunlin
+TW	Taitung	타이둥현	台東県			Kabupaten Taitung
+TW	Penghu	펑후현	澎湖県		Islas Pescadores	Kabupaten Penghu
+TW	Kinmen	진먼현	金門県			Kabupaten Kinmen
+TZ	Mbeya	므베야	ムベヤ州			Wilayah Mbeya
+TZ	Rukwa	루콰	ルクワ州			Wilayah Rukwa
+TZ	Unguja South	잔지바르 중부·남부	ザンジバル中部・南部州			Unguja Selatan
+TZ	Mwanza	므완자	ムワンザ州			Wilayah Mwanza
+TZ	Shinyanga	시니앙가	シニャンガ州			Wilayah Shinyanga
+TZ	Tabora	타보라	タボーラ州			Wilayah Tabora
+TZ	Kagera	카게라	カゲラ州
+TZ	Kigoma	키고마	キゴマ州			Wilayah Kigoma
+TZ	Dar es Salaam	다르에스살람	ダルエスサラーム州		Dar es-Salam	Wilayah Dar es Salaam
+TZ	Morogoro	모로고로	モロゴロ州			Wilayah Morogoro
+TZ	North Pemba	펨바 북부	ペンバ北部州		Pemba North	Wilayah Pemba Utara
+TZ	South Pemba	펨바 남부	ペンバ南部州		Pemba South	Wilayah Pemba Selatan
+TZ	Pwani	프와니	プワニ州			Wilayah Pwani
+TZ	Unguja North	잔지바르 북부	ザンジバル北部州		Zanzibar North	Wilayah Utara Zanzibar
+TZ	Mjini Magharibi	잔지바르 도시·서부	ザンジバル都市部・西部州
+TZ	Dodoma	도도마	ドドマ州
+TZ	Iringa	이링가	イリンガ州			Wilayah Iringa
+TZ	Lindi	린디	リンディ州			Wilayah Lindi
+TZ	Mtwara	므트와라	ムトワラ州			Wilayah Mtwara
+TZ	Ruvuma	루부마	ルヴマ州			Wilayah Ruvuma
+TZ	Singida	싱기다	シンギダ州			Wilayah Singida
+TZ	Arusha	아루샤	アルーシャ州			Wilayah Arusha
+TZ	Manyara	마냐라	マニャラ州			Wilayah Manyara
+TZ	Kilimanjaro	킬리만자로	キリマンジャロ州			Wilayah Kilimanjaro
+TZ	Mara	마라	マラ州			Wilayah Mara
+TZ	Tanga	탕가	タンガ州			Wilayah Tanga
+TZ	Katavi	카타비	カタヴィ州			Wilayah Katavi
+TZ	Simiyu	시미유	シミユ州			Wilayah Simiyu
+TZ	Geita	게이타	ゲイタ州			Wilayah Geita
+TZ	Njombe	느좀베	ンジョンベ州			Wilayah Njombe
+UA
+UA	Mykolaiv	미콜라이우	ムィコラーイウ州
+UA	Chernihiv	체르니히우	チェルニーヒウ州
+UA	Rivne	리우네	リウネ州
+UA	Chernivtsi	체르니우치	チェルニウツィー州
+UA	Ivano-Frankivsk	이바노프란키우스크	イヴァーノ＝フランキーウシク州
+UA	Khmelnytskyi	흐멜니츠키	フメリヌィーツィクィイ州		Jmelnitski
+UA	Lviv	리비우	リヴィウ州		Leópolis
+UA	Ternopil	테르노필	テルノーピリ州		Ternópil
+UA	Zakarpattia	자카르파탸	ザカルパッチャ州		Zakarpatia
+UA	Volyn	볼린	ヴォルィーニ州
+UA	Cherkasy	체르카시	チェルカースィ州
+UA	Kirovohrad	키로보흐라드	キロヴォフラード州		Kirovogrado
+UA	Kyiv	키예프	キエフ		Kiev	Kiev
+UA	Odessa	오데사	オデッサ州		Odesa
+UA	Vinnytsia	빈니차	ヴィーンヌィツャ州
+UA	Zhytomyr	지토미르	ジトームィル州
+UA	Sumy	수미	スームィ州
+UA	Dnipropetrovsk	드니프로페트로우스크	ドニプロペトロウシク州
+UA	Donetsk	도네츠크	ドネツィク州
+UA	Kharkiv	하르키우	ハルキウ州		Járkov
+UA	Luhansk	루한스크	ルハーンシク州		Lugansk
+UA	Poltava	폴타바	ポルタヴァ州
+UA	Zaporizhzhia	자포리자	ザポリージャ州		Zaporiyia	Zaporizhia
+UA	Kyiv	키예프	キエフ		Kiev	Kiev
+UA	Kherson	헤르손	ヘルソン州		Jersón
+UG	Jinja	진자 구	ジンジャ県
+UG	Kumi	쿠미 구	クミ県
+UG	Kayunga	카융가 구	カユンガ県
+UG	Iganga	이강가 구	イガンガ県
+UG	Kamuli	카물리 구	カムリ県
+UG	Kaliro	칼리로 구	カリロ県
+UG	Namutumba	나무툼바 구	ナムトゥンバ県		Busiki
+UG	Soroti	소로티 구	ソロティ県
+UG	Mukono	무코노 구	ムコノ県
+UG	Pallisa	팔리사 구	パリサ県
+UG	Mpigi	음피기 구	ムピジ県
+UG	Adjumani	아주마니 구	アジュマニ県
+UG	Arua	아루아 구	アルア県
+UG	Koboko	코보코 구	コボコ県
+UG	Buliisa	불리사 구	ブリサ県
+UG	Nebbi	네비 구	ネビ県
+UG	Moyo	모요 구	モヨ県
+UG	Yumbe	윰베 구	ユンベ県
+UG	Kampala	캄팔라 구	カンパラ県
+UG	Kiboga	키보가 구	キボガ県
+UG	Nakasongola	나카송골라 구	ナカソンゴラ県
+UG	Wakiso	와키소 구	ワキソ県
+UG	Luwero	루웨로 구	ルウェロ県
+UG	Mubende	무벤데 구	ムベンデ県
+UG	Mityana	미티아나 구	ミティアナ県
+UG	Nakaseke	나카세케 구	ナカセケ県
+UG	Kitgum	키트굼 구	キトゥグム県
+UG	Gulu	굴루 구	グル県
+UG	Lira	리라 구	リラ県
+UG	Dokolo	도콜로 구	ドコロ県
+UG	Pader	파데르 구	パデル県
+UG	Masindi	마신디 구	マシンディ県
+UG	Bundibugyo	분디부교 구	ブンディブギョ県
+UG	Hoima	호이마 구	ホイマ県
+UG	Kabarole	카바롤레 구	カバロレ県
+UG	Kyenjojo	키엔조조 구	キエンジョジョ県
+UG	Kibaale	키발레 구	キバレ県
+UG	Kapchorwa	카프초르와 구	カプチョルワ県
+UG	Sironko	시론코 구	シロンコ県
+UG	Mbale	음발레 구	ムバレ県
+UG	Manafwa	마나프와 구	マナフワ県
+UG	Bugiri	부기리 구	ブギリ県
+UG	Busia	부시아 구	ブシア県
+UG	Butaleja	부탈레자 구	ブタレジャ県
+UG	Tororo	토로로 구	トロロ県
+UG	Kotido	코티도 구	コティド県
+UG	Abim	아빔 구	アビム県
+UG	Rakai	라카이 구	ラカイ県
+UG	Masaka	마사카 구	マサカ県
+UG	Bushenyi	부셰니 구	ブシェニ県
+UG	Kasese	카세세 구	カセセ県
+UG	Kamwenge	캄웽게 구	カムウェンゲ県
+UG	Ibanda	이반다 구	イバンダ県
+UG	Isingiro	이싱기로 구	イシンギロ県
+UG	Mbarara	음바라라 구	ムバララ県
+UG	Ntungamo	은퉁가모 구	ントゥンガモ県
+UG	Rukungiri	루쿵기리 구	ルクンギリ県
+UG	Mbarara	음바라라 구	ムバララ県
+UG	Kabale	카발레 구	カバレ県
+UG	Kisoro	키소로 구	キソロ県
+UG	Kanungu	카눙구 구	カヌング県
+UG	Ngora	응고라 구	ンゴラ県
+UG	Luuka	루카 구	ルッカ県
+UG	Buyende	부옌데 구	ブイェンデ県
+UG	Budaka	부다카 구	ブダカ県
+UG	Buikwe	부이퀘 구	ブイクウェ県
+UG	Butambala	부탐발라 구	ブタンバラ県
+UG	Kyankwanzi	키안콴지 구	キャンクァンジ県
+UG	Apac	아파크 구	アパッチ県
+UG	Agago	아가고 구	アガゴ県
+UG	Kiryandongo	키리안동고 구	キリャンドンゴ県
+UG	Kyegegwa	키에게과 구	キェゲグワ県
+UG	Namayingo	나마잉고 구	ナマインゴ県
+UG	Napak	나파크 구	ナパック県
+UG	Amudat	아무다트 구	アムダット県
+UG	Lwengo	르웽고 구	ルウェンゴ県
+UG	Lyantonde	리안톤데 구	リャントンデ県
+UG	Kalungu	칼룽구 구	カルング県
+UG	Rubirizi	루비리지 구	ルビリジ県
+UG	Sheema	셰마 구	シェエマ県
+UG	Nwoya	은워야 구	ナウォヤ県
+US	Massachusetts	매사추세츠	マサチューセッツ州
+US	Minnesota	미네소타	ミネソタ州
+US	Montana	몬태나	モンタナ州
+US	North Dakota	노스다코타	ノースダコタ州		Dakota del Norte	Dakota Utara
+US	Hawaii	하와이	ハワイ州		Hawái
+US	Idaho	아이다호	アイダホ州
+US	Washington	워싱턴	ワシントン州
+US	Arizona	애리조나	アリゾナ州
+US	California	캘리포니아	カリフォルニア州
+US	Colorado	콜로라도	コロラド州
+US	Nevada	네바다	ネバダ州
+US	New Mexico	뉴멕시코	ニューメキシコ州		Nuevo México
+US	Oregon	오리건	オレゴン州		Oregón
+US	Utah	유타	ユタ州
+US	Wyoming	와이오밍	ワイオミング州
+US	Arkansas	아칸소	アーカンソー州
+US	Iowa	아이오와	アイオワ州
+US	Kansas	캔자스	カンザス州
+US	Missouri	미주리	ミズーリ州		Misuri
+US	Nebraska	네브래스카	ネブラスカ州
+US	Oklahoma	오클라호마	オクラホマ州
+US	South Dakota	사우스다코타	サウスダコタ州		Dakota del Sur	Dakota Selatan
+US	Louisiana	루이지애나	ルイジアナ州		Luisiana
+US	Texas	텍사스	テキサス州
+US	Connecticut	코네티컷	コネチカット州
+US	New Hampshire	뉴햄프셔	ニューハンプシャー州		Nuevo Hampshire
+US	Rhode Island	로드아일랜드	ロードアイランド州
+US	Vermont	버몬트	バーモント州
+US	Alabama	앨라배마	アラバマ州
+US	Florida	플로리다	フロリダ州
+US	Georgia	조지아	ジョージア州
+US	Mississippi	미시시피	ミシシッピ州		Misisipi
+US	South Carolina	사우스캐롤라이나	サウスカロライナ州		Carolina del Sur	Carolina Selatan
+US	Illinois	일리노이	イリノイ州
+US	Indiana	인디애나	インディアナ州
+US	Kentucky	켄터키	ケンタッキー州
+US	North Carolina	노스캐롤라이나	ノースカロライナ州		Carolina del Norte	Carolina Utara
+US	Ohio	오하이오	オハイオ州
+US	Tennessee	테네시	テネシー州
+US	Virginia	버지니아	バージニア州
+US	Wisconsin	위스콘신	ウィスコンシン州
+US	West Virginia	웨스트버지니아	ウェストバージニア州		Virginia Occidental	Virginia Barat
+US	Delaware	델라웨어	デラウェア州
+US	Washington	워싱턴 D.C.	ワシントンD.C.		Washington D. C.
+US	Maryland	메릴랜드	メリーランド州
+US	New Jersey	뉴저지	ニュージャージー州		Nueva Jersey
+US	New York	뉴욕	ニューヨーク州		Nueva York
+US	Pennsylvania	펜실베이니아	ペンシルベニア州		Pensilvania
+US	Maine	메인	メイン州
+US	Michigan	미시간	ミシガン州		Míchigan
+US	Alaska	알래스카	アラスカ州
+UY	Salto	살토	サルト県			Departemen Salto
+UY	Soriano	소리아노	ソリアノ県			Departemen Soriano
+UY	Cerro Largo	세로라르고	セロ・ラルゴ県			Departemen Cerro Largo
+UY	Durazno	두라스노	ドゥラスノ県			Departemen Durazno
+UY	Rivera	리베라	リベラ県			Departemen Rivera
+UY	Tacuarembó	타쿠아렘보	タクアレンボー県			Departemen Tacuarembó
+UY	Treinta y Tres	트레인타이트레스	トレインタ・イ・トレス県			Departemen Treinta y Tres
+UY	Canelones	카넬로네스	カネロネス県			Departemen Canelones
+UY	Florida	플로리다	フロリダ県			Departemen Florida
+UY	Lavalleja	라바예하	ラバジェハ県			Departemen Lavalleja
+UY	Maldonado	말도나도	マルドナド県			Departemen Maldonado
+UY	Montevideo	몬테비데오	モンテビデオ
+UY	Rocha	로차	ロチャ県			Departemen Rocha
+UY	Colonia	콜로니아	コロニア県			Departemen Colonia
+UY	San José	산호세	サン・ホセ県			Departemen San José
+UY	Artigas	아르티가스	アルティガス県			Departemen Artigas
+UY	Flores	플로레스	フロレス県			Departemen Flores
+UY	Paysandú	파이산두	パイサンドゥ県			Departemen Paysandú
+UY	Río Negro	리오네그로	リオ・ネグロ県			Departemen Río Negro
+UZ	Bukhara	부하라	ブハラ州		Bujara	Buxoro
+UZ	Xorazm	호레즘	ホラズム州		Corasmia
+UZ	Karakalpakstan	카라칼파크스탄 공화국	カラカルパクスタン共和国		Karakalpakia
+UZ	Navoiy	나보이	ナヴァーイー州		Navoi
+UZ	Samarqand	사마르칸트	サマルカンド州		Samarcanda
+UZ	Qashqadaryo	카슈카다리야	カシュカダリヤ州		Kashkadar
+UZ	Surxondaryo	수르한다리야	スルハンダリヤ州		Surjandarín
+UZ	Andijan	안디잔	アンディジャン州		Andillán
+UZ	Fergana	페르가나	フェルガナ州
+UZ	Namangan	나망간	ナマンガン州		Namangán
+UZ	Jizzakh	지자흐	ジザフ州		Djizaks
+UZ	Sirdaryo	시르다리야	シルダリヤ州		Sirdarín
+UZ	Tashkent	타슈켄트	タシュケント州		Taskent	Toshkent
+UZ	Tashkent	타슈켄트	タシュケント		Taskent
+VA
+VC
+VC	Grenadines	그레나딘구	グレナディーンズ郡		Granadinas
+VC	Saint David	세인트데이비드구	セント・デイヴィッド郡		San David	Paroki Saint David
+VC	Saint Patrick	세인트패트릭구	セント・パトリック教区		San Patricio	Paroki Saint Patrick
+VE	Falcón	팔콘	ファルコン州
+VE	Apure	아푸레	アプレ州
+VE	Barinas	바리나스	バリナス州
+VE	Merida	메리다	メリダ州		Mérida	Mérida
+VE	Tachira	타치라	タチラ州		Táchira	Táchira
+VE	Trujillo	트루히요	トルヒージョ州
+VE	Zulia	술리아	スリア州
+VE	Cojedes	코헤데스	コヘデス州
+VE	Carabobo	카라보보	カラボボ州
+VE	Lara	라라	ララ州
+VE	Portuguesa	포르투게사	ポルトゥゲサ州
+VE	Yaracuy	야라쿠이	ヤラクイ州
+VE	Amazonas	아마소나스	アマソナス州
+VE	Bolívar	볼리바르	ボリバル州
+VE	Anzoátegui	안소아테기	アンソアテギ州
+VE	Aragua	아라과	アラグア州
+VE	Vargas state	바르가스	バルガス州		Estado Vargas	Vargas
+VE	Capital	수도 지구	首都地区
+VE	Guárico State	과리코	グアリコ州		Guárico	Guárico
+VE	Monagas	모나가스	モナガス州
+VE	Miranda	미란다	ミランダ州
+VE	Nueva Esparta	누에바에스파르타	ヌエバ・エスパルタ州
+VE	Sucre	수크레	スクレ州
+VE	Delta Amacuro	델타아마쿠로	デルタアマクロ州
+VG	British Virgin Islands	브리티시 버진 아일랜즈	イギリス領バージン諸島		Islas Vírgenes Británicas	Kepulauan Virgin Inggris
+VI	Saint Thomas	세인트 토마스	セント・トーマス		Santo Tomás
+VI	Saint John	세인트존구	セント・ジョン教区		Parroquia de Saint John	Paroki Saint John
+VI	Saint Croix	생 크루아	セント・クロイ		Santa Cruz
+VN	Quảng Ninh	꽝닌성	クアンニン省			Quang Ninh
+VN	Tây Ninh	떠이닌성	タイニン省			Tay Ninh
+VN	Điện Biên	디엔비엔성	ディエンビエン省			Dien Bien
+VN	Northeast Vietnam	동북부 지방	東北部		Nordeste	Vietnam Timur Laut
+VN	Thái Nguyên	타이응우옌성	タイグエン省			Thai Nguyen
+VN	Lai Châu	라이쩌우성	ライチャウ省			Lai Chau
+VN	Lạng Sơn	랑선성	ランソン省			Lang Son
+VN	Sơn La	선라성	ソンラ省			Son La
+VN	Thanh Hóa	타인호아성	タインホア省			Thanh Hoa
+VN	Tuyên Quang	뚜옌꽝성	トゥエンクアン省			Tuyen Quang
+VN	Yên Bái	옌바이성	イエンバイ省			Yen Bai
+VN	Hòa Bình	호아빈성	ホアビン省			Hoa Binh
+VN	Hải Dương	하이즈엉성	ハイズオン省			Hai Duong
+VN	Haiphong	하이퐁	ハイフォン
+VN	Red River Delta	동 방 송 홍	紅河デルタ		Región del Delta del Río Rojo	Dong Bang Song Hong
+VN	Hanoi	하노이	ハノイ		Hanói
+VN	Bắc Ninh	박닌성	バクニン省			Bac Ninh
+VN	Vĩnh Phúc	빈푹성	ヴィンフック省			Vinh Phuc
+VN	Ninh Bình	닌빈성	ニンビン省		Ninh Binh
+VN	Hà Nam	하남성	ハナム省			Ha Nam
+VN	Nam Định	남딘성	ナムディン省
+VN	Phú Thọ	푸토성	フート省			Phu Tho
+VN	Bắc Giang	박장성	バクザン省			Bac Giang
+VN	Thái Bình	타이빈성	タイビン省			Thai Binh
+VN	Hà Tĩnh	하띤성	ハティン省			Ha Tinh
+VN	Nghệ An	응에안성	ゲアン省
+VN	Quảng Bình	꽝빈성	クアンビン省			Quang Binh
+VN	Đắk Lắk	닥락성	ダクラク省			Dak Lak
+VN	Gia Lai	잘라이성	ザライ省
+VN	Khánh Hòa	카인호아성	カインホア省			Khanh Hoa
+VN	Lâm Đồng	럼동성	ラムドン省			Lam Dong
+VN	Ninh Thuận	닌투언성	ニントゥアン省			Ninh Thuan
+VN	Phú Yên	푸옌성	フーイエン省			Phu Yen
+VN	Bình Dương	빈즈엉성	ビンズオン省
+VN	Tiền Giang	띠엔장성	ティエンザン省			Tien Giang
+VN	Đắk Nông	닥농성	ダクノン省			Dak Nong
+VN	Bình Phước	빈프억성	ビンフオック省			Binh Phuoc
+VN	Bình Định	빈딘성	ビンディン省			Binh Dinh
+VN	Kon Tum	꼰뚬성	コントゥム省
+VN	Quảng Nam	꽝남성	クアンナム省			Quang Nam
+VN	Quảng Ngãi	꽝응아이성	クアンガイ省			Quang Ngai
+VN	Quảng Trị	꽝찌성	クアンチ省			Quang Tri
+VN	Thừa Thiên Huế	트어티엔후에성	トゥアティエン＝フエ省			Thua Thien-Hue
+VN	Da Nang	다낭	ダナン
+VN	Bà Rịa-Vũng Tàu	바리어붕따우성	バリア＝ブンタウ省
+VN	Bình Thuận	빈투언성	ビントゥアン省			Binh Thuan
+VN	Đông Nam Bộ	동 남 보	東南部		Dong Nam Bo	Dong Nam Bo
+VN	An Giang	안장성	アンザン省
+VN	Cần Thơ	껀터	カントー
+VN	Đồng Tháp	동탑성	ドンタップ省			Dong Thap
+VN	Ho Chi Minh	호찌민시	ホーチミン市		Ciudad Ho Chi Minh
+VN	Kiên Giang	끼엔장성	キエンザン省			Kien Giang
+VN	Long An	롱안성	ロンアン省
+VN	Bến Tre	벤째성	ベンチェ省			Ben Tre
+VN	Hậu Giang	하우장성	ハウザン省			Hau Giang
+VN	Bạc Liêu	박리에우성	バクリエウ省			Bac Lieu
+VN	Cà Mau	까마우성	カマウ省			Ca Mau
+VN	Sóc Trăng	속짱성	ソクチャン省			Soc Trang
+VN	Trà Vinh	짜빈성	チャーヴィン省			Tra Vinh
+VN	Vĩnh Long	빈롱성	ヴィンロン省			Vinh Long
+VN	Cao Bằng	까오방성	カオバン省			Cao Bang
+VN	Hà Giang	하장성	ハザン省			Ha Giang
+VN	Lào Cai	라오까이성	ラオカイ省			Lao Cai
+VU
+VU	Sanma	산마	サンマ州
+VU	Tafea	타페아	タフェア州
+VU	Penama	페나마	ペナマ州
+VU	Shefa	셰파	シェファ州
+WF	Sigave	시가베	シガベ首長国
+WF	Uvea	우베아	ウベア首長国
+WF	Alo	알로	アロ首長国
+WS
+WS	Tuamasaga	투아마사가 구	ツアマサガ
+WS	A'ana	아아나 구	アアーナ
+WS	Gaga'emauga	가가에마우가 구	ガガイーモーガ
+WS	Satupa'itea	사투파이테아 구	サチューパイテア
+WS	Palauli	팔라울리 구	パラウリ
+XK	Peja	페치	ペック
+XK	Istok	이스토크	イストック
+XK	Klina	클리나	クライナ
+XK	Dečani	데카니	デサン			Decani
+XK	Gjakova	다코비카	ジャコヴィツァ
+XK	Orahovac	오라호바크	オラホヴァツ
+XK	Zvečan	즈베칸	ズヴェツァン			Zvecan
+XK	Leposavić	레포사비치	アルバニク
+XK	Kosovska Mitrovica	코소브스카미트로비차구	コソフスカ・ミトロヴィツァ
+XK	Vučitrn	부치트른	ヴシュトリ		Vushtrri	Vucitrn
+XK	Skenderaj/Srbica	스르비카	スケンデライ		Srbica	Srbica
+XK	Zubin Potok	주빈 포토크	ズビンポトク
+XK	Glogovac	글로고바츠	グローガバック
+XK	Obiliq	오빌리치	オビリッチ
+XK	Podujevo/Podujeva	포두예보	ポデュエボ		Podujevo	Podujevo
+XK	Kosovo and Metohija	코소보 메토히야 자치	コソボ・メトヒヤ自治州		Autónoma de Kosovo y Metohija	Kosovo dan Metohija
+XK	Lipljan	리플리얀	リピャニ
+XK	Gnjilane	은질란	ジラン
+XK	Viti/Vitina	비티나	ビティナ		Vitina	Vitina
+XK	Kosovo-Pomoravlje	코소보포모라블레구	コソフスカ・カメニカ		Kosovska Kamenica
+XK	Plužine	플루지네 지방 자치제	プルジネ
+XK	Dragaš	드라가시	ドラガシュ
+XK	Suva Reka	수바 레카	スハレカ
+XK	Mališevo	말리세보	マリシェヴォ		Malisevo
+XK	Štimlje	팀예	スティムジェ		Shtime
+XK	Uroševac/ferizaj	우로세바츠	フェリザイ			Urosevac
+XK	Štrpce	슈트르체	シュトルプセ
+XK	Kačanik	카차닉	カチャニック			Kacanik
+YE	Sa'dah	사다	サアダ
+YE	Al Hudaydah	호데이다	フダイダ県		Al Hudayda	Al-Hudaydah
+YE	Al Mahwit	마위트	マフウィート県			Al-Mahwit
+YE	Dhamar	다마르	ザマール県
+YE	Hajjah	하자	ハッジャ県
+YE	'Amran	암란	アムラーン県
+YE	Ibb	이브	イッブ県
+YE	Lahij	라히즈	ラヒジュ県
+YE	Ta'izz	타이즈	タイズ県
+YE	Al Mahrah	마라	マフラ県			Al-Mahrah
+YE	Al Bayda'	바이다	バイダー県			Al-Bayda'
+YE	Ad Dali'	달리	ダーリウ県			Ad-Dali'
+YE	Al Jawf	자우프	ジャウフ県		Yauf	Al-Jawf
+YE	Shabwah	샤브와	シャブワ県
+YE	Ma'rib	마리브	マアリブ県		Mareb
+YE	Sanaa	사나	サヌア		Saná	Sana'a
+YE	Hadhramaut	하드라마우트	ハドラマウト県		Hadramaut
+YE	Sanaa	사나	サヌア		Saná	Sana'a
+YE	Raymah	라이마	ライマ県
+YE	'Adan	아덴	アデン県		Adén
+YE	Abyan	아브얀	アビヤン県
+YT
+ZA	Northern Cape	노던케이프	北ケープ州		Septentrional del Cabo
+ZA	Western Cape	웨스턴케이프	西ケープ州		Occidental del Cabo
+ZA	North West	노스웨스트	北西州		Noroeste
+ZA	Free State	프리스테이트	フリーステイト州		Estado Libre
+ZA	Gauteng	하우텡	ハウテン州
+ZA	Mpumalanga	음푸말랑가	ムプマランガ州
+ZA	Limpopo	림포포	リンポポ州
+ZA	KwaZulu-Natal	콰줄루나탈	クワズール・ナタール州
+ZA	Eastern Cape	이스턴케이프	東ケープ州		Oriental del Cabo
+ZM	Luapula	루아풀라	ルアプラ州
+ZM	Northern	북부	北部州		Norte	Utara
+ZM	Central	중부	中央州
+ZM	Copperbelt	코퍼벨트	カッパーベルト州
+ZM	Eastern	동부	東部州		Este	Timur
+ZM	Lusaka	루사카	ルサカ州
+ZM	Northwestern	북서부	北西州		Noroeste	Barat Laut
+ZM	Southern	남부	南部州		Sur	Selatan
+ZM	Western	서부	西部州		Oeste	Barat
+ZM	Muchinga	무칭가	ムチンガ州
+ZW	Mashonaland Central	중앙마쇼날랜드	中央マショナランド州		Mashonalandia Central	Mashonaland Pusat
+ZW	Harare	하라레	ハラレ州
+ZW	Matabeleland North	북마타벨랜드	北マタベレランド州		Matabelelandia Septentrional	Matabeleland Utara
+ZW	Midlands	미들랜즈	ミッドランズ州
+ZW	Mashonaland East	동마쇼날랜드	東マショナランド州		Mashonalandia Oriental	Mashonaland Timur
+ZW	Manicaland	마니칼랜드	マニカランド州		Manicalandia
+ZW	Matabeleland South	남마타벨랜드	南マタベレランド州		Matabelelandia Meridional	Matabeleland Selatan
+ZW	Bulawayo	불라와요	ブラワヨ
+ZW	Masvingo	마스빙고	マシンゴ州
+ZW	Mashonaland West	서마쇼날랜드	西マショナランド州		Mashonalandia Occidental	Mashonaland Barat

@@ -1,0 +1,167 @@
+﻿สัญญาอนุญาต PolyForm Shield 1.0.0
+
+คำแปลนี้มีไว้เพื่อใช้อ้างอิงเท่านั้น ข้อความที่มีผลทางกฎหมายคือต้นฉบับภาษาอังกฤษด้านล่าง
+
+Required Notice (ประกาศที่ต้องแสดง): Copyright (c) 2026 SIK0121 by Jeff (https://github.com/SIK0121/my-files)
+Licensor Line of Business (สายธุรกิจของผู้อนุญาต): My Files โปรแกรมจัดการไฟล์สำหรับ Windows (https://github.com/SIK0121/my-files)
+
+สัญญาอนุญาตนี้ใช้กับ My Files ส่วนประกอบของบุคคลที่สามที่รวมอยู่ใน My Files เป็นไปตามสัญญาอนุญาตของแต่ละส่วนประกอบ
+
+การยอมรับ
+หากต้องการได้รับสิทธิ์อนุญาตใดๆ ภายใต้ข้อกำหนดนี้ คุณต้องยอมรับข้อกำหนดนี้ทั้งในฐานะข้อผูกพันที่เคร่งครัดและเงื่อนไขของสิทธิ์อนุญาตทั้งหมดของคุณ
+
+สิทธิ์อนุญาตด้านลิขสิทธิ์
+ผู้อนุญาตให้สิทธิ์อนุญาตด้านลิขสิทธิ์สำหรับซอฟต์แวร์แก่คุณ เพื่อทำทุกสิ่งกับซอฟต์แวร์ซึ่งหากไม่ได้รับอนุญาตจะเป็นการละเมิดลิขสิทธิ์ของผู้อนุญาต เพื่อวัตถุประสงค์ใดๆ ที่ได้รับอนุญาต อย่างไรก็ตาม คุณแจกจ่ายซอฟต์แวร์ได้เฉพาะตาม "สิทธิ์อนุญาตในการแจกจ่าย" และทำการเปลี่ยนแปลงหรือสร้างงานใหม่จากซอฟต์แวร์ได้เฉพาะตาม "สิทธิ์อนุญาตในการเปลี่ยนแปลงและงานใหม่" เท่านั้น
+
+สิทธิ์อนุญาตในการแจกจ่าย
+ผู้อนุญาตให้สิทธิ์อนุญาตด้านลิขสิทธิ์เพิ่มเติมแก่คุณในการแจกจ่ายสำเนาของซอฟต์แวร์ สิทธิ์อนุญาตในการแจกจ่ายนี้ครอบคลุมการแจกจ่ายซอฟต์แวร์พร้อมการเปลี่ยนแปลงและงานใหม่ที่ "สิทธิ์อนุญาตในการเปลี่ยนแปลงและงานใหม่" อนุญาต
+
+ประกาศ
+คุณต้องทำให้แน่ใจว่าทุกคนที่ได้รับสำเนาส่วนใดก็ตามของซอฟต์แวร์จากคุณจะได้รับสำเนาของข้อกำหนดนี้หรือ URL ข้างต้นด้วย รวมทั้งสำเนาของบรรทัดข้อความธรรมดาที่ขึ้นต้นด้วย "Required Notice:" ซึ่งผู้อนุญาตให้มาพร้อมกับซอฟต์แวร์ ตัวอย่างเช่น
+Required Notice: Copyright Yoyodyne, Inc. (http://example.com)
+
+สิทธิ์อนุญาตในการเปลี่ยนแปลงและงานใหม่
+ผู้อนุญาตให้สิทธิ์อนุญาตด้านลิขสิทธิ์เพิ่มเติมแก่คุณในการเปลี่ยนแปลงและสร้างงานใหม่จากซอฟต์แวร์ เพื่อวัตถุประสงค์ใดๆ ที่ได้รับอนุญาต
+
+สิทธิ์อนุญาตด้านสิทธิบัตร
+ผู้อนุญาตให้สิทธิ์อนุญาตด้านสิทธิบัตรสำหรับซอฟต์แวร์แก่คุณ ซึ่งครอบคลุมข้อถือสิทธิของสิทธิบัตรที่ผู้อนุญาตให้สิทธิ์ได้หรือจะให้สิทธิ์ได้ในภายหลัง และที่คุณจะละเมิดจากการใช้ซอฟต์แวร์
+
+การห้ามแข่งขัน
+อนุญาตทุกวัตถุประสงค์ ยกเว้นการจัดหาผลิตภัณฑ์ที่แข่งขันกับซอฟต์แวร์ หรือแข่งขันกับผลิตภัณฑ์ใดๆ ที่ผู้อนุญาตหรือบริษัทในเครือจัดหาโดยใช้ซอฟต์แวร์
+
+การแข่งขัน
+สินค้าและบริการถือว่าแข่งขันกันแม้จะให้ฟังก์ชันผ่านอินเทอร์เฟซต่างชนิดกันหรือสำหรับแพลตฟอร์มทางเทคนิคที่ต่างกัน แอปพลิเคชันอาจแข่งขันกับบริการ ไลบรารีอาจแข่งขันกับปลั๊กอิน เฟรมเวิร์กอาจแข่งขันกับเครื่องมือพัฒนา และอื่นๆ แม้จะเขียนด้วยภาษาโปรแกรมที่ต่างกันหรือสำหรับสถาปัตยกรรมคอมพิวเตอร์ที่ต่างกัน สินค้าและบริการถือว่าแข่งขันกันแม้จะให้โดยไม่คิดค่าใช้จ่าย หากคุณทำการตลาดผลิตภัณฑ์ในฐานะสิ่งที่ใช้แทนซอฟต์แวร์หรือผลิตภัณฑ์อื่นได้จริง ผลิตภัณฑ์นั้นถือว่าแข่งขันอย่างแน่นอน
+
+ผลิตภัณฑ์ใหม่
+หากคุณใช้ซอฟต์แวร์เพื่อจัดหาผลิตภัณฑ์ที่ไม่แข่งขัน แต่ผู้อนุญาตหรือบริษัทในเครือทำให้ผลิตภัณฑ์ของคุณกลายเป็นคู่แข่งโดยการจัดหาซอฟต์แวร์เวอร์ชันใหม่หรือผลิตภัณฑ์อื่นที่ใช้ซอฟต์แวร์ คุณยังคงใช้ซอฟต์แวร์เวอร์ชันที่มีให้ก่อนหน้านั้นภายใต้ข้อกำหนดนี้เพื่อจัดหาผลิตภัณฑ์ที่แข่งขันของคุณต่อไปได้ แต่ใช้เวอร์ชันหลังจากนั้นไม่ได้
+
+ผลิตภัณฑ์ที่เลิกให้บริการ
+คุณเริ่มใช้ซอฟต์แวร์เพื่อแข่งขันกับผลิตภัณฑ์หรือบริการที่ผู้อนุญาตหรือบริษัทในเครือเลิกจัดหาแล้วได้ เว้นแต่ผู้อนุญาตได้ใส่บรรทัดข้อความธรรมดาที่ขึ้นต้นด้วย "Licensor Line of Business:" ซึ่งระบุสายธุรกิจนั้นมาพร้อมกับซอฟต์แวร์ ตัวอย่างเช่น
+Licensor Line of Business: YoyodyneCMS Content Management System (http://example.com/cms)
+
+การขายธุรกิจ
+หากผู้อนุญาตหรือบริษัทในเครือขายสายธุรกิจที่พัฒนาซอฟต์แวร์หรือที่ใช้ซอฟต์แวร์เพื่อจัดหาผลิตภัณฑ์ ผู้ซื้อสามารถบังคับใช้ "การห้ามแข่งขัน" สำหรับผลิตภัณฑ์นั้นได้ด้วย
+
+การใช้งานโดยชอบธรรม
+คุณอาจมีสิทธิ์ "การใช้งานโดยชอบธรรม" (fair use) สำหรับซอฟต์แวร์ตามกฎหมาย ข้อกำหนดนี้ไม่จำกัดสิทธิ์ดังกล่าว
+
+ไม่มีสิทธิ์อื่น
+ข้อกำหนดนี้ไม่อนุญาตให้คุณให้สิทธิ์อนุญาตช่วงหรือโอนสิทธิ์อนุญาตของคุณให้ผู้อื่น และไม่ได้ห้ามผู้อนุญาตให้สิทธิ์อนุญาตแก่ผู้อื่น ข้อกำหนดนี้ไม่ได้ให้สิทธิ์อนุญาตอื่นใดโดยนัย
+
+การป้องกันด้านสิทธิบัตร
+หากคุณกล่าวอ้างเป็นลายลักษณ์อักษรว่าซอฟต์แวร์ละเมิดหรือมีส่วนทำให้เกิดการละเมิดสิทธิบัตรใดๆ สิทธิ์อนุญาตด้านสิทธิบัตรสำหรับซอฟต์แวร์ที่ให้แก่คุณภายใต้ข้อกำหนดนี้จะสิ้นสุดลงทันที หากบริษัทของคุณกล่าวอ้างเช่นนั้น สิทธิ์อนุญาตด้านสิทธิบัตรของคุณจะสิ้นสุดลงทันทีสำหรับงานที่ทำในนามบริษัทของคุณ
+
+การละเมิด
+ในครั้งแรกที่คุณได้รับแจ้งเป็นลายลักษณ์อักษรว่าคุณละเมิดข้อกำหนดนี้ หรือทำสิ่งใดกับซอฟต์แวร์ที่สิทธิ์อนุญาตของคุณไม่ครอบคลุม สิทธิ์อนุญาตของคุณจะยังคงมีผลต่อไปได้หากคุณปฏิบัติตามข้อกำหนดนี้อย่างครบถ้วนและดำเนินการจริงเพื่อแก้ไขการละเมิดที่ผ่านมาภายใน 32 วันนับจากวันที่ได้รับแจ้ง มิฉะนั้น สิทธิ์อนุญาตทั้งหมดของคุณจะสิ้นสุดลงทันที
+
+ไม่มีความรับผิด
+ภายในขอบเขตที่กฎหมายอนุญาต ซอฟต์แวร์นี้ให้มาตามสภาพที่เป็นอยู่ โดยไม่มีการรับประกันหรือเงื่อนไขใดๆ และผู้อนุญาตจะไม่รับผิดต่อคุณสำหรับความเสียหายใดๆ ที่เกิดจากข้อกำหนดนี้ หรือจากการใช้หรือลักษณะของซอฟต์แวร์ ไม่ว่าภายใต้ข้อเรียกร้องทางกฎหมายประเภทใด
+
+คำนิยาม
+"ผู้อนุญาต" คือบุคคลหรือนิติบุคคลที่เสนอข้อกำหนดนี้ และ "ซอฟต์แวร์" คือซอฟต์แวร์ที่ผู้อนุญาตจัดให้ภายใต้ข้อกำหนดนี้
+"ผลิตภัณฑ์" อาจเป็นสินค้า บริการ หรือทั้งสองอย่างรวมกัน
+"คุณ" หมายถึงบุคคลหรือนิติบุคคลที่ยอมรับข้อกำหนดนี้
+"บริษัทของคุณ" คือนิติบุคคล กิจการเจ้าของคนเดียว หรือองค์กรประเภทอื่นใดที่คุณทำงานให้ รวมถึงบริษัทในเครือทั้งหมด
+"บริษัทในเครือ" หมายถึงองค์กรอื่นที่องค์กรหนึ่งควบคุม ที่ควบคุมองค์กรนั้น หรือที่อยู่ภายใต้การควบคุมร่วมกันกับองค์กรนั้น
+"การควบคุม" หมายถึงการเป็นเจ้าของสินทรัพย์เกือบทั้งหมดของนิติบุคคล หรืออำนาจในการกำหนดการบริหารและนโยบายผ่านการลงคะแนน สัญญา หรือวิธีอื่น การควบคุมอาจเป็นทางตรงหรือทางอ้อมก็ได้
+"สิทธิ์อนุญาตของคุณ" คือสิทธิ์อนุญาตทั้งหมดสำหรับซอฟต์แวร์ที่ให้แก่คุณภายใต้ข้อกำหนดนี้
+"การใช้" หมายถึงสิ่งใดก็ตามที่คุณทำกับซอฟต์แวร์ซึ่งต้องใช้สิทธิ์อนุญาตของคุณ
+
+----------------------------------------
+ต้นฉบับภาษาอังกฤษ
+
+Required Notice: Copyright (c) 2026 SIK0121 by Jeff (https://github.com/SIK0121/my-files)
+
+Licensor Line of Business: My Files, a file manager for Windows (https://github.com/SIK0121/my-files)
+
+This license applies to My Files itself. Third-party components included in My Files are covered by their own licenses, listed in app/ui/licenses.json and in the About window.
+
+PolyForm Shield License 1.0.0
+
+https://polyformproject.org/licenses/shield/1.0.0
+
+Acceptance
+
+In order to get any license under these terms, you must agree to them as both strict obligations and conditions to all your licenses.
+
+Copyright License
+
+The licensor grants you a copyright license for the software to do everything you might do with the software that would otherwise infringe the licensor's copyright in it for any permitted purpose.  However, you may only distribute the software according to Distribution License and make changes or new works based on the software according to Changes and New Works License.
+
+Distribution License
+
+The licensor grants you an additional copyright license to distribute copies of the software.  Your license to distribute covers distributing the software with changes and new works permitted by Changes and New Works License.
+
+Notices
+
+You must ensure that anyone who gets a copy of any part of the software from you also gets a copy of these terms or the URL for them above, as well as copies of any plain-text lines beginning with Required Notice: that the licensor provided with the software.  For example:
+
+Required Notice: Copyright Yoyodyne, Inc. (http://example.com)
+
+Changes and New Works License
+
+The licensor grants you an additional copyright license to make changes and new works based on the software for any permitted purpose.
+
+Patent License
+
+The licensor grants you a patent license for the software that covers patent claims the licensor can license, or becomes able to license, that you would infringe by using the software.
+
+Noncompete
+
+Any purpose is a permitted purpose, except for providing any product that competes with the software or any product the licensor or any of its affiliates provides using the software.
+
+Competition
+
+Goods and services compete even when they provide functionality through different kinds of interfaces or for different technical platforms.  Applications can compete with services, libraries with plugins, frameworks with development tools, and so on, even if they're written in different programming languages or for different computer architectures.  Goods and services compete even when provided free of charge.  If you market a product as a practical substitute for the software or another product, it definitely competes.
+
+New Products
+
+If you are using the software to provide a product that does not compete, but the licensor or any of its affiliates brings your product into competition by providing a new version of the software or another product using the software, you may continue using versions of the software available under these terms beforehand to provide your competing product, but not any later versions.
+
+Discontinued Products
+
+You may begin using the software to compete with a product or service that the licensor or any of its affiliates has stopped providing, unless the licensor includes a plain-text line beginning with Licensor Line of Business: with the software that mentions that line of business.  For example:
+
+Licensor Line of Business: YoyodyneCMS Content Management System (http://example.com/cms)
+
+Sales of Business
+
+If the licensor or any of its affiliates sells a line of business developing the software or using the software to provide a product, the buyer can also enforce Noncompete for that product.
+
+Fair Use
+
+You may have "fair use" rights for the software under the law. These terms do not limit them.
+
+No Other Rights
+
+These terms do not allow you to sublicense or transfer any of your licenses to anyone else, or prevent the licensor from granting licenses to anyone else.  These terms do not imply any other licenses.
+
+Patent Defense
+
+If you make any written claim that the software infringes or contributes to infringement of any patent, your patent license for the software granted under these terms ends immediately. If your company makes such a claim, your patent license ends immediately for work on behalf of your company.
+
+Violations
+
+The first time you are notified in writing that you have violated any of these terms, or done anything with the software not covered by your licenses, your licenses can nonetheless continue if you come into full compliance with these terms, and take practical steps to correct past violations, within 32 days of receiving notice.  Otherwise, all your licenses end immediately.
+
+No Liability
+
+As far as the law allows, the software comes as is, without any warranty or condition, and the licensor will not be liable to you for any damages arising out of these terms or the use or nature of the software, under any kind of legal claim.
+
+Definitions
+
+The licensor is the individual or entity offering these terms, and the software is the software the licensor makes available under these terms.
+
+A product can be a good or service, or a combination of them.
+
+You refers to the individual or entity agreeing to these terms.
+
+Your company is any legal entity, sole proprietorship, or other kind of organization that you work for, plus all its affiliates.
+
+Affiliates means the other organizations than an organization has control over, is under the control of, or is under common control with.
+
+Control means ownership of substantially all the assets of an entity, or the power to direct its management and policies by vote, contract, or otherwise.  Control can be direct or indirect.
+
+Your licenses are all the licenses granted to you for the software under these terms.
+
+Use means anything you do with the software requiring one of your licenses.

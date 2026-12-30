@@ -1,0 +1,74 @@
+name: windows
+# 실제 Windows에서 시험합니다. windows-test 가지에 올릴 때만 돕니다.
+on:
+  push:
+    branches: [windows-test]
+permissions:
+  contents: read
+concurrency: { group: "windows${{ contains(github.event.head_commit.message, '[설치 파일]') && '-setup' || '' }}", cancel-in-progress: true }
+jobs:
+  test:
+    runs-on: windows-latest
+    timeout-minutes: 45
+    env: { OUT: '${{ github.workspace }}\out', CARGO_TERM_COLOR: never, PYTHONUTF8: 1 }
+    defaults: { run: { shell: bash } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache/restore@v4
+        id: cache
+        with:
+          path: |
+            ~/.cargo/registry
+            target
+          key: win2-${{ hashFiles('Cargo.lock') }}-${{ github.run_id }}
+          restore-keys: |
+            win2-${{ hashFiles('Cargo.lock') }}-
+            win2-
+      - run: mkdir -p out /d/t && node app/lang-check.js && node app/licenses.js --check
+      # 올릴 때 적은 말에 [앱만]이 있으면 핵심 시험을 건너뛰고, [앱만]이나 [가볍게]가 있으면 빌드를 가볍게 합니다. [핵심만]은 핵심 시험만 합니다. 고치는 동안 시간을 아낍니다.
+      # [설치 파일]은 나누어 줄 설정 그대로 설치 파일을 만들고, 바로 그 파일을 설치해서 시험한 다음 기록에 글자로 남깁니다(업데이트 시험은 시험용 키가 필요해서 빼고 합니다).
+      - name: core
+        if: ${{ !contains(github.event.head_commit.message, '[앱만]') && !contains(github.event.head_commit.message, '[설치 파일]') }}
+        # 임시 폴더가 AppData 안이면 프로그램 폴더로 보고 건너뛰므로 다른 곳에 둡니다.
+        env: { TMP: 'D:\t', TEMP: 'D:\t' }
+        run: SYS=1 NET=1 cargo test -p myfiles-core --no-fail-fast -- --nocapture --test-threads=2 2>&1 | tee out/core.log | grep -E "^test |test result|panicked|^error|assert|left:|right:" ; exit ${PIPESTATUS[0]}
+      - name: build
+        if: ${{ !cancelled() && !contains(github.event.head_commit.message, '[핵심만]') && !contains(github.event.head_commit.message, '[설치 파일]') }}
+        working-directory: app
+        env: { CARGO_PROFILE_RELEASE_LTO: "${{ (contains(github.event.head_commit.message, '[앱만]') || contains(github.event.head_commit.message, '[가볍게]')) && 'off' || 'true' }}", CARGO_PROFILE_RELEASE_CODEGEN_UNITS: "${{ (contains(github.event.head_commit.message, '[앱만]') || contains(github.event.head_commit.message, '[가볍게]')) && '16' || '1' }}" }
+        # 업데이트를 시험하려고 번호만 하나 높은 설치 파일도 만듭니다. 키는 이 시험에서만 쓰고 버리며, 주소도 이 컴퓨터 안입니다. 여기서 만든 설치 파일은 배포하지 않습니다.
+        run: |
+          set -o pipefail; K="$RUNNER_TEMP/k"; T() { npx --yes @tauri-apps/cli@2 "$@"; }; T signer generate --ci -f -w "$K" -p "" >/dev/null
+          node -e 'const [o,k,v]=process.argv.slice(1),fs=require("fs"),u={pubkey:fs.readFileSync(k+".pub","utf8").trim(),endpoints:["http://127.0.0.1:8765/latest.json"],dangerousInsecureTransportProtocol:true};fs.writeFileSync(o+"/0.json",JSON.stringify({plugins:{updater:u}}));fs.writeFileSync(o+"/1.json",JSON.stringify({version:v,bundle:{createUpdaterArtifacts:true},plugins:{updater:u}}))' "$RUNNER_TEMP" "$K" "$(sed -n 's/^version = "\(.*\)"/\1/p' ../Cargo.toml | head -1 | awk -F. '{print $1"."$2"."$3+1}')"
+          T build --config "$RUNNER_TEMP/0.json" 2>&1 | tee ../out/build.log | tail -8
+          TAURI_SIGNING_PRIVATE_KEY="$(cat "$K")" TAURI_SIGNING_PRIVATE_KEY_PASSWORD="" T build --config "$RUNNER_TEMP/1.json" 2>&1 | tee -a ../out/build.log | tail -8
+      - name: setup
+        if: ${{ contains(github.event.head_commit.message, '[설치 파일]') }}
+        working-directory: app
+        run: set -o pipefail; npx --yes @tauri-apps/cli@2 build 2>&1 | tee ../out/build.log | tail -8
+      - name: app
+        if: ${{ !cancelled() && !contains(github.event.head_commit.message, '[핵심만]') }}
+        env: { REAL: "${{ contains(github.event.head_commit.message, '[설치 파일]') && '1' || '' }}" }
+        run: npm i --no-save --prefix out/n playwright-core@1.56.1 >/dev/null && NODE_PATH="$PWD/out/n/node_modules" node app/test/win/run.js
+      - name: give
+        if: ${{ contains(github.event.head_commit.message, '[설치 파일]') }}
+        run: F=$(ls target/release/bundle/nsis/*_"$(node -p 'require("./app/release.js").version()')"_x64-setup.exe) && echo "설치파일 $(sha256sum < "$F")" && base64 -w 4000 "$F" | sed 's/^/파일|/'
+      - name: convert
+        if: ${{ !cancelled() && !contains(github.event.head_commit.message, '[핵심만]') && !contains(github.event.head_commit.message, '[설치 파일]') }}
+        run: |
+          FF="$LOCALAPPDATA\\io.github.sik0121.myfiles\\ffmpeg\\ffmpeg.exe"; [ -f "$FF" ] || FF="$OUT\\ffmpeg\\ffmpeg.exe"; bash app/test/win/media.sh "$FF" out/av || exit 1
+          FF="$FF" AV="$OUT\\av" cargo test -p myfiles-core --test convert sound -- --nocapture 2>&1 | tail -30; exit ${PIPESTATUS[0]}
+      - name: clean
+        if: always()
+        run: rm -rf out/n out/av out/ffmpeg out/*.b64; true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: out, path: out, retention-days: 7 }
+      # 중간에 취소된 실행은 저장하지 않습니다(덜 풀린 캐시가 저장되면 다음 빌드가 실패합니다).
+      - uses: actions/cache/save@v4
+        if: ${{ !cancelled() && steps.cache.outcome == 'success' }}
+        with:
+          path: |
+            ~/.cargo/registry
+            target
+          key: win2-${{ hashFiles('Cargo.lock') }}-${{ github.run_id }}
