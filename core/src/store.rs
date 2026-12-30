@@ -13,7 +13,7 @@ pub fn home() -> Option<PathBuf> { Some(std::env::current_exe().ok()?.parent()?.
 pub fn apart() -> Vec<(PathBuf, PathBuf)> {
     let (Some(local), Some(roam), Some(f)) = (std::env::var_os("LOCALAPPDATA").map(PathBuf::from), std::env::var_os("APPDATA").map(PathBuf::from), win::family()) else { return vec![] };
     let at = local.join("Packages").join(f).join("LocalCache"); let (l, r) = (at.join("Local"), at.join("Roaming")); let menu = "Microsoft\\Windows\\Start Menu\\Programs";
-    vec![(local.join("Microsoft"), l.join("Microsoft")), (local, l), (roam.join("Microsoft"), r.join("Microsoft")), (roam.join(menu), r.join(menu)), (roam, r)]
+    vec![(local.join("Microsoft"), l.join("Microsoft")), (local, l), (roam.join("Microsoft"), r.join("Microsoft")), (roam.join("Microsoft\\Windows"), r.join("Microsoft\\Windows")), (roam.join(menu), r.join(menu)), (roam, r)]
 }
 #[cfg(not(all(windows, feature = "store")))]
 pub fn apart() -> Vec<(PathBuf, PathBuf)> { vec![] }

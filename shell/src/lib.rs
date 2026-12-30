@@ -2,7 +2,7 @@
 //! 제목과 항목은 프로그램이 설정 폴더에 적어 둔 menu.txt를 따릅니다. 파일이 없거나 항목이 없으면 메뉴를 숨깁니다. 고른 파일은 읽거나 바꾸지 않습니다.
 #![cfg(windows)]
 use std::{cell::Cell, ffi::c_void, os::windows::ffi::OsStringExt, path::PathBuf, sync::atomic::{AtomicUsize, Ordering::SeqCst}};
-use windows::{core::{implement, w, Interface, Ref, Result, BOOL, GUID, HRESULT, HSTRING, PCWSTR, PWSTR}, Win32::{
+use windows::{core::{implement, Interface, Ref, Result, BOOL, GUID, HRESULT, HSTRING, PCWSTR, PWSTR}, Win32::{
     Foundation::{CLASS_E_CLASSNOTAVAILABLE, CLASS_E_NOAGGREGATION, ERROR_SUCCESS, E_FAIL, E_NOTIMPL, E_POINTER, HMODULE, S_FALSE, S_OK},
     Storage::Packaging::Appx::GetCurrentPackageFamilyName,
     System::{Com::{CoCreateInstance, CoTaskMemFree, IBindCtx, IClassFactory, IClassFactory_Impl, CLSCTX_ALL}, LibraryLoader::{GetModuleFileNameW, GetModuleHandleExW, GET_MODULE_HANDLE_EX_FLAG_FROM_ADDRESS, GET_MODULE_HANDLE_EX_FLAG_UNCHANGED_REFCOUNT}},
