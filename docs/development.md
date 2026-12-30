@@ -109,7 +109,13 @@ Microsoft Store 버전은 `store` 기능을 켜고 빌드하는 MSIX 패키지�
 | AppData | Local, Roaming, 각 폴더의 Microsoft, 시작 메뉴의 바로 아래에는 새 항목을 만들지 않습니다. MSIX에서는 이러한 항목이 패키지 전용 위치에 저장되고 프로그램을 제거할 때 삭제되기 때문입니다. | `core/src/store.rs`, `ops.rs` |
 | WebView2 | 설치되어 있지 않으면 Microsoft 다운로드 페이지를 안내합니다. | `app/src/web.rs` |
 
-`.github/workflows/store.yml`은 `store` 브랜치에 푸시하면 패키지를 빌드하고, 테스트용 인증서로 서명한 패키지를 설치하여 `store/test/run.js`를 실행합니다. 제출 파일은 실행 결과의 `Filebrook_<버전>_x64.msix`이며, 제출한 후 Microsoft가 서명합니다. 커밋 메시지에 `[가볍게]`가 있으면 최적화하지 않은 테스트용 빌드이므로 제출하지 마세요.
+`.github/workflows/store.yml`은 `store` 브랜치에 푸시하면 패키지를 빌드하고, 테스트용 인증서로 서명한 패키지를 설치하여 `store/test/run.js`를 실행합니다. 제출 파일은 실행 결과의 `Filebrook-Store`에 들어 있는 `Filebrook_<버전>_x64.msix`이며, 제출한 후 Microsoft가 서명합니다. 커밋 메시지에 다음 표시를 넣으면 일부만 실행합니다.
+
+| 표시 | 설명 |
+|---|---|
+| `[가볍게]` | 최적화하지 않은 테스트용 패키지를 빌드합니다. 제출하지 마세요. |
+| `[시험만]` | 마지막으로 빌드한 패키지로 테스트만 실행합니다. |
+| `[사진]` | 마지막으로 빌드한 패키지로 Store에 등록할 스크린샷을 6개 언어로 캡처합니다(`store/shots`). |
 
 패키지 버전은 `Cargo.toml`의 `version` 뒤에 `.0`을 붙인 번호입니다. Store에 다시 제출하려면 이전보다 높은 버전이 필요합니다.
 
