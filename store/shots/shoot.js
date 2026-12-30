@@ -1,4 +1,4 @@
-// Store에 등록할 스크린샷을 캡처합니다. GitHub의 Windows에 시험용 패키지를 설치하고 예시 파일로 조작합니다. 예시 사진은 모두 CC0입니다.
+// Store에 등록할 스크린샷을 캡처합니다(커밋 메시지에 [사진]). GitHub의 Windows에 시험용 패키지를 설치하고 예시 파일로 조작합니다. 예시 사진은 모두 CC0입니다.
 const { chromium } = require('playwright-core'), { spawn, spawnSync } = require('child_process'), fs = require('fs'), path = require('path');
 if (!process.env.GITHUB_ACTIONS) { console.log('GitHub의 시험용 컴퓨터에서만 실행합니다.'); process.exit(1) }
 const LANG = process.env.GLANG || 'ko', N = require('./names.js')[LANG], ONLY = (process.env.ONLY || '').split(',').filter(Boolean), M = path.join(__dirname, 'media'), J = path.join;
