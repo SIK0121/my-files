@@ -2,7 +2,7 @@
 /* 정보, 라이선스, 외부 전송 기록, 업데이트 확인 */
 function dlgAbout() {
   const b = (a, i, k) => `<button class="btn" data-a="${a}">${T(k, 0, i)}</button>`;
-  dlg(t('c.about'), `<div class="row" style="gap:16px;padding:10px 0 16px">${logo(56)}<div><b style="font-size:18px;font-weight:680">My Files</b><div class="mute">${T('about.v', { v: S.version })}</div></div></div>${newsRow()}<p>${T('about.p')}</p><div class="acts">${b('issue', 'info', 'about.issue')}${b('repo', 'globe', 'about.repo')}${b('pcinfo', 'copy', 'about.sys')}</div>
+  dlg(t('c.about'), `<div class="row" style="gap:16px;padding:10px 0 16px">${logo(56)}<div><b style="font-size:18px;font-weight:680">Filebrook</b><div class="mute">${T('about.v', { v: S.version })}</div></div></div>${newsRow()}<p>${T('about.p')}</p><div class="acts">${b('issue', 'info', 'about.issue')}${b('repo', 'globe', 'about.repo')}${b('pcinfo', 'copy', 'about.sys')}</div>
     <section><h2>${T('about.priv')}</h2><p>${T('about.privp')}</p><div class="acts"><button class="btn" data-a="netlog">${T('net.t', 0, 'net')}</button></div></section>
     <section><div class="row"><span class="grow">© 2026 SIK0121 by Jeff</span><button class="btn sm" data-a="lic" aria-expanded="false" aria-controls="licb">${T('about.lic')}</button></div><div id="licb" hidden></div></section>`);
 }
@@ -36,7 +36,7 @@ Object.assign(A, {
   netclear: () => ask(t('net.t'), `<p>${T('net.clearp')}</p>`, T('log.clear'), async () => { try { await invoke('net_clear') } catch { toast(t('w.other')) } dlgNet() }, 'danger'),
   pcinfo: async () => {
     try {
-      const i = await invoke('pc_info'); await navigator.clipboard.writeText([`My Files ${S.version}`, i.windows, `WebView2 ${i.web}`, t('about.scr', { v: i.screens.map(([w, h, s]) => `${w}×${h} ${s}%`).join(', ') }), t('about.lang', { v: document.documentElement.lang })].join('\r\n')); toast(t('about.copied'));
+      const i = await invoke('pc_info'); await navigator.clipboard.writeText([`Filebrook ${S.version}`, i.windows, `WebView2 ${i.web}`, t('about.scr', { v: i.screens.map(([w, h, s]) => `${w}×${h} ${s}%`).join(', ') }), t('about.lang', { v: document.documentElement.lang })].join('\r\n')); toast(t('about.copied'));
     } catch { toast(t('about.nocopy')) }
   },
 });

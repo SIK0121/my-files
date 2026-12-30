@@ -1,5 +1,5 @@
 //! 인터넷 연결: 무엇이 실려 가는지, 빠짐없이 적히는지
-use myfiles_core::{net, news};
+use filebrook_core::{net, news};
 use std::{fs, io::{BufRead, BufReader, Read, Write}, net::TcpListener, path::Path, sync::mpsc, thread};
 
 /// 받은 요청을 글자 그대로 돌려주는 작은 서버. answer는 주소마다 줄 대답

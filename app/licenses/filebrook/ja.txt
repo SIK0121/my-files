@@ -3,9 +3,9 @@
 この翻訳は参考用であり、法的効力は下記の英語の原文にのみあります。
 
 Required Notice (必須の表示): Copyright (c) 2026 SIK0121 by Jeff (https://github.com/SIK0121/my-files)
-Licensor Line of Business (許諾者の事業分野): My Files、Windows 用ファイル管理プログラム (https://github.com/SIK0121/my-files)
+Licensor Line of Business (許諾者の事業分野): Filebrook、Windows 用ファイル管理プログラム (https://github.com/SIK0121/my-files)
 
-このライセンスは My Files 自体に適用されます。My Files に含まれる第三者のコンポーネントには、それぞれのライセンスが適用されます。
+このライセンスは Filebrook 自体に適用されます。Filebrook に含まれる第三者のコンポーネントには、それぞれのライセンスが適用されます。
 
 同意
 本条件に基づくライセンスを受けるには、本条件が厳格な義務であり、かつすべてのライセンスの条件であることに同意する必要があります。
@@ -72,9 +72,9 @@ Licensor Line of Business: YoyodyneCMS Content Management System (http://example
 
 Required Notice: Copyright (c) 2026 SIK0121 by Jeff (https://github.com/SIK0121/my-files)
 
-Licensor Line of Business: My Files, a file manager for Windows (https://github.com/SIK0121/my-files)
+Licensor Line of Business: Filebrook, a file manager for Windows (https://github.com/SIK0121/my-files)
 
-This license applies to My Files itself. Third-party components included in My Files are covered by their own licenses, listed in app/ui/licenses.json and in the About window.
+This license applies to Filebrook itself. Third-party components included in Filebrook are covered by their own licenses, listed in app/ui/licenses.json and in the About window.
 
 PolyForm Shield License 1.0.0
 

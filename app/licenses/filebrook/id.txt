@@ -3,9 +3,9 @@
 Terjemahan ini hanya untuk referensi. Hanya teks asli bahasa Inggris di bawah ini yang memiliki kekuatan hukum.
 
 Required Notice (pemberitahuan wajib): Copyright (c) 2026 SIK0121 by Jeff (https://github.com/SIK0121/my-files)
-Licensor Line of Business (lini bisnis pemberi lisensi): My Files, pengelola file untuk Windows (https://github.com/SIK0121/my-files)
+Licensor Line of Business (lini bisnis pemberi lisensi): Filebrook, pengelola file untuk Windows (https://github.com/SIK0121/my-files)
 
-Lisensi ini berlaku untuk My Files. Komponen pihak ketiga yang disertakan dalam My Files tunduk pada lisensinya masing-masing.
+Lisensi ini berlaku untuk Filebrook. Komponen pihak ketiga yang disertakan dalam Filebrook tunduk pada lisensinya masing-masing.
 
 Persetujuan
 Untuk memperoleh lisensi apa pun berdasarkan ketentuan ini, Anda harus menyetujuinya sebagai kewajiban yang ketat sekaligus syarat bagi semua lisensi Anda.
@@ -72,9 +72,9 @@ Teks asli bahasa Inggris
 
 Required Notice: Copyright (c) 2026 SIK0121 by Jeff (https://github.com/SIK0121/my-files)
 
-Licensor Line of Business: My Files, a file manager for Windows (https://github.com/SIK0121/my-files)
+Licensor Line of Business: Filebrook, a file manager for Windows (https://github.com/SIK0121/my-files)
 
-This license applies to My Files itself. Third-party components included in My Files are covered by their own licenses, listed in app/ui/licenses.json and in the About window.
+This license applies to Filebrook itself. Third-party components included in Filebrook are covered by their own licenses, listed in app/ui/licenses.json and in the About window.
 
 PolyForm Shield License 1.0.0
 

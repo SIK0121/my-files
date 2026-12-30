@@ -1,6 +1,6 @@
-# My Files 개발자 문서
+# Filebrook 개발자 문서
 
-이 문서는 My Files를 빌드, 테스트, 릴리스하는 개발자를 위한 문서입니다. 프로그램을 설치하여 사용하는 경우에는 [README](../README.md)를 참조하세요.
+이 문서는 Filebrook을 빌드, 테스트, 릴리스하는 개발자를 위한 문서입니다. 프로그램을 설치하여 사용하는 경우에는 [README](../README.md)를 참조하세요.
 
 [English summary](#english-summary)
 
@@ -21,7 +21,7 @@ npx @tauri-apps/cli@2 build
 ## 테스트
 
 ```
-cargo test -p myfiles-core      # 핵심 기능
+cargo test -p filebrook-core      # 핵심 기능
 node app/lang-check.js          # 언어 파일
 node app/licenses.js --check    # 라이선스 목록
 node app/test/ui.test.js        # 화면
@@ -59,9 +59,21 @@ Windows 통합 테스트(`app/test/win/run.js`)는 `windows-test` 브랜치에 �
 | `app/src/drive.rs`, `about.rs` | 개요, 정보 창과 외부 전송 기록 |
 | `app/ui`, `app/ui/lang` | 화면, 언어 파일. `lang` 폴더에 파일을 추가하면 언어가 추가됩니다. |
 | `app/licenses.js` | 오픈 소스 라이선스 목록(`app/ui/licenses.json`) 생성. 구성 요소나 버전을 변경한 후 다시 실행합니다. |
-| `app/installer.nsh` | 제거 시 우클릭 메뉴, 자동 실행, 오류 보고 제외 등록 삭제 |
+| `app/installer.nsh` | 사용권 계약의 언어별 표시, My Files 1.0.0 설치의 교체, 제거 시 우클릭 메뉴, 자동 실행, 오류 보고 제외 등록 삭제 |
 
 `net.rs` 이외의 코드에서 네트워크에 연결하면 `core/tests/net.rs` 테스트가 실패합니다.
+
+### 이전 이름을 유지하는 항목
+
+1.0.0까지의 프로그램 이름은 My Files입니다. 다음 항목은 화면에 표시되지 않으며, 변경하면 기존 사용자의 데이터나 업데이트에 문제가 발생하므로 이전 이름을 유지합니다.
+
+| 항목 | 변경할 경우의 문제 |
+|---|---|
+| `identifier`(`io.github.sik0121.myfiles`) | 설정 폴더의 위치가 바뀌어 설정, 태그, 즐겨찾기를 읽을 수 없습니다. |
+| 백업 파일의 `app` 값(`My Files`) | 이전 버전에서 만든 백업을 가져올 수 없습니다. |
+| 레지스트리의 우클릭 메뉴(`MyFiles`)와 자동 실행(`My Files`) 이름 | 등록이 중복되거나 자동 실행의 사용 여부가 초기화됩니다. |
+| `.myfiles-old` 폴더와 `.myfiles-` 임시 파일 | 이전 버전에서 만든 폴더와 파일을 인식할 수 없습니다. |
+| 업데이트 주소의 저장소 이름(`my-files`) | My Files 1.0.0은 이 저장소 이름의 릴리스만 새 버전으로 인식합니다. |
 
 ## 릴리스
 
@@ -73,7 +85,7 @@ Windows 통합 테스트(`app/test/win/run.js`)는 `windows-test` 브랜치에 �
 
 ### 업데이트 서명 키
 
-서명 키는 My Files를 릴리스하는 배포자에게만 필요합니다. 프로그램을 사용하는 경우에는 필요하지 않습니다.
+서명 키는 Filebrook을 릴리스하는 배포자에게만 필요합니다. 프로그램을 사용하는 경우에는 필요하지 않습니다.
 
 | 항목 | 저장 위치 |
 |---|---|
@@ -85,10 +97,10 @@ Windows 통합 테스트(`app/test/win/run.js`)는 `windows-test` 브랜치에 �
 
 ## English summary
 
-This document is for developers who build, test, or release My Files. To install and use the program, see the [README](../README.md#english).
+This document is for developers who build, test, or release Filebrook. To install and use the program, see the [README](../README.md#english).
 
 - Requirements: Rust, Node.js, and the Tauri 2 CLI. The user interface tests also require Playwright.
 - Build: Run `npx @tauri-apps/cli@2 build` in the `app` folder.
 - Test: Run the commands listed under [테스트](#테스트). Do not run `app/test/win/run.js` on a PC that you use, because it installs the program and empties the Recycle Bin.
 - Structure: `core` handles files and data, and `app` contains the window and the user interface. All network connections go through `core/src/net.rs`.
-- Update signing key: Used only by the publisher of My Files to sign releases. It is not needed to use or build the program.
+- Update signing key: Used only by the publisher of Filebrook to sign releases. It is not needed to use or build the program.

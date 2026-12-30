@@ -1,5 +1,5 @@
 [package]
-name = "my-files"
+name = "filebrook"
 version.workspace = true
 edition.workspace = true
 license-file.workspace = true
@@ -8,7 +8,7 @@ license-file.workspace = true
 tauri-build = { version = "2", features = [] }
 
 [dependencies]
-myfiles-core = { path = "../core" }
+filebrook-core = { path = "../core" }
 tauri = { version = "2", features = ["tray-icon"] }
 tauri-plugin-single-instance = "2"
 tauri-plugin-window-state = "2"

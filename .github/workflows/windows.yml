@@ -31,7 +31,7 @@ jobs:
         if: ${{ !contains(github.event.head_commit.message, '[앱만]') && !contains(github.event.head_commit.message, '[설치 파일]') }}
         # 임시 폴더가 AppData 안이면 프로그램 폴더로 보고 건너뛰므로 다른 곳에 둡니다.
         env: { TMP: 'D:\t', TEMP: 'D:\t' }
-        run: SYS=1 NET=1 cargo test -p myfiles-core --no-fail-fast -- --nocapture --test-threads=2 2>&1 | tee out/core.log | grep -E "^test |test result|panicked|^error|assert|left:|right:" ; exit ${PIPESTATUS[0]}
+        run: SYS=1 NET=1 cargo test -p filebrook-core --no-fail-fast -- --nocapture --test-threads=2 2>&1 | tee out/core.log | grep -E "^test |test result|panicked|^error|assert|left:|right:" ; exit ${PIPESTATUS[0]}
       - name: build
         if: ${{ !cancelled() && !contains(github.event.head_commit.message, '[핵심만]') && !contains(github.event.head_commit.message, '[설치 파일]') }}
         working-directory: app
@@ -57,7 +57,7 @@ jobs:
         if: ${{ !cancelled() && !contains(github.event.head_commit.message, '[핵심만]') && !contains(github.event.head_commit.message, '[설치 파일]') }}
         run: |
           FF="$LOCALAPPDATA\\io.github.sik0121.myfiles\\ffmpeg\\ffmpeg.exe"; [ -f "$FF" ] || FF="$OUT\\ffmpeg\\ffmpeg.exe"; bash app/test/win/media.sh "$FF" out/av || exit 1
-          FF="$FF" AV="$OUT\\av" cargo test -p myfiles-core --test convert sound -- --nocapture 2>&1 | tail -30; exit ${PIPESTATUS[0]}
+          FF="$FF" AV="$OUT\\av" cargo test -p filebrook-core --test convert sound -- --nocapture 2>&1 | tail -30; exit ${PIPESTATUS[0]}
       - name: clean
         if: always()
         run: rm -rf out/n out/av out/ffmpeg out/*.b64; true

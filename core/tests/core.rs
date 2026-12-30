@@ -1,4 +1,4 @@
-use myfiles_core::{entry, index::{self, Index, Progress}, info, marks::{Group, Marks}, settings, sys, view::{Item, Shots, View}};
+use filebrook_core::{entry, index::{self, Index, Progress}, info, marks::{Group, Marks}, settings, sys, view::{Item, Shots, View}};
 use std::{fs, path::Path, sync::{atomic::Ordering, Arc}};
 
 fn names(v: &mut View) -> Vec<String> { let n = v.len(); v.rows(0, n, false, &mut Shots::default()).into_iter().map(|r| r.month.unwrap_or(r.name)).collect() }
@@ -119,15 +119,15 @@ fn index_follows_changes() {
 #[test]
 fn files_under_a_folder() {
     let d = tempfile::tempdir().unwrap(); let r = d.path().join("뿌리"); for (p, n) in [("사진/a", 5), ("사진/안/b", 9), ("사진2/c", 7), ("d", 1)] { let f = r.join(p); fs::create_dir_all(f.parent().unwrap()).unwrap(); fs::write(f, vec![0u8; n]).unwrap() }
-    let x = index::scan(vec![r.clone()], &index::Progress::default()).unwrap(); let names = |l: Vec<myfiles_core::view::Item>| { let mut v: Vec<String> = l.into_iter().map(|i| i.e.name).collect(); v.sort(); v };
+    let x = index::scan(vec![r.clone()], &index::Progress::default()).unwrap(); let names = |l: Vec<filebrook_core::view::Item>| { let mut v: Vec<String> = l.into_iter().map(|i| i.e.name).collect(); v.sort(); v };
     assert_eq!(names(x.under(Some(&r.join("사진")), true, None)), ["a", "b"]); assert_eq!(names(x.under(Some(&r), true, None)).len(), 4); assert_eq!(names(x.under(None, true, Some(2))), ["b", "c"]); assert_eq!(x.tops(), [r.clone()]);
-    let mut o = vec![]; myfiles_core::entry::walk(&r, true, true, &|| true, &mut o); assert_eq!(o.len(), 4); o.clear(); myfiles_core::entry::walk(&r, false, true, &|| true, &mut o); assert_eq!(o.len(), 1);
+    let mut o = vec![]; filebrook_core::entry::walk(&r, true, true, &|| true, &mut o); assert_eq!(o.len(), 4); o.clear(); filebrook_core::entry::walk(&r, false, true, &|| true, &mut o); assert_eq!(o.len(), 1);
 }
 
 /// 중복 찾기: 빠짐없이, 잘못 고르지 않고
 #[test]
 fn finds_every_duplicate() {
-    use myfiles_core::dupes::{self, Cache, Find};
+    use filebrook_core::dupes::{self, Cache, Find};
     let d = tempfile::tempdir().unwrap(); let r = d.path().join("시험"); let w = |p: &str, b: &[u8]| { let f = r.join(p); fs::create_dir_all(f.parent().unwrap()).unwrap(); fs::write(&f, b).unwrap(); f };
     let big: Vec<u8> = (0..200_000u32).flat_map(|i| i.to_le_bytes()).collect(); let mut mid = big.clone(); mid[400_000] ^= 1;
     w("문서/원본.bin", &big); w("Downloads/원본.bin", &big); w("문서/원본 - 복사본.bin", &big); w("문서/가운데만 다름.bin", &mid);
@@ -146,7 +146,7 @@ fn finds_every_duplicate() {
 /// 정리 도우미: 숨긴 파일이 있는 폴더, 멀쩡한 바로 가기, 바로 쓰는 프로그램은 고르지 않습니다.
 #[test]
 fn clean_up_candidates() {
-    use myfiles_core::{clean, sys}; let _com = sys::Com::new();
+    use filebrook_core::{clean, sys}; let _com = sys::Com::new();
     let d = tempfile::tempdir().unwrap(); let r = d.path().join("tidy"); for p in ["빈 폴더", "겉/속", "숨김만", "steamapps/빈"] { fs::create_dir_all(r.join(p)).unwrap() } fs::write(r.join("숨김만/.a"), "x").unwrap(); for n in ["Setup_1.exe", "tool.exe", "a.msi", "unins000.exe"] { fs::write(r.join(n), "x").unwrap() }
     sys::shortcut(&r.join("tool.exe"), &r.join("멀쩡.lnk")).unwrap(); sys::shortcut(&r.join("gone.exe"), &r.join("깨짐.lnk")).unwrap(); let ix = index::scan(vec![r.clone()], &index::Progress::default()).unwrap();
     let n = |l: &[clean::Found]| { let mut v: Vec<String> = l.iter().map(|f| f.path.file_name().unwrap().to_string_lossy().into_owned()).collect(); v.sort(); v }; assert_eq!(n(&clean::empties(ix.hollow())), ["빈 폴더", "속"]); let (a, b) = clean::files(clean::pool(&ix), 0); assert_eq!((n(&a), n(&b)), (vec!["깨짐.lnk".into()], vec!["Setup_1.exe".into(), "a.msi".into()])); assert!(a[0].to.as_ref().unwrap().ends_with("gone.exe"));
@@ -155,7 +155,7 @@ fn clean_up_candidates() {
 /// 문서 속 단어: 한국어 PDF는 크롬으로 만든 시험 파일을 씁니다.
 #[test]
 fn words_in_documents() {
-    use myfiles_core::{dupes::Find, text::{self, Memo}};
+    use filebrook_core::{dupes::Find, text::{self, Memo}};
     let d = tempfile::tempdir().unwrap(); let r = d.path().join("문서"); fs::create_dir_all(r.join("하위")).unwrap(); fs::write(r.join("a.txt"), "첫 줄\n제주도  렌터카 예약").unwrap(); fs::write(r.join("하위/b.md"), "렌터카").unwrap(); fs::write(r.join("c.jpg"), "렌터카 예약").unwrap(); fs::copy(concat!(env!("CARGO_MANIFEST_DIR"), "/tests/korean.pdf"), r.join("d.pdf")).unwrap(); fs::write(r.join("망가짐.pdf"), b"%PDF-1.4 oops").unwrap();
     let ix = index::scan(vec![r], &index::Progress::default()).unwrap(); let m = Memo::default(); let go = |q: &str| { let l = std::sync::Mutex::new(vec![]); text::find(text::pool(&ix, false), q, &m, &Find::default(), &|i| l.lock().unwrap().push(i.e.name)); let mut l = l.into_inner().unwrap(); l.sort(); l };
     assert_eq!(go("제주도 렌터카"), ["a.txt"]); assert_eq!(go("렌터카"), ["a.txt", "b.md", "d.pdf"]); assert_eq!(go("LANDING page"), ["d.pdf"]); assert!(go("없는 말").is_empty() && go("  ").is_empty());
@@ -163,7 +163,7 @@ fn words_in_documents() {
 /// 크기와 앞뒤가 같은 파일을 잔뜩 섞어, 모든 파일을 통째로 견준 결과와 같은지 봅니다.
 #[test]
 fn duplicates_match_brute_force() {
-    use myfiles_core::dupes::{self, Cache, Find}; use std::collections::{BTreeMap, BTreeSet};
+    use filebrook_core::dupes::{self, Cache, Find}; use std::collections::{BTreeMap, BTreeSet};
     let d = tempfile::tempdir().unwrap(); let r = d.path().join("all"); let mut s = 7u64; let mut rnd = |n: u64| { s ^= s << 13; s ^= s >> 7; s ^= s << 17; s % n }; let sizes = [1usize, 100, 16383, 32767, 32768, 32769, 50_000, 120_000]; let mut want: BTreeMap<Vec<u8>, BTreeSet<std::path::PathBuf>> = BTreeMap::new();
     for i in 0..1500 { let mut b = vec![b'a'; sizes[rnd(8) as usize]]; for _ in 0..rnd(3) { let n = b.len(); let at = [rnd(n as u64) as usize, 0, n - 1, n / 2][rnd(4) as usize]; b[at] = b'b' + rnd(2) as u8 } let p = r.join(format!("{}/{i}.dat", rnd(20))); fs::create_dir_all(p.parent().unwrap()).unwrap(); fs::write(&p, &b).unwrap(); want.entry(b).or_default().insert(p); }
     let ix = index::scan(vec![r], &index::Progress::default()).unwrap(); let got: BTreeSet<BTreeSet<_>> = dupes::same(dupes::pool(&ix, false), &mut Cache::default(), &Find::default()).unwrap().into_iter().map(|g| g.files.into_iter().map(|f| f.path).collect()).collect(); let want: BTreeSet<BTreeSet<_>> = want.into_values().filter(|v| v.len() > 1).collect(); assert!(want.len() > 20); assert_eq!(got, want);
@@ -180,7 +180,7 @@ fn where_it_was_taken() {
         for (i, v) in lat.iter().chain(&lon).enumerate() { t.extend(v.to_le_bytes()); t.extend(if i % 3 == 2 { 100u32 } else { 1 }.to_le_bytes()) }
         let mut o = b"\xff\xd8\xff\xe1".to_vec(); o.extend(((t.len() + 8) as u16).to_be_bytes()); o.extend(b"Exif\0\0"); o.extend(t); o.extend(b"\xff\xd9"); o
     };
-    let f = d.path().join("서울.jpg"); let b = photo(b"N", b"E", [37, 33, 5940], [126, 58, 4080]); fs::write(&f, &b).unwrap(); near(info::taken(&f).1, (37.5665, 126.978)); let p = myfiles_core::place::find(37.5665, 126.978, "ko"); assert!(p.area.contains("서울") && p.town == "중구", "{} {}", p.area, p.town);
+    let f = d.path().join("서울.jpg"); let b = photo(b"N", b"E", [37, 33, 5940], [126, 58, 4080]); fs::write(&f, &b).unwrap(); near(info::taken(&f).1, (37.5665, 126.978)); let p = filebrook_core::place::find(37.5665, 126.978, "ko"); assert!(p.area.contains("서울") && p.town == "중구", "{} {}", p.area, p.town);
     for n in 0..b.len() { fs::write(&f, &b[..n]).unwrap(); info::taken(&f); } fs::write(&f, photo(b"S", b"W", [33, 51, 2448], [151, 12, 5508])).unwrap(); near(info::taken(&f).1, (-33.8568, -151.2153)); fs::write(&f, photo(b"N", b"E", [0; 3], [0; 3])).unwrap(); assert!(info::taken(&f).1.is_none()); fs::write(&f, jpg("2026:10:09 17:56:00")).unwrap(); assert_eq!(info::taken(&f), ("2026-10-09 17:56".into(), None));
     let part = |k: &[u8], b: Vec<u8>| { let mut o = (b.len() as u32 + 8).to_be_bytes().to_vec(); o.extend(k); o.extend(b); o }; let mvhd = || part(b"mvhd", [vec![0; 4], ((2_082_844_800u64 + 1_791_000_000) as u32).to_be_bytes().to_vec(), vec![0; 12]].concat());
     let old = part(b"moov", [mvhd(), part(b"udta", part(b"\xa9xyz", b"\0\x12\x15\xc7+37.5665+126.9780/".to_vec()))].concat());
@@ -227,7 +227,7 @@ fn files_by_condition() {
 /// 중복 파일을 고른 폴더 안에서만 찾습니다.
 #[test]
 fn duplicates_in_chosen_folders() {
-    use myfiles_core::dupes::{self, Cache, Find};
+    use filebrook_core::dupes::{self, Cache, Find};
     let d = tempfile::tempdir().unwrap(); let w = |s: &str| { let f = d.path().join(s); fs::create_dir_all(f.parent().unwrap()).unwrap(); fs::write(&f, "같은 내용").unwrap(); f }; w("가/1.txt"); w("가/속/2.txt"); w("나/3.txt"); w("다/4.txt");
     let go = |l: &[&str], c: &mut Cache| { let f = Find::default(); let dirs = l.iter().map(|s| d.path().join(s)).collect(); let mut v: Vec<String> = dupes::same(dupes::pool_in(dirs, false, &f).unwrap(), c, &f).unwrap().into_iter().flat_map(|g| g.files).map(|f| f.path.file_name().unwrap().to_string_lossy().into_owned()).collect(); v.sort(); v };
     let mut c = Cache::default(); assert_eq!(go(&["가", "나"], &mut c), ["1.txt", "2.txt", "3.txt"]); assert_eq!(go(&["가", "가/속"], &mut c), ["1.txt", "2.txt"]); assert!(go(&["다"], &mut c).is_empty()); let f = Find::default(); f.cancel(); assert!(dupes::pool_in(vec![d.path().into()], false, &f).is_none());

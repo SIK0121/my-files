@@ -69,7 +69,7 @@ impl Auto {
     }
     /// 다음에 깨어날 때까지의 시간
     pub fn rest(&self, now: i64) -> Span { let d = self.plans.iter().filter(|p| p.on && p.due > 0).map(|p| p.due - now).min().unwrap_or(i64::MAX); Span::from_millis(d.clamp(200, 30_000) as u64) }
-    /// My Files에서 옮기거나 이름을 바꾼 폴더를 따라갑니다.
+    /// Filebrook에서 옮기거나 이름을 바꾼 폴더를 따라갑니다.
     pub fn follow(&mut self, steps: &[Step]) -> bool {
         let mut l: Vec<&mut PathBuf> = self.plans.iter_mut().flat_map(|p| [&mut p.from, &mut p.to]).chain(self.rules.iter_mut().flat_map(|r| [&mut r.from, &mut r.to])).chain(self.snaps.iter_mut().flat_map(|s| s.items.iter_mut().map(|i| &mut i.path))).collect();
         let was: Vec<PathBuf> = l.iter().map(|p| p.to_path_buf()).collect(); let to = after(&was, steps); let mut hit = false; for (p, t) in l.iter_mut().zip(to) { if **p != t && !p.as_os_str().is_empty() { **p = t; hit = true } }

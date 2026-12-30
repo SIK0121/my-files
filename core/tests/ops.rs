@@ -1,5 +1,5 @@
 //! 파일 작업 시험. 모두 임시 폴더 안에서만 합니다.
-use myfiles_core::{bin::{self, Folder}, history::{History, Journal, Summary}, jobs::{Ctl, Queue}, ops::*};
+use filebrook_core::{bin::{self, Folder}, history::{History, Journal, Summary}, jobs::{Ctl, Queue}, ops::*};
 use std::{collections::BTreeMap, fs, path::{Path, PathBuf}, sync::{mpsc, Arc}, time::Duration};
 
 /// Wine은 대문자와 소문자만 바꾸는 이름 바꾸기를 하지 못합니다. 실제 Windows에서 확인할 것.
@@ -83,7 +83,7 @@ fn trash_restore_purge() {
     let (_, e, _) = x.run(false, ask(Kind::Binpurge, &[f.clone(), x.w("a/$Rx", "1")], None, "", Clash::Both)); assert_eq!(whys(&e), ["missing", "missing"]); assert!(f.exists());
     x.run(false, ask(Kind::Trash, &[f.clone()], None, "", Clash::Both)); let l = bin::list(&[x.p("bin")]); x.run(false, ask(Kind::Binpurge, &[l[0].bin.clone()], None, "", Clash::Both)); assert!(x.tree("bin").is_empty());
     fs::write(x.p("bin/$Ibad"), [2, 0, 0]).unwrap(); fs::write(x.p("bin/$Rbad"), "").unwrap(); assert!(bin::list(&[x.p("bin")]).is_empty());
-    let (s, e, _) = x.run(false, ask(Kind::Purge, &[x.p("a")], None, "", Clash::Both)); assert!(e.is_empty() && !x.p("a").exists()); assert!(!myfiles_core::history::undoable(Kind::Purge, &s));
+    let (s, e, _) = x.run(false, ask(Kind::Purge, &[x.p("a")], None, "", Clash::Both)); assert!(e.is_empty() && !x.p("a").exists()); assert!(!filebrook_core::history::undoable(Kind::Purge, &s));
 }
 
 /// 휴지통을 쓸 수 없으면 지우지 않고 그대로 둡니다.
@@ -188,7 +188,7 @@ fn killed_while_moving_loses_nothing() {
 #[test]
 #[cfg(windows)]
 fn windows_only_parts() {
-    use myfiles_core::sys; let _c = sys::Com::new(); let x = Box_::new(); let f = x.w("a/가나 다.txt", "1"); let g = x.w("a/b.txt", "2");
+    use filebrook_core::sys; let _c = sys::Com::new(); let x = Box_::new(); let f = x.w("a/가나 다.txt", "1"); let g = x.w("a/b.txt", "2");
     for cut in [true, false] { sys::clip_set(&[f.clone(), g.clone()], cut).unwrap(); assert_eq!(sys::clip_get().unwrap(), (vec![f.clone(), g.clone()], cut)); }
     let (_, e, _) = x.run(false, ask(Kind::Link, &[f.clone()], Some(x.p("b")), " - 바로 가기", Clash::Both)); assert!(e.is_empty(), "{e:?}"); assert!(x.p("b/가나 다.txt - 바로 가기.lnk").exists());
     assert!(sys::same_volume(&f, &g)); let (inner, own) = sys::system_dirs(); assert!(!inner.is_empty() && own.len() > 26); let gd = Guard { list: vec![], system: inner, fixed: own }; assert!(gd.blocks(Path::new("c:/windows/System32")) && gd.blocks(Path::new("C:\\")) && !gd.blocks(&f));
@@ -201,7 +201,7 @@ fn windows_only_parts() {
 
 #[test]
 #[cfg(windows)]
-fn copy_reports_progress() { if wine() { return } let x = Box_::new(); let f = x.p("a/f"); fs::write(&f, vec![1u8; 40 << 20]).unwrap(); let mut n = vec![]; myfiles_core::sys::copy(&f, &x.p("b/f"), &mut |k| { n.push(k); true }).unwrap(); println!("알림 {}번, 마지막 {:?}", n.len(), n.last()); assert!(n.len() > 5); let r = myfiles_core::sys::copy(&f, &x.p("b/g"), &mut |k| k < 9 << 20); println!("{r:?}"); assert_eq!(why(&r.unwrap_err()), STOP); }
+fn copy_reports_progress() { if wine() { return } let x = Box_::new(); let f = x.p("a/f"); fs::write(&f, vec![1u8; 40 << 20]).unwrap(); let mut n = vec![]; filebrook_core::sys::copy(&f, &x.p("b/f"), &mut |k| { n.push(k); true }).unwrap(); println!("알림 {}번, 마지막 {:?}", n.len(), n.last()); assert!(n.len() > 5); let r = filebrook_core::sys::copy(&f, &x.p("b/g"), &mut |k| k < 9 << 20); println!("{r:?}"); assert_eq!(why(&r.unwrap_err()), STOP); }
 
 fn names_ask(l: &[(PathBuf, PathBuf)]) -> Ask { Ask { items: l.iter().map(|(a, b)| Item { from: a.clone(), to: Some(b.clone()), ..Default::default() }).collect(), ..ask(Kind::Rename, &[], None, "", Clash::Both) } }
 /// 한꺼번에 이름 바꾸기: 한 칸씩 밀기, 서로 바꾸기, 폴더와 그 안의 파일, 되돌리기
@@ -222,7 +222,7 @@ fn many_names_at_once() {
 /// 즐겨찾기와 태그는 옮긴 곳을 따라가고, 되돌리면 함께 돌아옵니다.
 #[test]
 fn marks_follow_moves() {
-    use myfiles_core::marks::{Group, Marks};
+    use filebrook_core::marks::{Group, Marks};
     for cross in [false, true] {
         let x = Box_::new(); let f = x.w("a/사진/깊은/1.jpg", "1"); let d = x.p("a/사진"); x.w("b/사진/있던 것", "0");
         let mut m = Marks::default(); m.fav(&[f.clone(), d.clone()], true); m.fav(&[f.clone()], true); m.tag(&[d.clone()], &["여행".into()], &[], None); m.group(vec![Group { name: "묶음".into(), hot: true, items: vec![f.clone(), d.clone()], ..Default::default() }]); let was = m.clone(); assert_eq!(m.favs.len(), 2);

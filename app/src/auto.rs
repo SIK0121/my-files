@@ -1,6 +1,6 @@
 //! 알림 영역에서 도는 부분: 예약 시각 지키기, 새로 들어온 파일 알아채기, 규칙과 작업 묶음 실행. 그리고 스냅샷, 빠른 검색, 우클릭 메뉴
 use crate::{enqueue_then, lock, show, App, Res};
-use myfiles_core::{auto::{self, Auto, Bundle, Env, Last, Link, Plan, Snap, Tidy, Work}, bin::now, convert, entry, history::Summary, index::Index, ops::{self, Kind, Step}, sys};
+use filebrook_core::{auto::{self, Auto, Bundle, Env, Last, Link, Plan, Snap, Tidy, Work}, bin::now, convert, entry, history::Summary, index::Index, ops::{self, Kind, Step}, sys};
 use notify::{event::{EventKind, ModifyKind, RenameMode}, RecommendedWatcher, RecursiveMode, Watcher};
 use serde_json::{json, Value};
 use std::{collections::{HashMap, HashSet}, path::{Path, PathBuf}, sync::{atomic::{AtomicU64, Ordering::Relaxed}, mpsc, Arc, Condvar, Mutex}, thread, time::{Duration, Instant}};
@@ -164,7 +164,7 @@ pub fn quick(st: State<App>, r: State<Robot>, q: String) -> Value {
     let all = l.len(); let mut l: Vec<_> = l.into_iter().map(|x| { let n = x.0.file_name().unwrap_or_default().to_string_lossy().to_lowercase(); let fav = m.favs.iter().any(|f| ops::low(f) == ops::low(&x.0)); ((!n.starts_with(&q), !fav, !n.contains(&q), -x.2), x) }).collect(); if l.len() > 7 { l.select_nth_unstable_by(6, |a, b| a.0.cmp(&b.0)); l.truncate(7) } l.sort_by(|a, b| a.0.cmp(&b.0));
     json!({ "n": all, "rows": l.into_iter().map(|(_, (p, dir, _))| json!({ "path": p, "name": p.file_name().unwrap_or_default().to_string_lossy(), "dir": dir, "kind": kind(&p, dir), "gone": std::fs::symlink_metadata(&p).is_err() })).collect::<Vec<_>>() })
 }
-/// 폴더와 "위치 열기"는 My Files에서, 파일은 그 파일의 프로그램에서 엽니다.
+/// 폴더와 "위치 열기"는 Filebrook에서, 파일은 그 파일의 프로그램에서 엽니다.
 #[tauri::command(async)]
 pub fn quick_go(app: AppHandle, path: PathBuf, dir: bool, reveal: bool) -> Res<()> { if dir || reveal { hand(&app, if dir && !reveal { "open" } else { "reveal" }, vec![path]) } else { sys::open(&path)? } if let Some(w) = app.get_webview_window("quick") { let _ = w.close(); } Ok(()) }
 
@@ -178,9 +178,8 @@ pub fn args(app: &AppHandle, l: &[String]) -> bool {
 }
 #[tauri::command(async)]
 pub fn shell_take(r: State<Robot>) -> Option<(String, Vec<PathBuf>)> { lock(&r.shell).take() }
-/// 바뀐 것이 있을 때만 Windows 설정에 적습니다.
 #[tauri::command(async)]
-pub fn menu_set(st: State<App>, title: String, items: Vec<(String, String)>) -> Res<()> { let f = st.dir.join("menu.json"); let now = json!([std::env::current_exe().ok(), title, items]).to_string(); if std::fs::read_to_string(&f).is_ok_and(|s| s == now) || (items.is_empty() && !f.exists()) { return Ok(()) } sys::menu_set(&title, &items)?; if items.is_empty() { let _ = std::fs::remove_file(&f); } else { let _ = std::fs::write(&f, now); } Ok(()) }
+pub fn menu_set(title: String, items: Vec<(String, String)>) -> Res<()> { sys::menu_set(&title, &items) }
 #[tauri::command(async)]
 pub fn boot_get() -> (bool, bool) { sys::boot_get() }
 #[tauri::command(async)]

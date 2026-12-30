@@ -1,6 +1,6 @@
 //! 개요 탭: 드라이브의 파일 구성과 상태, 사용량 기록. 하루에 한 번 사용량을 적고, 드라이브 상태가 나빠지면 창에 알립니다.
 use crate::{lock, App, Res};
-use myfiles_core::{bin::now, health::{rank, Health}, index::Index, settings, sys, usage::{self, Kinds, Usage}};
+use filebrook_core::{bin::now, health::{rank, Health}, index::Index, settings, sys, usage::{self, Kinds, Usage}};
 use serde_json::{json, Value};
 use std::{collections::HashMap, path::PathBuf, sync::Mutex, thread, time::{Duration, Instant}};
 use tauri::{AppHandle, Emitter, Manager, State};

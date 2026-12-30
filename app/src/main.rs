@@ -6,7 +6,7 @@ mod drive;
 mod more;
 mod update;
 mod web;
-use myfiles_core::{archive, bin, clean, compare, convert, dupes::{self, Find, Group}, entry, history::{History, Summary}, index::{self, Index, Progress, Total}, info, jobs::{lock, Queue, Shown}, marks::{Group as FavGroup, Marks}, naming::{self, Plan, Rule}, ops::{self, Ask, Guard, Kind, Res, Step}, pdf, place, settings, sys, text::{self, Memo}, view::{Item, Row, Shots, View}};
+use filebrook_core::{archive, bin, clean, compare, convert, dupes::{self, Find, Group}, entry, history::{History, Summary}, index::{self, Index, Progress, Total}, info, jobs::{lock, Queue, Shown}, marks::{Group as FavGroup, Marks}, naming::{self, Plan, Rule}, ops::{self, Ask, Guard, Kind, Res, Step}, pdf, place, settings, sys, text::{self, Memo}, view::{Item, Row, Shots, View}};
 use serde::Serialize;
 use serde_json::{json, Value};
 use std::{collections::HashMap, io::ErrorKind, path::{Path, PathBuf}, sync::{atomic::{AtomicBool, Ordering::Relaxed}, Arc, Mutex}, thread, time::Duration};
@@ -424,7 +424,7 @@ fn main() {
             let h = app.handle(); let dir = app.path().app_local_data_dir()?;
             let set = settings::load(&dir.join("settings.json"));
             let word = |i: usize, d: &str| set["tray_text"][i].as_str().unwrap_or(d).to_string();
-            let (o, q) = (word(0, "My Files 열기"), word(1, "종료"));
+            let (o, q) = (word(0, "Filebrook 열기"), word(1, "종료"));
             let history = History::new(dir.join("history")); let cut = history.recover();
             let prot: Vec<PathBuf> = match std::fs::read(dir.join("protect.json")) { Ok(b) => serde_json::from_slice(&b).unwrap_or_else(|_| { let _ = std::fs::rename(dir.join("protect.json"), dir.join("protect.bad")); vec![] }), Err(_) => vec![] };
             let queue = Arc::new(Queue::new(history, Arc::new(bin::Real))); let (system, fixed) = sys::system_dirs();
@@ -432,7 +432,7 @@ fn main() {
             app.manage(Cut(cut.into()));
             let key = auto::key_of(&set); let at = dir.clone();
             app.manage(App { tool: Default::default(), cmp: Default::default(), text: Default::default(), memo: Default::default(), dups: Default::default(), marks: Mutex::new(Marks::load(&dir.join("marks.json"))), queue, prot: Mutex::new(prot), dirty: false.into(), dir, set: Mutex::new(set), now: Default::default(), shots: Default::default(), index: Default::default(), totals: Default::default(), scan: Default::default() });
-            TrayIconBuilder::with_id("tray").icon(app.default_window_icon().unwrap().clone()).tooltip("My Files").show_menu_on_left_click(false)
+            TrayIconBuilder::with_id("tray").icon(app.default_window_icon().unwrap().clone()).tooltip("Filebrook").show_menu_on_left_click(false)
                 .on_menu_event(|a, e| if e.id.as_ref() == "quit" { let a = a.clone(); thread::spawn(move || leave(&a)); } else { show(a) })
                 .on_tray_icon_event(|t, e| if let TrayIconEvent::Click { button: MouseButton::Left, button_state: MouseButtonState::Up, .. } = e { show(t.app_handle()) })
                 .build(app)?;
@@ -452,6 +452,6 @@ fn main() {
                 _ => {}
             }
         })
-        .build(tauri::generate_context!()).expect("My Files를 시작하지 못했습니다")
+        .build(tauri::generate_context!()).expect("Filebrook을 시작하지 못했습니다")
         .run(|_, e| if let tauri::RunEvent::ExitRequested { code: None, api, .. } = e { api.prevent_exit() });
 }

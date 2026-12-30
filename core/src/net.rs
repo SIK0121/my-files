@@ -5,7 +5,7 @@ use serde::{Deserialize, Serialize};
 use std::{collections::HashMap, fs, io::{Read, Write}, path::Path, sync::Mutex, time::Duration};
 
 /// 요청에 실리는 프로그램 이름. 버전이나 PC에 관한 것은 넣지 않습니다.
-const NAME: &str = "MyFiles";
+const NAME: &str = "Filebrook";
 /// 상대에게 전달되는 것: IP 주소(모든 연결에 따릅니다), 요청한 주소, 프로그램 이름, 받고 싶은 형식
 const SENT: [&str; 4] = ["ip", "url", "name", "accept"];
 /// 남겨 두는 연결의 수

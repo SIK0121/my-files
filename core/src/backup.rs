@@ -1,4 +1,4 @@
-//! 설정과 태그 백업: My Files에서 만든 것만 파일 하나에 담습니다. 사용자의 파일은 들어가지 않습니다.
+//! 설정과 태그 백업: Filebrook에서 만든 것만 파일 하나에 담습니다. 사용자의 파일은 들어가지 않습니다.
 use crate::{auto::{Auto, Bundle, Link, Plan, Snap, Tidy}, index::write_safely, links::Ident, marks::{Group, Marks}, ops::low};
 use serde::{Deserialize, Serialize};
 use serde_json::{json, Value};
