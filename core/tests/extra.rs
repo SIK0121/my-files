@@ -40,6 +40,11 @@ fn backup_round_trip() {
     for (n, t, e) in [("x", "{}", "nobackup"), ("y", "그냥 글", "nobackup"), ("z", r#"{"app":"My Files","v":2}"#, "newer")] { let f = d.path().join(n); fs::write(&f, t).unwrap(); assert_eq!(backup::read(&f).err().unwrap(), e) }
 }
 #[test]
+fn old_name_in_settings() {
+    let d = tempfile::tempdir().unwrap(); let f = d.path().join("settings.json"); fs::write(&f, r#"{"tray_text":["My Files 열기","종료"],"autobk":{"every":"week","name":"MyFiles 자동 백업"},"last":"C:\\My Files"}"#).unwrap(); let v = filebrook_core::settings::load(&f);
+    assert_eq!(v, serde_json::json!({ "tray_text": ["Filebrook 열기", "종료"], "autobk": { "every": "week", "name": "Filebrook 자동 백업" }, "last": "C:\\My Files" })); assert_eq!(filebrook_core::settings::load(&d.path().join("없음")), serde_json::json!({}));
+}
+#[test]
 fn versions() {
     for (a, b, r) in [("v1.10.0", "1.9.2", true), ("1.0", "1.0.0", false), ("0.1.0", "0.1.0", false), ("0.0.9", "0.1.0", false), ("2", "1.9", true), ("1.0.0-beta", "0.1.0", false), ("글자", "0.1.0", false)] { assert_eq!(news::newer(a, b), r, "{a} {b}") }
     let j = |u: &str, x: &str| format!(r#"{{"tag_name":"v0.2.0","html_url":"{u}"{x}}}"#); let ok = "https://github.com/SIK0121/my-files/releases/tag/v0.2.0"; assert_eq!(news::read(&j(ok, ""), news::REPO), Some(("0.2.0".into(), ok.into()))); assert_eq!(news::read(&j(ok, r#","prerelease":true"#), news::REPO), None); let moved = "https://github.com/SIK0121/filebrook/releases/tag/v0.2.0"; assert_eq!(news::read(&j(moved, ""), news::REPO), Some(("0.2.0".into(), moved.into()))); for u in ["https://example.com/x", "https://github.com/other/my-files/releases/tag/v0.2.0", "https://github.com/SIK0121/my-files/issues/1", "https://github.com/SIK0121/releases/"] { assert_eq!(news::read(&j(u, ""), news::REPO), None, "{u}") } assert_eq!(news::read("x", news::REPO), None);

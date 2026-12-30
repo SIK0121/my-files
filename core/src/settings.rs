@@ -7,5 +7,9 @@ pub fn read<T: DeserializeOwned + Default>(path: &Path) -> T {
     let Ok(b) = fs::read(path) else { return T::default() };
     serde_json::from_slice(&b).unwrap_or_else(|_| { let _ = fs::rename(path, path.with_extension("bad")); T::default() })
 }
-pub fn load(path: &Path) -> Value { Value::Object(read::<Map<String, Value>>(path)) }
+/// 1.0.0까지의 이름(My Files)으로 저장된 알림 영역 메뉴와 자동 백업 파일 이름은 새 이름으로 바꿔 읽습니다.
+pub fn load(path: &Path) -> Value {
+    let mut v = Value::Object(read::<Map<String, Value>>(path));
+    for p in ["/tray_text/0", "/autobk/name"] { if let Some(Value::String(s)) = v.pointer_mut(p) { *s = s.replace("My Files", "Filebrook").replace("MyFiles", "Filebrook") } } v
+}
 pub fn save(path: &Path, v: &impl Serialize) -> io::Result<()> { crate::index::write_safely(path, &serde_json::to_vec_pretty(v)?) }

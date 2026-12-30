@@ -82,7 +82,7 @@ pub fn backup_take(app: AppHandle, path: PathBuf, over: bool, name: String) -> R
 /// 정해 둔 간격이 지났으면 백업합니다. 가장 최근의 자동 백업 파일을 보고 정하므로 껐다 켜도 이어집니다.
 fn auto_backup(app: &AppHandle) {
     let c = lock(&app.state::<App>().set)["autobk"].clone(); let days = match c["every"].as_str() { Some("day") => 1, Some("week") => 7, Some("month") => 30, _ => return }; let (Some(to), Some(name)) = (c["to"].as_str().map(PathBuf::from), c["name"].as_str()) else { return };
-    let parts: Vec<String> = serde_json::from_value(c["parts"].clone()).unwrap_or_default(); let Ok(l) = entry::list(&to, true) else { return }; let last = l.iter().filter(|e| e.name.starts_with(name) && entry::ext(&e.name) == backup::EXT).map(|e| e.modified).max().unwrap_or(0);
+    let parts: Vec<String> = serde_json::from_value(c["parts"].clone()).unwrap_or_default(); let Ok(l) = entry::list(&to, true) else { return }; let old = name.replace("Filebrook", "MyFiles"); let last = l.iter().filter(|e| (e.name.starts_with(name) || e.name.starts_with(&old)) && entry::ext(&e.name) == backup::EXT).map(|e| e.modified).max().unwrap_or(0);
     if !parts.is_empty() && now() - last > days * 86_400_000 - 3_600_000 { let _ = make(app, &to, &format!("{name} {}", filebrook_core::auto::today(now())), &parts); }
 }
 
