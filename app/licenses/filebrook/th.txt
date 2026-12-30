@@ -3,9 +3,9 @@
 คำแปลนี้มีไว้เพื่อใช้อ้างอิงเท่านั้น ข้อความที่มีผลทางกฎหมายคือต้นฉบับภาษาอังกฤษด้านล่าง
 
 Required Notice (ประกาศที่ต้องแสดง): Copyright (c) 2026 SIK0121 by Jeff (https://github.com/SIK0121/my-files)
-Licensor Line of Business (สายธุรกิจของผู้อนุญาต): My Files โปรแกรมจัดการไฟล์สำหรับ Windows (https://github.com/SIK0121/my-files)
+Licensor Line of Business (สายธุรกิจของผู้อนุญาต): Filebrook โปรแกรมจัดการไฟล์สำหรับ Windows (https://github.com/SIK0121/my-files)
 
-สัญญาอนุญาตนี้ใช้กับ My Files ส่วนประกอบของบุคคลที่สามที่รวมอยู่ใน My Files เป็นไปตามสัญญาอนุญาตของแต่ละส่วนประกอบ
+สัญญาอนุญาตนี้ใช้กับ Filebrook ส่วนประกอบของบุคคลที่สามที่รวมอยู่ใน Filebrook เป็นไปตามสัญญาอนุญาตของแต่ละส่วนประกอบ
 
 การยอมรับ
 หากต้องการได้รับสิทธิ์อนุญาตใดๆ ภายใต้ข้อกำหนดนี้ คุณต้องยอมรับข้อกำหนดนี้ทั้งในฐานะข้อผูกพันที่เคร่งครัดและเงื่อนไขของสิทธิ์อนุญาตทั้งหมดของคุณ
@@ -72,9 +72,9 @@ Licensor Line of Business: YoyodyneCMS Content Management System (http://example
 
 Required Notice: Copyright (c) 2026 SIK0121 by Jeff (https://github.com/SIK0121/my-files)
 
-Licensor Line of Business: My Files, a file manager for Windows (https://github.com/SIK0121/my-files)
+Licensor Line of Business: Filebrook, a file manager for Windows (https://github.com/SIK0121/my-files)
 
-This license applies to My Files itself. Third-party components included in My Files are covered by their own licenses, listed in app/ui/licenses.json and in the About window.
+This license applies to Filebrook itself. Third-party components included in Filebrook are covered by their own licenses, listed in app/ui/licenses.json and in the About window.
 
 PolyForm Shield License 1.0.0
 

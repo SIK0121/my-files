@@ -25,7 +25,7 @@ Object.assign(A, {
   upgo: async () => { if (!NW.can) return A.newsgo(); if (D.open) D.close(); try { await invoke('up_start') } catch { onUp({ phase: 'fail', why: 'other' }) } }, upstop: () => invoke('up_stop'),
   updon: async () => { setCfg('upd', !cfg('upd')); await saveNow(); await newsLook(); if (D.open) dlgSettings() },
 });
-/* 설치하면 My Files가 잠깐 닫힙니다. 창이나 메뉴가 열려 있거나 방금까지 무언가 하고 있었으면 기다립니다. */
+/* 설치하면 Filebrook이 잠깐 닫힙니다. 창이나 메뉴가 열려 있거나 방금까지 무언가 하고 있었으면 기다립니다. */
 for (const k of ['keydown', 'pointerdown', 'wheel', 'dragover']) addEventListener(k, () => { NW.hit = performance.now() }, { capture: true, passive: true });
 const upFree = () => !D.open && !$('#pop').children.length && $('#scan').hidden && performance.now() - NW.hit > 3000;
 async function onUp(s) {

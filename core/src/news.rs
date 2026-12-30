@@ -16,6 +16,7 @@ pub fn latest(repo: &str, dir: &Path) -> Res<Option<(String, String)>> {
 }
 pub fn read(s: &str, repo: &str) -> Option<(String, String)> {
     let v: serde_json::Value = serde_json::from_str(s).ok()?; if v["draft"] == true || v["prerelease"] == true { return None } let n = v["tag_name"].as_str()?; parts(n)?;
-    // 주소는 우리 저장소의 릴리스 페이지일 때만 엽니다.
-    let u = v["html_url"].as_str().filter(|u| u.to_lowercase().starts_with(&format!("https://github.com/{repo}/releases/").to_lowercase()))?; Some((n.trim_start_matches(['v', 'V']).into(), u.into()))
+    // 주소는 우리 계정의 릴리스 페이지일 때만 엽니다. 저장소 이름이 바뀌면 GitHub가 새 이름의 주소를 주므로 이름은 보지 않습니다.
+    let own = format!("https://github.com/{}/", repo.split('/').next()?).to_lowercase();
+    let u = v["html_url"].as_str().filter(|u| u.to_lowercase().strip_prefix(&own).and_then(|r| r.split_once('/')).is_some_and(|(_, r)| r.starts_with("releases/")))?; Some((n.trim_start_matches(['v', 'V']).into(), u.into()))
 }

@@ -1,14 +1,14 @@
 //! Windows에 직접 묻는 부분. 시험용 창과 시험용 설정에서만 씁니다.
 #![cfg(windows)]
-use myfiles_core::sys;
+use filebrook_core::sys;
 use windows_registry::CURRENT_USER;
 #[test]
 fn boot_and_menu() {
     if std::env::var("SYS").is_err() { return }
     sys::boot_set(true, true).unwrap(); assert_eq!(sys::boot_get(), (true, true)); sys::boot_set(true, false).unwrap(); assert_eq!(sys::boot_get(), (true, false)); sys::boot_set(false, false).unwrap(); assert_eq!(sys::boot_get(), (false, true));
-    let m = "Software\\Classes\\AllFilesystemObjects\\shell\\MyFiles"; sys::menu_set("My Files", &[("tag".into(), "태그".into()), ("zip".into(), "압축".into())]).unwrap();
+    let m = "Software\\Classes\\AllFilesystemObjects\\shell\\MyFiles"; sys::menu_set("Filebrook", &[("tag".into(), "태그".into()), ("zip".into(), "압축".into())]).unwrap();
     let c = CURRENT_USER.open(format!("{m}\\shell\\01zip\\command")).unwrap().get_string("").unwrap(); assert!(c.contains(" --do zip \"%1\""), "{c}"); assert_eq!(CURRENT_USER.open(format!("{m}\\shell\\00tag")).unwrap().get_string("MUIVerb").unwrap(), "태그");
-    sys::menu_set("My Files", &[("zip".into(), "압축".into())]).unwrap(); assert!(CURRENT_USER.open(format!("{m}\\shell\\01zip")).is_err()); sys::menu_set("", &[]).unwrap(); assert!(CURRENT_USER.open(m).is_err());
+    sys::menu_set("Filebrook", &[("zip".into(), "압축".into())]).unwrap(); assert!(CURRENT_USER.open(format!("{m}\\shell\\01zip")).is_err()); sys::menu_set("", &[]).unwrap(); assert!(CURRENT_USER.open(m).is_err());
 }
 #[test]
 fn opened_files() {

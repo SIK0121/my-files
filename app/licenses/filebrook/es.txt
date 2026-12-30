@@ -3,9 +3,9 @@
 Esta traducción se ofrece solo como referencia. Únicamente el texto original en inglés que figura a continuación tiene validez legal.
 
 Required Notice (aviso obligatorio): Copyright (c) 2026 SIK0121 by Jeff (https://github.com/SIK0121/my-files)
-Licensor Line of Business (línea de negocio del licenciante): My Files, administrador de archivos para Windows (https://github.com/SIK0121/my-files)
+Licensor Line of Business (línea de negocio del licenciante): Filebrook, administrador de archivos para Windows (https://github.com/SIK0121/my-files)
 
-Esta licencia se aplica a My Files. Los componentes de terceros incluidos en My Files se rigen por sus propias licencias.
+Esta licencia se aplica a Filebrook. Los componentes de terceros incluidos en Filebrook se rigen por sus propias licencias.
 
 Aceptación
 Para obtener cualquier licencia en virtud de estos términos, debe aceptarlos como obligaciones estrictas y como condiciones de todas sus licencias.
@@ -72,9 +72,9 @@ Texto original en inglés
 
 Required Notice: Copyright (c) 2026 SIK0121 by Jeff (https://github.com/SIK0121/my-files)
 
-Licensor Line of Business: My Files, a file manager for Windows (https://github.com/SIK0121/my-files)
+Licensor Line of Business: Filebrook, a file manager for Windows (https://github.com/SIK0121/my-files)
 
-This license applies to My Files itself. Third-party components included in My Files are covered by their own licenses, listed in app/ui/licenses.json and in the About window.
+This license applies to Filebrook itself. Third-party components included in Filebrook are covered by their own licenses, listed in app/ui/licenses.json and in the About window.
 
 PolyForm Shield License 1.0.0
 

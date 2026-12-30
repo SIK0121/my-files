@@ -1,4 +1,4 @@
-//! 즐겨찾기와 태그. 파일에는 아무것도 쓰지 않고, My Files에서 옮기거나 이름을 바꾸면 따라갑니다.
+//! 즐겨찾기와 태그. 파일에는 아무것도 쓰지 않고, Filebrook에서 옮기거나 이름을 바꾸면 따라갑니다.
 use crate::{settings, ops::{low, settle, Step}};
 use serde::{Deserialize, Serialize};
 use std::{collections::{HashMap, HashSet}, io, path::{Path, PathBuf}};

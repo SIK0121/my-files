@@ -1,5 +1,5 @@
 [package]
-name = "myfiles-core"
+name = "filebrook-core"
 version.workspace = true
 edition.workspace = true
 license-file.workspace = true

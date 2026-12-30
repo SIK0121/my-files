@@ -1,5 +1,5 @@
 //! 폴더 비교, 압축, PDF 시험. 모두 임시 폴더 안에서만 합니다.
-use myfiles_core::{archive, bin::{self, Folder}, compare::{compare, Found, OLD}, dupes::Find, history::Journal, jobs::Ctl, ops::*, pdf};
+use filebrook_core::{archive, bin::{self, Folder}, compare::{compare, Found, OLD}, dupes::Find, history::Journal, jobs::Ctl, ops::*, pdf};
 use std::{collections::BTreeMap, fs, path::{Path, PathBuf}, sync::atomic::Ordering::Relaxed, time::{Duration, SystemTime}};
 
 type Tree = BTreeMap<String, Vec<u8>>;
@@ -98,6 +98,6 @@ fn deeply_nested_pdf() {
     for (i, body) in [99, 100_000].into_iter().flat_map(|n| ["[".repeat(n) + &"]".repeat(n), "<</A ".repeat(n) + "1" + &">>".repeat(n)]).enumerate() {
         let (mut b, mut at) = ("%PDF-1.4\n".to_string(), vec![]); for (k, o) in ["<</Type/Catalog/Pages 2 0 R/X 4 0 R>>", "<</Type/Pages/Kids[3 0 R]/Count 1>>", "<</Type/Page/Parent 2 0 R/MediaBox[0 0 9 9]/B 4 0 R>>", &body].iter().enumerate() { at.push(b.len()); b += &format!("{} 0 obj\n{o}\nendobj\n", k + 1) }
         let x = b.len(); b += "xref\n0 5\n0000000000 65535 f \n"; for a in at { b += &format!("{a:010} 00000 n \n") } b += &format!("trailer<</Size 5/Root 1 0 R>>\nstartxref\n{x}\n%%EOF\n");
-        let f = d.path().join(format!("{i}.pdf")); fs::write(&f, b).unwrap(); let _ = (pdf::pages(&f), myfiles_core::text::read(&f), pdf::merge(&[&f, &f], &d.path().join("합친 것.pdf"), |_| Ok(())));
+        let f = d.path().join(format!("{i}.pdf")); fs::write(&f, b).unwrap(); let _ = (pdf::pages(&f), filebrook_core::text::read(&f), pdf::merge(&[&f, &f], &d.path().join("합친 것.pdf"), |_| Ok(())));
     }
 }

@@ -1,5 +1,5 @@
 //! 형식 변환 시험. 음악과 동영상은 FF(ffmpeg 위치)와 AV(시험용 파일 폴더)가 있을 때만 합니다.
-use myfiles_core::{bin::Folder, convert::*, history::Journal, info, jobs::Ctl, ops::*};
+use filebrook_core::{bin::Folder, convert::*, history::Journal, info, jobs::Ctl, ops::*};
 use std::{fs, path::{Path, PathBuf}, sync::atomic::Ordering::Relaxed, time::{Duration, Instant}};
 fn file(n: &str) -> PathBuf { Path::new(option_env!("FIX").unwrap_or(concat!(env!("CARGO_MANIFEST_DIR"), "/tests/files"))).join(n) }
 fn go(d: &Path, from: &Path, c: Conv, ctl: &Ctl) -> (bool, Vec<Step>, Vec<Fail>) { let (b, mut l) = (Folder(d.join("bin")), Journal::none()); let g = Guard::default(); let mut r = Run { guard: &g, bin: &b, ctl, log: &mut l, cross: false, fails: vec![], skipped: 0, keep: None }; let ok = r.go(&Ask { to: Some(d.into()), conv: Some(c), ..Ask::new(Kind::Convert, vec![Item { from: from.into(), ..Default::default() }]) }); let f = std::mem::take(&mut r.fails); (ok, l.steps, f) }
@@ -37,11 +37,11 @@ fn sound_and_video() {
 /// 실제로 내려받아 봅니다. NET=1일 때만
 #[test]
 fn downloads_tool() {
-    if std::env::var_os("NET").is_none() { return } let d = tempfile::tempdir().unwrap(); let mut n = 0; assert_eq!(install(d.path(), TOOL_URL, "다름", &mut |k| { n = k; k < 1 << 20 }), Err("stop".into())); assert_eq!(fs::read_dir(d.path()).unwrap().count(), 1); assert_eq!(myfiles_core::net::list(d.path())[0].end, "stop"); assert_eq!(install(d.path(), "https://github.com/BtbN/FFmpeg-Builds/releases/download/none/x.zip", "", &mut |_| true), Err("net".into()));
+    if std::env::var_os("NET").is_none() { return } let d = tempfile::tempdir().unwrap(); let mut n = 0; assert_eq!(install(d.path(), TOOL_URL, "다름", &mut |k| { n = k; k < 1 << 20 }), Err("stop".into())); assert_eq!(fs::read_dir(d.path()).unwrap().count(), 1); assert_eq!(filebrook_core::net::list(d.path())[0].end, "stop"); assert_eq!(install(d.path(), "https://github.com/BtbN/FFmpeg-Builds/releases/download/none/x.zip", "", &mut |_| true), Err("net".into()));
     install(d.path(), TOOL_URL, TOOL_SHA, &mut |k| { n = k; true }).unwrap(); assert_eq!(n, TOOL_SIZE); let mut l: Vec<_> = fs::read_dir(d.path().join("ffmpeg")).unwrap().map(|x| x.unwrap().file_name().into_string().unwrap()).collect(); l.sort(); println!("{l:?}"); assert!(tool(d.path()).is_file()); assert_eq!(l.len(), 9);
 }
 
 /// Windows에 있는 코덱으로 읽는 길(HEIC에 쓰는 것)을 흔한 형식으로 확인합니다
 #[cfg(windows)]
 #[test]
-fn windows_codec() { let (w, h, b) = myfiles_core::sys::decode(&file("turn.jpg")).unwrap(); assert_eq!((w, h, b.len()), (400, 300, 480_000)); assert!(near(&b[(20 * 400 + 20) * 4..][..3], [230, 20, 20])); assert!(near(&b[(250 * 400 + 300) * 4..][..3], [30, 60, 200])); assert_eq!(myfiles_core::sys::decode(&file("fake.png")), Err("codec".into())); }
+fn windows_codec() { let (w, h, b) = filebrook_core::sys::decode(&file("turn.jpg")).unwrap(); assert_eq!((w, h, b.len()), (400, 300, 480_000)); assert!(near(&b[(20 * 400 + 20) * 4..][..3], [230, 20, 20])); assert!(near(&b[(250 * 400 + 300) * 4..][..3], [30, 60, 200])); assert_eq!(filebrook_core::sys::decode(&file("fake.png")), Err("codec".into())); }

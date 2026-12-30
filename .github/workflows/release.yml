@@ -22,7 +22,7 @@ jobs:
           [ "$(gh release view "$V" --json isDraft --jq .isDraft 2>/dev/null)" != false ] || { echo "::error::${V}은 이미 공개된 버전입니다."; exit 1; }
       - name: core
         env: { TMP: 'D:\t', TEMP: 'D:\t' }
-        run: mkdir -p /d/t && cargo test -p myfiles-core
+        run: mkdir -p /d/t && cargo test -p filebrook-core
       - name: build
         working-directory: app
         env:
@@ -34,4 +34,4 @@ jobs:
         run: |
           node app/release.js out && sha256sum out/*
           if [ "$(gh release view "$V" --json isDraft --jq .isDraft 2>/dev/null)" = true ]; then gh release delete "$V" --yes; fi
-          gh release create "$V" out/* --draft --target "$GITHUB_SHA" --title "My Files ${V#v}" --notes-file docs/release-notes.md
+          gh release create "$V" out/* --draft --target "$GITHUB_SHA" --title "Filebrook ${V#v}" --notes-file docs/release-notes.md

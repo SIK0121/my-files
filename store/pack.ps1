@@ -5,7 +5,7 @@ $ErrorActionPreference = 'Stop'; $root = (Resolve-Path "$PSScriptRoot/..").Path;
 New-Item $Out -ItemType Directory -Force | Out-Null; $Out = (Resolve-Path $Out).Path; $dir = "$Out/package"; if (Test-Path $dir) { Remove-Item $dir -Recurse -Force }; New-Item "$dir/Assets" -ItemType Directory -Force | Out-Null
 $kit = (Get-ChildItem 'C:/Program Files (x86)/Windows Kits/10/bin/10.*/x64/makeappx.exe' | Sort-Object { [version]$_.Directory.Parent.Name } | Select-Object -Last 1).DirectoryName
 $ver = ([regex]'(?m)^version = "(\d+\.\d+\.\d+)"').Match((Get-Content "$root/Cargo.toml" -Raw)).Groups[1].Value + '.0'
-Copy-Item "$bin/my-files.exe", "$bin/shell.dll" $dir; Copy-Item "$Out/ffmpeg" "$dir/ffmpeg" -Recurse
+Copy-Item "$bin/filebrook.exe", "$bin/shell.dll" $dir; Copy-Item "$Out/ffmpeg" "$dir/ffmpeg" -Recurse
 $xml = (Get-Content "$PSScriptRoot/AppxManifest.xml" -Raw).Replace('Version="0.0.0.0"', "Version=`"$ver`"")
 
 # 아이콘: 화면 배율과 크기마다 한 장씩 만듭니다.
@@ -26,7 +26,7 @@ function Pack([string]$body, [string]$file) {
 }
 Pack $xml "$Out/Filebrook_${ver}_x64.msix"
 if ($Test) {
-  $alias = '<uap3:Extension Category="windows.appExecutionAlias" Executable="my-files.exe" EntryPoint="Windows.FullTrustApplication"><uap3:AppExecutionAlias><desktop:ExecutionAlias Alias="filebrook-test.exe" /></uap3:AppExecutionAlias></uap3:Extension>'
+  $alias = '<uap3:Extension Category="windows.appExecutionAlias" Executable="filebrook.exe" EntryPoint="Windows.FullTrustApplication"><uap3:AppExecutionAlias><desktop:ExecutionAlias Alias="filebrook-test.exe" /></uap3:AppExecutionAlias></uap3:Extension>'
   Pack $xml.Replace('<!-- 시험용 별칭 -->', $alias) "$Out/test.msix"
   $c = New-SelfSignedCertificate -Type Custom -Subject 'CN=69C60EB7-EEB5-42AD-A2F9-D4B3ED25CEAE' -KeyUsage DigitalSignature -CertStoreLocation Cert:\CurrentUser\My -TextExtension @('2.5.29.37={text}1.3.6.1.5.5.7.3.3', '2.5.29.19={text}')
   Export-Certificate -Cert $c -FilePath "$Out/test.cer" | Out-Null; foreach ($s in 'TrustedPeople', 'Root') { Import-Certificate -FilePath "$Out/test.cer" -CertStoreLocation "Cert:\LocalMachine\$s" | Out-Null }

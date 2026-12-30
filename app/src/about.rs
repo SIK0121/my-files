@@ -1,6 +1,6 @@
 //! 정보 창과 외부 전송 기록
 use crate::{App, Res};
-use myfiles_core::{net::{self, Call}, news, sys};
+use filebrook_core::{net::{self, Call}, news, sys};
 use serde_json::{json, Value};
 use std::path::Path;
 use tauri::{AppHandle, State};

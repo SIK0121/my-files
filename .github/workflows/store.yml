@@ -25,13 +25,13 @@ jobs:
       - run: node app/lang-check.js && node app/licenses.js --check && rm -rf target/store && node store/ffmpeg.js target/store/ffmpeg
       - name: core
         env: { TMP: 'D:\t', TEMP: 'D:\t' }
-        run: mkdir -p /d/t && cargo test -p myfiles-core --features store --test ops 2>&1 | tail -30; exit ${PIPESTATUS[0]}
+        run: mkdir -p /d/t && cargo test -p filebrook-core --features store --test ops 2>&1 | tail -30; exit ${PIPESTATUS[0]}
       # 시험하는 동안에는 [가볍게]로 빌드 시간을 줄입니다. 제출할 패키지는 이 말을 빼고 올려서 만듭니다.
       - name: build
         env: { CARGO_PROFILE_RELEASE_LTO: "${{ contains(github.event.head_commit.message, '[가볍게]') && 'off' || 'true' }}", CARGO_PROFILE_RELEASE_CODEGEN_UNITS: "${{ contains(github.event.head_commit.message, '[가볍게]') && '16' || '1' }}" }
         run: |
           set -o pipefail; (cd app && npx --yes @tauri-apps/cli@2 build --no-bundle --features store --config tauri.store.conf.json 2>&1 | tail -8)
-          cargo build --release -p myfiles-shell --lib --example menu 2>&1 | tail -3; cp target/release/examples/menu.exe target/store/
+          cargo build --release -p filebrook-shell --lib --example menu 2>&1 | tail -3; cp target/release/examples/menu.exe target/store/
       - name: pack
         shell: pwsh
         run: ./store/pack.ps1 -Test; Remove-Item target/store/package, target/store/ffmpeg -Recurse

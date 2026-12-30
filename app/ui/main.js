@@ -89,7 +89,7 @@ function drawOrd() { const r = cfg('ribbon').filter(id => CMD[id]); $('#ord').in
 /* ---------- 화면 틀 ---------- */
 const paneOn = k => cfg(k) && !S.narrow[k === 'tree' ? 0 : 1];
 function drawFrame() {
-  $('#titlebar').innerHTML = `${logo(18)}<span>My Files</span><div class="win"><button aria-label="${t('min')}" data-a="win" data-v="minimize">${ic('min')}</button><button aria-label="${t('max')}" data-a="win" data-v="toggleMaximize">${ic('max', 'mx')}${ic('dup', 'rs')}</button><button aria-label="${t('close')}" data-a="win" data-v="close">${ic('x')}</button></div>`;
+  $('#titlebar').innerHTML = `${logo(18)}<span>Filebrook</span><div class="win"><button aria-label="${t('min')}" data-a="win" data-v="minimize">${ic('min')}</button><button aria-label="${t('max')}" data-a="win" data-v="toggleMaximize">${ic('max', 'mx')}${ic('dup', 'rs')}</button><button aria-label="${t('close')}" data-a="win" data-v="close">${ic('x')}</button></div>`;
   $('#rail').innerHTML = VIEWS.map(([v, i]) => `<button data-a="go" data-v="${v}" aria-label="${esc(t('v.' + v))}" data-tip="${esc(t('v.' + v))}" aria-current="${S.view === v}">${ic(i)}</button>`).join('') + `<span class="grow"></span>${gear()}`; $('#wtop').innerHTML = ['files', 'multi'].includes(S.view) ? vhead(S.view) : ''; drawNews();
 }
 function draw() { drawFrame(); drawMenubar(); drawRibbon(); drawFtabs(); drawTree(); if (isList()) { drawMain(); paint(); on2(() => { drawMain(); paint() }) } else { $('#main').innerHTML = ''; VIEWF[S.view]() } drawSide(); drawStatus(); drawScan() }

@@ -12,7 +12,7 @@ use windows::{core::{implement, Interface, Ref, Result, BOOL, GUID, HRESULT, HST
 /// 매니페스트의 com:Class, desktop5:Verb와 같은 값
 pub const ID: GUID = GUID::from_u128(0x7c0e4b52_3f1d_4c86_9a57_d2b18e6f40a3);
 /// 이 DLL과 같은 폴더에 있는 프로그램. 아이콘만 씁니다.
-const EXE: &str = "my-files.exe";
+const EXE: &str = "filebrook.exe";
 /// 프로그램의 설정 폴더 이름(tauri.conf.json의 identifier)
 const DATA: &str = "io.github.sik0121.myfiles";
 /// 매니페스트의 Application Id

@@ -1,6 +1,6 @@
 //! 예약, 자동 정리 규칙, 작업 묶음 시험. 모두 임시 폴더 안에서만 합니다.
 use chrono::{Local, NaiveDateTime, TimeZone};
-use myfiles_core::{auto::*, bin::{self, Bin, Folder}, entry, history::{History, Summary}, jobs::Queue, marks::Marks, ops::*};
+use filebrook_core::{auto::*, bin::{self, Bin, Folder}, entry, history::{History, Summary}, jobs::Queue, marks::Marks, ops::*};
 use std::{collections::BTreeSet, fs, path::{Path, PathBuf}, sync::{mpsc, Arc, Mutex}, time::{Duration, SystemTime}};
 
 struct X { d: tempfile::TempDir, q: Arc<Queue>, marks: Mutex<Marks>, guard: Guard }

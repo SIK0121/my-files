@@ -1,7 +1,7 @@
 //! 새 버전: 하루에 한 번 번호만 확인하고, "지금 업데이트"를 눌렀을 때만 내려받아 설치합니다.
 //! 설치는 Tauri의 공식 업데이트 기능이 하고, 우리 키로 서명한 설치 파일만 실행합니다.
 use crate::{auto::Robot, lock, App, Res};
-use myfiles_core::{bin::now, net, news, ops, settings, sys};
+use filebrook_core::{bin::now, net, news, ops, settings, sys};
 use serde::Serialize;
 use serde_json::{json, Value};
 use std::{io::Read, path::{Path, PathBuf}, sync::{atomic::{AtomicBool, Ordering::Relaxed}, Arc, Mutex}, thread, time::{Duration, Instant}};

@@ -8,7 +8,7 @@ type Builder<'a> = WebviewWindowBuilder<'a, tauri::Wry, AppHandle>;
 /// 창은 다른 스레드에서 만듭니다. 알림 영역이나 두 번째 실행이 부르는 자리(화면 스레드)에서 바로 만들면 Windows에서는 빈 창인 채로 멈춥니다.
 pub fn window(app: &AppHandle, label: &'static str, page: &'static str, set: impl FnOnce(Builder) -> Builder + Send + 'static, then: impl FnOnce(&WebviewWindow) + Send + 'static) {
     let app = app.clone(); thread::spawn(move || {
-        let b = set(WebviewWindowBuilder::new(&app, label, WebviewUrl::App(page.into())).title("My Files").center().decorations(false));
+        let b = set(WebviewWindowBuilder::new(&app, label, WebviewUrl::App(page.into())).title("Filebrook").center().decorations(false));
         #[cfg(windows)] let b = {
             // 준비가 안 되더라도 창은 열고(인터넷 연결은 똑같이 막습니다), 까닭을 남깁니다.
             let bad = app.state::<App>().dir.join("web.err"); match win::environment(&app) { Ok(e) => { let _ = std::fs::remove_file(bad); b.with_environment(e) } Err(e) => { let _ = std::fs::write(bad, e); b.additional_browser_args(win::ARGS) } }
@@ -39,7 +39,7 @@ mod win {
     fn make(dir: &HSTRING) -> Result<ICoreWebView2Environment, webview2_com::Error> {
         let o = CoreWebView2EnvironmentOptions::default(); let (tx, rx) = mpsc::channel();
         unsafe {
-            let _ = CoInitializeEx(None, COINIT_APARTMENTTHREADED); o.set_additional_browser_arguments(ARGS.into()); o.set_language(myfiles_core::sys::language()); o.set_is_custom_crash_reporting_enabled(true);
+            let _ = CoInitializeEx(None, COINIT_APARTMENTTHREADED); o.set_additional_browser_arguments(ARGS.into()); o.set_language(filebrook_core::sys::language()); o.set_is_custom_crash_reporting_enabled(true);
             CreateCoreWebView2EnvironmentWithOptions(PCWSTR::null(), dir, &ICoreWebView2EnvironmentOptions::from(o), &CreateCoreWebView2EnvironmentCompletedHandler::create(Box::new(move |e, env| { let _ = tx.send(e.and_then(|_| env.ok_or_else(|| E_POINTER.into()))); Ok(()) })))?
         }
         Ok(webview2_com::wait_with_pump(rx)??)
@@ -48,7 +48,7 @@ mod win {
 
 /// Store 버전: WebView2가 없으면 창을 만들 수 없으므로 내려받을 곳을 안내하고 끝냅니다. (GitHub 버전은 설치 프로그램이 설치합니다.)
 pub fn missing() {
-    let l = myfiles_core::sys::language(); let text = match l.split('-').next().unwrap_or("") {
+    let l = filebrook_core::sys::language(); let text = match l.split('-').next().unwrap_or("") {
         "ko" => "이 프로그램을 실행하려면 Microsoft Edge WebView2 런타임이 필요합니다.\n\n확인을 누르면 Microsoft의 다운로드 페이지가 열립니다. 설치한 후 다시 실행하세요.",
         "ja" => "このプログラムを実行するには Microsoft Edge WebView2 ランタイムが必要です。\n\n[OK] をクリックすると Microsoft のダウンロード ページが開きます。インストール後にもう一度実行してください。",
         "th" => "ต้องมี Microsoft Edge WebView2 Runtime จึงจะเรียกใช้โปรแกรมนี้ได้\n\nคลิก ตกลง เพื่อเปิดหน้าดาวน์โหลดของ Microsoft แล้วเรียกใช้โปรแกรมอีกครั้งหลังจากติดตั้ง",
@@ -56,5 +56,5 @@ pub fn missing() {
         "id" => "Program ini memerlukan Microsoft Edge WebView2 Runtime.\n\nPilih OK untuk membuka halaman unduhan Microsoft. Setelah menginstalnya, jalankan program lagi.",
         _ => "This program requires the Microsoft Edge WebView2 Runtime.\n\nSelect OK to open the Microsoft download page. After installing it, start the program again.",
     };
-    if myfiles_core::store::warn("My Files", text) { let _ = myfiles_core::sys::open(std::path::Path::new("https://go.microsoft.com/fwlink/p/?LinkId=2124703")); }
+    if filebrook_core::store::warn("Filebrook", text) { let _ = filebrook_core::sys::open(std::path::Path::new("https://go.microsoft.com/fwlink/p/?LinkId=2124703")); }
 }

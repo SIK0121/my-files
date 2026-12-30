@@ -1,5 +1,5 @@
 //! 인터넷 연결: 무엇이 실려 가는지, 빠짐없이 적히는지
-use myfiles_core::{net, news};
+use filebrook_core::{net, news};
 use std::{fs, io::{BufRead, BufReader, Read, Write}, net::TcpListener, path::Path, sync::mpsc, thread};
 
 /// 받은 요청을 글자 그대로 돌려주는 작은 서버. answer는 주소마다 줄 대답
@@ -17,7 +17,7 @@ fn sends_only_what_it_says_and_notes_every_hop() {
     let (at, rx) = server(|me, p| match p { "/a" => reply("302 Found", "Location: /b?token=1\r\n", ""), "/b?token=1" => reply("301 Moved", &format!("Location: {me}/c\r\n"), ""), "/c" => reply("200 OK", "", "내용"), "/loop" => reply("302 Found", "Location: /loop\r\n", ""), "/busy" => reply("429 Too Many Requests", "", ""), "/bad" => reply("500 Oops", "", ""), _ => reply("404 Not Found", "", "") });
     assert_eq!(net::fetch(d, "news", &format!("{at}/a"), "x/y", text).unwrap(), "내용");
     // 요청에 실린 줄은 이것이 전부입니다.
-    let q = rx.recv().unwrap(); let mut l: Vec<String> = q.trim().lines().map(|x| x.to_lowercase()).collect(); let first = l.remove(0); l.sort(); assert_eq!(first, "get /a http/1.1"); assert_eq!(l, ["accept: x/y".to_string(), format!("host: {}", &at[7..]), "user-agent: myfiles".into()]);
+    let q = rx.recv().unwrap(); let mut l: Vec<String> = q.trim().lines().map(|x| x.to_lowercase()).collect(); let first = l.remove(0); l.sort(); assert_eq!(first, "get /a http/1.1"); assert_eq!(l, ["accept: x/y".to_string(), format!("host: {}", &at[7..]), "user-agent: filebrook".into()]);
     let c = &net::list(d)[0]; assert_eq!(c.to, [format!("{at}/a"), format!("{at}/b"), format!("{at}/c")]); assert_eq!((&*c.why, &*c.end, c.got), ("news", "ok", 6)); assert_eq!(c.sent, ["ip", "url", "name", "accept"]);
     for (p, e) in [("/no", "none"), ("/busy", "limit"), ("/bad", "server"), ("/loop", "server")] { assert_eq!(net::fetch(d, "tool", &format!("{at}{p}"), "*/*", text), Err(e.into())); assert_eq!(net::list(d)[0].end, e) }
     // 연결이 안 된 것과 도중에 멈춘 것도 적힙니다.

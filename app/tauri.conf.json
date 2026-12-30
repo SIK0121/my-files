@@ -1,6 +1,6 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "My Files",
+  "productName": "Filebrook",
   "identifier": "io.github.sik0121.myfiles",
   "build": { "frontendDist": "ui" },
   "app": {
@@ -12,8 +12,8 @@
     "active": true,
     "targets": ["nsis"],
     "icon": ["icons/icon.ico", "icons/icon.png"],
-    "publisher": "My Files",
-    "shortDescription": "My Files",
+    "publisher": "Filebrook",
+    "shortDescription": "Filebrook",
     "licenseFile": "../LICENSE",
     "windows": {
       "webviewInstallMode": { "type": "downloadBootstrapper" },

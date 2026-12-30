@@ -1,5 +1,5 @@
 [package]
-name = "myfiles-shell"
+name = "filebrook-shell"
 version.workspace = true
 edition.workspace = true
 license-file.workspace = true

@@ -6,11 +6,11 @@
   <Dependencies><TargetDeviceFamily Name="Windows.Desktop" MinVersion="10.0.19041.0" MaxVersionTested="10.0.26100.0" /></Dependencies>
   <Resources><Resource Language="en-US" /><Resource Language="ko-KR" /><Resource Language="ja-JP" /><Resource Language="th-TH" /><Resource Language="es-ES" /><Resource Language="id-ID" /></Resources>
   <Applications>
-    <Application Id="App" Executable="my-files.exe" EntryPoint="Windows.FullTrustApplication">
+    <Application Id="App" Executable="filebrook.exe" EntryPoint="Windows.FullTrustApplication">
       <uap:VisualElements DisplayName="Filebrook" Description="Filebrook" BackgroundColor="transparent" Square150x150Logo="Assets\Square150x150Logo.png" Square44x44Logo="Assets\Square44x44Logo.png" />
       <Extensions>
         <!-- 시험용 별칭 -->
-        <desktop:Extension Category="windows.startupTask" Executable="my-files.exe" EntryPoint="Windows.FullTrustApplication"><desktop:StartupTask TaskId="Startup" Enabled="false" DisplayName="Filebrook" /></desktop:Extension>
+        <desktop:Extension Category="windows.startupTask" Executable="filebrook.exe" EntryPoint="Windows.FullTrustApplication"><desktop:StartupTask TaskId="Startup" Enabled="false" DisplayName="Filebrook" /></desktop:Extension>
         <com:Extension Category="windows.comServer"><com:ComServer><com:SurrogateServer DisplayName="Filebrook"><com:Class Id="7c0e4b52-3f1d-4c86-9a57-d2b18e6f40a3" Path="shell.dll" ThreadingModel="STA" /></com:SurrogateServer></com:ComServer></com:Extension>
         <desktop4:Extension Category="windows.fileExplorerContextMenus"><desktop4:FileExplorerContextMenus>
           <desktop5:ItemType Type="*"><desktop5:Verb Id="Filebrook" Clsid="7c0e4b52-3f1d-4c86-9a57-d2b18e6f40a3" /></desktop5:ItemType>
