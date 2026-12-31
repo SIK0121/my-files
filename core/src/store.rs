@@ -16,6 +16,9 @@ pub fn apart() -> Vec<(PathBuf, PathBuf)> {
 #[cfg(not(all(windows, feature = "store")))]
 pub fn apart() -> Vec<(PathBuf, PathBuf)> { vec![] }
 
+/// 전용 위치에 있는 파일이면 그 실제 주소
+pub fn real(p: PathBuf) -> PathBuf { apart().iter().filter_map(|(a, b)| Some(b.join(p.strip_prefix(a).ok()?))).find(|x| x.is_file()).unwrap_or(p) }
+
 #[cfg(all(windows, feature = "store"))]
 pub use win::{boot_get, boot_set, booted, warn};
 #[cfg(all(windows, feature = "store"))]
