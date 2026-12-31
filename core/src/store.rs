@@ -5,8 +5,6 @@ use std::path::PathBuf;
 pub const ON: bool = cfg!(feature = "store");
 /// 매니페스트(store/AppxManifest.xml)에 적은 시작 작업의 이름
 pub const TASK: &str = "Startup";
-/// 프로그램이 들어 있는 폴더
-pub fn home() -> Option<PathBuf> { Some(std::env::current_exe().ok()?.parent()?.into()) }
 
 /// 바로 아래에 새로 만든 것을 Windows가 이 프로그램의 전용 위치로 돌리는 폴더: (폴더, 전용 위치). 전용 위치는 제거할 때 지워집니다.
 #[cfg(all(windows, feature = "store"))]

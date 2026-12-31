@@ -25,7 +25,7 @@ jobs:
             target
           key: store-${{ hashFiles('Cargo.lock') }}-${{ github.run_id }}
           restore-keys: store-${{ hashFiles('Cargo.lock') }}-
-      - run: node app/lang-check.js && node app/licenses.js --check && rm -rf target/store && node store/ffmpeg.js target/store/ffmpeg
+      - run: node app/lang-check.js && node app/licenses.js --check && rm -rf target/store && mkdir -p target/store
       - name: core
         env: { TMP: 'D:\t', TEMP: 'D:\t' }
         run: mkdir -p /d/t && cargo test -p filebrook-core --features store --test ops 2>&1 | tail -30; exit ${PIPESTATUS[0]}
@@ -37,7 +37,7 @@ jobs:
           cargo build --release -p filebrook-shell --lib --example menu 2>&1 | tail -3; cp target/release/examples/menu.exe target/store/
       - name: pack
         shell: pwsh
-        run: ./store/pack.ps1 -Test; Remove-Item target/store/package, target/store/ffmpeg -Recurse
+        run: ./store/pack.ps1 -Test; Remove-Item target/store/package -Recurse
       - uses: actions/upload-artifact@v4
         with: { name: store, path: target/store, retention-days: 14, compression-level: 0 }
       # 파트너 센터에 올릴 파일만 따로 둡니다.

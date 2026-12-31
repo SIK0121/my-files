@@ -2,7 +2,7 @@
 
 [한국어](#한국어) | [English](#english)
 
-시행일: 2026년 12월 30일 / Effective date: December 30, 2026
+시행일: 2026년 12월 31일 / Effective date: December 31, 2026
 
 ## 한국어
 
@@ -25,8 +25,10 @@ Filebrook은 개인정보를 수집하지 않습니다. 파일과 폴더의 이�
 
 | 버전 | 연결 |
 |---|---|
-| Microsoft Store 버전 | 프로그램이 인터넷에 연결하지 않습니다. 업데이트는 Microsoft Store에서 설치합니다. |
+| Microsoft Store 버전 | 음악 및 동영상을 처음 변환할 때 사용자가 "다운로드"를 누르면 GitHub(github.com, release-assets.githubusercontent.com)에서 FFmpeg를 다운로드합니다. IP 주소, 요청 주소(URL), 프로그램 이름, 수신 데이터 형식이 전송됩니다. 그 밖에는 인터넷에 연결하지 않으며, 업데이트는 Microsoft Store에서 설치합니다. |
 | GitHub 버전 | 새 버전 확인, 업데이트 다운로드, FFmpeg 다운로드 시 GitHub에 연결합니다. IP 주소, 요청 주소(URL), 프로그램 이름, 수신 데이터 형식이 전송됩니다. 자세한 내용은 [README](../README.md#외부-전송-항목)를 참조하세요. |
+
+연결 내역은 프로그램의 **정보 > 외부 전송 기록**에서 확인할 수 있습니다. GitHub로 전송된 정보에는 [GitHub 개인정보처리방침](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement)이 적용됩니다.
 
 "오류 제보"와 "GitHub 페이지"는 브라우저로 페이지를 엽니다. 이후의 접속에는 브라우저와 해당 사이트의 방침이 적용됩니다.
 
@@ -59,8 +61,10 @@ Information that the program needs to work, such as settings, the file index, ta
 
 | Edition | Connections |
 |---|---|
-| Microsoft Store edition | The program does not connect to the internet. Updates are installed by Microsoft Store. |
+| Microsoft Store edition | The first time you convert music or video, the program downloads FFmpeg from GitHub (github.com, release-assets.githubusercontent.com) after you select "Download". The IP address, the requested address (URL), the program name, and the accepted data format are sent. The program makes no other internet connections. Updates are installed by Microsoft Store. |
 | GitHub edition | The program connects to GitHub to check for a new version, to download an update, and to download FFmpeg. The IP address, the requested address (URL), the program name, and the accepted data format are sent. For details, see the [README](../README.md#external-connections). |
+
+You can review the connections in the program under **About > External connections**. The [GitHub General Privacy Statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement) applies to information sent to GitHub.
 
 "Report a problem" and "GitHub page" open a page in your browser. The policies of your browser and of the website apply from then on.
 

@@ -148,7 +148,7 @@ function pickWhere(v) { const f = FM; if (v) pickDir(t('to.save'), f.s.to || S.p
 /* FFmpeg는 음악이나 동영상을 처음 변환할 때 한 번만, 물어보고 내려받습니다 */
 let toolN = 0;
 function dlgTool(st, then) {
-  ask(t('tool.t'), `<p>${T('tool.p', { s: size(st.size) })}</p><p class="help">${T('tool.h')}</p><div id="toolb"></div>`, t('tool.ok'), () => {
+  ask(t('tool.t'), `<p>${T('tool.p', { s: size(st.size) })}</p><div class="sumy"><b>${T('tool.w')}</b><span>${T('tool.wp')}</span></div><div class="sumy"><b>${T('tool.y')}</b><span>${T('tool.yp')}</span></div><p class="help" style="margin-top:10px">${T('tool.h')}</p><div id="toolb"></div>`, t('tool.ok'), () => {
     const b = D.querySelector('.end [data-a=ok]'); b.disabled = true; $('#toolb').innerHTML = `<div class="pb"><i style="width:0%"></i></div><p class="help num" id="tooln">${T('tool.run')}</p>`; toolN = st.size;
     invoke('tool_get').then(() => { if ($('#toolb')) D.close(); then() }, e => { const w = String(e); if (w === 'stop' || !$('#toolb')) return w === 'stop' || toast(t('tool.bad')); $('#toolb').innerHTML = `<p class="bad">${T(w === 'full' ? 'w.full' : w === 'sha' ? 'tool.sha' : w === 'nolog' ? 'net.nolog' : 'tool.bad')}</p>`; b.disabled = false }); return false;
   }); D.addEventListener('close', () => { if (toolN) invoke('tool_stop'); toolN = 0 }, { once: true });

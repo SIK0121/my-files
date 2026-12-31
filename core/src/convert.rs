@@ -143,8 +143,8 @@ fn ffmpeg(from: &Path, to: &Path, c: &Conv, a: &[String], p: &Probe, ctl: &Ctl, 
 pub const TOOL_URL: &str = "https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-11-30-12-45/ffmpeg-n9.1-7-gb19b76de55-win64-lgpl-shared-9.1.zip";
 pub const TOOL_SHA: &str = "6a8af335105d39a89a4314b03d913e5e2d37a54301ba3c88e9d4a02b04fdced7";
 pub const TOOL_SIZE: u64 = 82_792_900;
-/// GitHub 버전은 내려받아 설정 폴더에 두고, Store 버전은 패키지에 든 것을 씁니다.
-pub fn tool(dir: &Path) -> PathBuf { let own = if crate::store::ON { crate::store::home() } else { None }; own.as_deref().unwrap_or(dir).join("ffmpeg").join("ffmpeg.exe") }
+/// 내려받은 것을 두는 곳
+pub fn tool(dir: &Path) -> PathBuf { dir.join("ffmpeg").join("ffmpeg.exe") }
 /// 내려받은 파일의 지문이 미리 적어 둔 것과 같을 때만 풉니다. 다 된 다음에 한 번에 제자리로 옮깁니다.
 pub fn install(dir: &Path, url: &str, sha: &str, tick: &mut dyn FnMut(u64) -> bool) -> Res<()> {
     use sha2::Digest; let new = dir.join("ffmpeg.new"); let _ = fs::remove_dir_all(&new); fs::create_dir_all(&new).map_err(|e| ops::why(&e))?; let zip = new.join("ffmpeg.zip");

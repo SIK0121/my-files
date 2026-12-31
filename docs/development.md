@@ -103,7 +103,7 @@ Microsoft Store 버전은 `store` 기능을 켜고 빌드하는 MSIX 패키지�
 | 항목 | GitHub 버전과의 차이 | 위치 |
 |---|---|---|
 | 업데이트 | Microsoft Store에서 설치합니다. 프로그램에는 새 버전 확인과 업데이트 기능이 없습니다. | `app/src/update_store.rs` |
-| FFmpeg | 패키지에 포함합니다. 따라서 프로그램이 인터넷에 연결하지 않습니다. | `store/ffmpeg.js`, `core/src/convert.rs` |
+| 네트워크 연결 | FFmpeg를 다운로드할 때만 연결합니다. 다운로드 방법은 GitHub 버전과 같습니다. | `core/src/convert.rs` |
 | 우클릭 메뉴 | 레지스트리 대신 패키지에 등록한 DLL이 설정 폴더의 `menu.txt`를 읽어 표시합니다. | `shell` |
 | 자동 실행 | Windows의 시작 작업(StartupTask)을 사용합니다. | `core/src/store.rs` |
 | AppData | Local, Roaming, 각 폴더의 Microsoft, 시작 메뉴의 바로 아래에는 새 항목을 만들지 않습니다. MSIX에서는 이러한 항목이 패키지 전용 위치에 저장되고 프로그램을 제거할 때 삭제되기 때문입니다. | `core/src/store.rs`, `ops.rs` |
@@ -127,5 +127,5 @@ This document is for developers who build, test, or release Filebrook. To instal
 - Build: Run `npx @tauri-apps/cli@2 build` in the `app` folder.
 - Test: Run the commands listed under [테스트](#테스트). Do not run `app/test/win/run.js` on a PC that you use, because it installs the program and empties the Recycle Bin.
 - Structure: `core` handles files and data, and `app` contains the window and the user interface. All network connections go through `core/src/net.rs`.
-- Microsoft Store edition: Built with the `store` feature as an MSIX package. It has no update feature, includes FFmpeg, and does not connect to the internet.
+- Microsoft Store edition: Built with the `store` feature as an MSIX package. It has no update feature and connects to the internet only to download FFmpeg after the user confirms.
 - Update signing key: Used only by the publisher of Filebrook to sign releases. It is not needed to use or build the program.

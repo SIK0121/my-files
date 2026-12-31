@@ -342,7 +342,7 @@ fn tool_state(st: State<App>) -> Value { json!({ "ready": convert::tool(&st.dir)
 /// 내려받기가 끝날 때까지 기다립니다.
 #[tauri::command(async)]
 fn tool_get(app: AppHandle, st: State<App>) -> Res<()> {
-    if store::ON { return Err("notool".into()) } let f = Arc::new(Find::default()); { let mut t = lock(&st.tool); if t.is_some() { return Err("busy".into()) } *t = Some(f.clone()) } let mut last = std::time::Instant::now();
+    let f = Arc::new(Find::default()); { let mut t = lock(&st.tool); if t.is_some() { return Err("busy".into()) } *t = Some(f.clone()) } let mut last = std::time::Instant::now();
     let r = std::panic::catch_unwind(std::panic::AssertUnwindSafe(|| convert::install(&st.dir, convert::TOOL_URL, convert::TOOL_SHA, &mut |n| { if last.elapsed() > Duration::from_millis(200) { last = std::time::Instant::now(); let _ = app.emit("tool", n); } !f.stop.load(Relaxed) }))).unwrap_or_else(|_| Err("other".into())); *lock(&st.tool) = None; r
 }
 #[tauri::command(async)]

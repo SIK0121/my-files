@@ -1,11 +1,11 @@
-﻿# Microsoft Store에 올릴 MSIX를 만듭니다: pwsh store/pack.ps1 -Out <폴더>. 먼저 FFmpeg를 받고(store/ffmpeg.js) 프로그램과 shell을 빌드해 두어야 합니다.
+﻿# Microsoft Store에 올릴 MSIX를 만듭니다: pwsh store/pack.ps1 -Out <폴더>. 먼저 프로그램과 shell을 빌드해 두어야 합니다.
 # 서명하지 않은 패키지를 올리면 Microsoft가 서명합니다. -Test는 이 PC에서만 믿는 인증서로 서명한 시험용 패키지를 하나 더 만듭니다.
 param([string]$Out = "$PSScriptRoot/../target/store", [switch]$Test)
 $ErrorActionPreference = 'Stop'; $root = (Resolve-Path "$PSScriptRoot/..").Path; $bin = "$root/target/release"
 New-Item $Out -ItemType Directory -Force | Out-Null; $Out = (Resolve-Path $Out).Path; $dir = "$Out/package"; if (Test-Path $dir) { Remove-Item $dir -Recurse -Force }; New-Item "$dir/Assets" -ItemType Directory -Force | Out-Null
 $kit = (Get-ChildItem 'C:/Program Files (x86)/Windows Kits/10/bin/10.*/x64/makeappx.exe' | Sort-Object { [version]$_.Directory.Parent.Name } | Select-Object -Last 1).DirectoryName
 $ver = ([regex]'(?m)^version = "(\d+\.\d+\.\d+)"').Match((Get-Content "$root/Cargo.toml" -Raw)).Groups[1].Value + '.0'
-Copy-Item "$bin/filebrook.exe", "$bin/shell.dll" $dir; Copy-Item "$Out/ffmpeg" "$dir/ffmpeg" -Recurse
+Copy-Item "$bin/filebrook.exe", "$bin/shell.dll" $dir
 $xml = (Get-Content "$PSScriptRoot/AppxManifest.xml" -Raw).Replace('Version="0.0.0.0"', "Version=`"$ver`"")
 
 # 아이콘: 화면 배율과 크기마다 한 장씩 만듭니다.

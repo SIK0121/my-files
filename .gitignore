@@ -2,5 +2,4 @@ target/
 app/gen/
 node_modules/
 *.tmp
-app/ui/ffmpeg.txt
 app/test/win/*.tmp.js
