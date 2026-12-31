@@ -57,6 +57,8 @@ pub fn list(dirs: &[PathBuf]) -> Vec<Binned> {
 /// 휴지통 안의 항목이 맞는지. 다른 곳의 파일을 지우는 일을 막습니다.
 pub fn owns(dirs: &[PathBuf], r: &Path) -> bool { r.file_name().and_then(OsStr::to_str).is_some_and(|n| n.starts_with("$R")) && r.parent().is_some_and(|p| dirs.iter().any(|d| d == p)) }
 
+/// 휴지통에 넣기 전의 위치
+pub fn home(r: &Path) -> Option<PathBuf> { read(r).map(|b| b.from) }
 /// 원래 위치로. 원래 폴더가 없으면 다시 만들고, 같은 이름이 있으면 exact가 아닐 때만 번호를 붙입니다.
 pub fn restore(r: &Path, exact: bool) -> Result<PathBuf, String> {
     let b = read(r).ok_or("missing")?; let dir = b.from.parent().ok_or("missing")?; let name = b.from.file_name().ok_or("missing")?.to_string_lossy().into_owned();

@@ -24,6 +24,7 @@ pub mod news;
 pub mod ops;
 pub mod place;
 pub mod settings;
+pub mod store;
 pub mod usage;
 pub mod view;
 

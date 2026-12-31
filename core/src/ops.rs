@@ -52,13 +52,18 @@ pub fn why(e: &io::Error) -> String {
 
 /// 보호: 목록에 넣은 파일과 폴더, 그리고 Windows가 쓰는 폴더
 #[derive(Clone, Default)]
-pub struct Guard { pub list: Vec<PathBuf>, /** 안쪽까지 보호 */ pub system: Vec<PathBuf>, /** 폴더 자체만 보호(내 문서, 드라이브) */ pub fixed: Vec<PathBuf> }
+pub struct Guard { pub list: Vec<PathBuf>, /** 안쪽까지 보호 */ pub system: Vec<PathBuf>, /** 폴더 자체만 보호(내 문서, 드라이브) */ pub fixed: Vec<PathBuf>, /** Store 버전에서 바로 아래에 새로 만든 것이 프로그램 전용 위치로 가는 곳: (폴더, 전용 위치). GitHub 버전은 비어 있음 */ pub apart: Vec<(PathBuf, PathBuf)> }
 pub fn low(p: &Path) -> PathBuf { if cfg!(windows) { p.to_string_lossy().replace('/', "\\").to_lowercase().into() } else { p.into() } }
 impl Guard {
     /// 이 항목을 옮기거나 지우면 안 되는지. 보호한 것이 안에 들어 있는 폴더도 막습니다.
     pub fn blocks(&self, p: &Path) -> bool {
         let p = low(p);
         self.list.iter().chain(&self.system).any(|g| { let g = low(g); p.starts_with(&g) || g.starts_with(&p) }) || self.fixed.iter().any(|g| low(g).starts_with(&p))
+    }
+    /// 여기에 만들면 다른 프로그램에는 보이지 않고 제거할 때 함께 지워지는지. 그런 곳에는 만들지 않습니다.
+    pub fn lands(&self, to: &Path) -> Res<()> {
+        if self.apart.is_empty() { return Ok(()) } let mut own = true;
+        for a in to.ancestors() { if let (Some(d), Some(n)) = (a.parent(), a.file_name()) { let d = low(d); if self.apart.iter().any(|(r, m)| low(r) == d && (own || !exists(a) || exists(&m.join(n)))) && !self.apart.iter().any(|(r, _)| low(r) == low(a)) { return Err("appdata".into()) } } own = false } Ok(())
     }
 }
 
@@ -131,13 +136,13 @@ impl Run<'_> {
                 let to = p.with_file_name(&ask.name); if to == *p { return Ok(()) }
                 self.rename(p, &to)
             }
-            Kind::Mkdir => { if !good_name(&ask.name) { return Err("badname".into()) } let d = p.join(free(p, &ask.name, true)); io!(fs::create_dir(&d)); self.log.add(Step::Dir { path: d }); Ok(()) }
-            Kind::Link => { let d = to.ok_or("missing")?; let f = d.join(free(d, &format!("{}{}.lnk", name()?, ask.name), false)); sys::shortcut(p, &f)?; self.log.add(Step::Made { path: f }); Ok(()) }
+            Kind::Mkdir => { if !good_name(&ask.name) { return Err("badname".into()) } let d = p.join(free(p, &ask.name, true)); self.guard.lands(&d)?; io!(fs::create_dir(&d)); self.log.add(Step::Dir { path: d }); Ok(()) }
+            Kind::Link => { let d = to.ok_or("missing")?; let f = d.join(free(d, &format!("{}{}.lnk", name()?, ask.name), false)); self.guard.lands(&f)?; sys::shortcut(p, &f)?; self.log.add(Step::Made { path: f }); Ok(()) }
             Kind::Trash => { self.safe(p)?; if let Some(t) = &i.twin { if !t.is_file() || real(t) == real(p) || sys::file_id(t).is_some_and(|a| Some(a) == sys::file_id(p)) || !same(p, t, self.ctl)? { return Err("differs".into()) } } self.trash(p).map(|_| ()) }
             Kind::Purge => { self.safe(p)?; let m = io!(fs::symlink_metadata(p)); self.log.add(Step::Purged { path: p.clone() }); io!(if m.is_dir() { fs::remove_dir_all(p) } else { remove(p) }); Ok(()) }
             Kind::Restore | Kind::Binpurge => {
                 if !bin::owns(&self.bin.dirs(), p) { return Err("missing".into()) }
-                if ask.kind == Kind::Binpurge { bin::purge(p)?; self.log.add(Step::Purged { path: p.clone() }) } else { let to = bin::restore(p, false)?; self.log.add(Step::Restored { to }) } Ok(())
+                if ask.kind == Kind::Binpurge { bin::purge(p)?; self.log.add(Step::Purged { path: p.clone() }) } else { self.guard.lands(&bin::home(p).ok_or("missing")?)?; let to = bin::restore(p, false)?; self.log.add(Step::Restored { to }) } Ok(())
             }
             Kind::Sync => {
                 let (to, root) = (to.ok_or("missing")?, i.root.as_ref().ok_or("missing")?); if !root.is_dir() || !to.starts_with(root) { return Err("missing".into()) }
@@ -161,10 +166,10 @@ impl Run<'_> {
     }
 
     /// 없는 폴더를 위에서부터 만듭니다.
-    fn mkdirs(&mut self, d: &Path) -> Res<()> { if d.is_dir() { return Ok(()) } if let Some(u) = d.parent() { self.mkdirs(u)? } io!(fs::create_dir(d)); self.log.add(Step::Dir { path: d.into() }); Ok(()) }
+    fn mkdirs(&mut self, d: &Path) -> Res<()> { if d.is_dir() { return Ok(()) } if let Some(u) = d.parent() { self.mkdirs(u)? } self.guard.lands(d)?; io!(fs::create_dir(d)); self.log.add(Step::Dir { path: d.into() }); Ok(()) }
     /// 임시 이름으로 일하고, 안 되면 임시 파일을 지웁니다. 도중에 꺼져도 무엇을 하던 중인지 기록에 남습니다.
     fn temp(&mut self, from: &Path, to: &Path, f: &mut dyn FnMut(&mut Self, &Path) -> Res<()>) -> Res<()> {
-        let tmp = part(to); self.log.add(Step::Temp { tmp: tmp.clone(), from: from.into(), to: to.into() });
+        self.guard.lands(to)?; let tmp = part(to); self.log.add(Step::Temp { tmp: tmp.clone(), from: from.into(), to: to.into() });
         let r = f(self, &tmp); if r.is_err() { let _ = remove(&tmp); self.log.add(Step::Void) } r
     }
     /// 새 파일 하나를 임시 이름으로 만들고, 다 됐을 때만 제 이름을 붙입니다.
@@ -183,7 +188,7 @@ impl Run<'_> {
         match r { Ok(()) => { ctl.done.store(l.len() as u64, Relaxed); true } Err(w) if w == STOP => false, Err(w) => { ctl.done.store(0, Relaxed); self.fail(&at, ask.to.as_deref(), None, w); true } }
     }
     fn unzip(&mut self, p: &Path, to: &Path, name: &str) -> Res<()> {
-        use crate::archive::{self, Watched}; if !to.is_dir() { return Err("missing".into()) } let ctl = self.ctl;
+        use crate::archive::{self, Watched}; if !to.is_dir() { return Err("missing".into()) } self.guard.lands(&to.join("x"))?; let ctl = self.ctl;
         let size: u64 = archive::list(p)?.iter().map(|x| x.size).sum(); if sys::room(to).is_some_and(|r| size > r) { return Err("full".into()) } ctl.all.fetch_add(size, Relaxed);
         let base = if name.is_empty() { to.to_path_buf() } else { if !good_name(name) { return Err("badname".into()) } let d = to.join(free(to, name, true)); self.mkdirs(&d)?; d }; let mut bad = String::new();
         let r = archive::each(p, &mut |x, r| {
@@ -246,6 +251,7 @@ impl Run<'_> {
 
     /// 먼저 적고 이름을 바꿉니다. 이미 같은 이름이 있으면 실패합니다.
     fn rename(&mut self, from: &Path, to: &Path) -> Res<()> {
+        self.guard.lands(to)?;
         self.log.add(Step::Moved { from: from.into(), to: to.into() });
         sys::rename_new(from, to).map_err(|e| { self.log.add(Step::Void); if e.kind() == io::ErrorKind::CrossesDevices { "cross".into() } else { why(&e) } })
     }
@@ -273,6 +279,8 @@ impl Run<'_> {
                 }
             }
         }
+        // 덮어쓸 파일을 치우기 전에 봅니다.
+        self.guard.lands(&to)?;
         if mv && !self.cross {
             let was = if old { Some(self.aside(&to)?) } else { None };
             match self.rename(from, &to) { Err(w) if w == "cross" => self.back(was, &to), r => { if r.is_err() { self.back(was, &to) } return r } }
@@ -342,8 +350,8 @@ impl Run<'_> {
                 Step::Moved { from, to } => self.unmove(to, from),
                 Step::Made { path } | Step::Restored { to: path } => self.safe(path).and_then(|_| self.trash(path)).map(|_| ()),
                 Step::Dir { path } => { let _ = self.rmdir(path); Ok(()) }
-                Step::Rmdir { path } => if path.is_dir() { Ok(()) } else { fs::create_dir_all(path).map_err(|e| why(&e)).map(|_| self.log.add(Step::Dir { path: path.clone() })) },
-                Step::Trashed { bin, .. } => bin::restore(bin, true).map(|to| self.log.add(Step::Restored { to })),
+                Step::Rmdir { path } => if path.is_dir() { Ok(()) } else { self.guard.lands(path).and_then(|_| fs::create_dir_all(path).map_err(|e| why(&e))).map(|_| self.log.add(Step::Dir { path: path.clone() })) },
+                Step::Trashed { bin, from } => self.guard.lands(from).and_then(|_| bin::restore(bin, true)).map(|to| self.log.add(Step::Restored { to })),
                 _ => Err("missing".into()),
             };
             match r { Ok(()) => { self.ctl.done.fetch_add(1, Relaxed); } Err(w) if w == STOP => return false, Err(w) => self.fails.push(Fail { path: p, why: w, to: None, root: None, twin: None, step: Some(s) }) }
@@ -353,7 +361,7 @@ impl Run<'_> {
     fn unmove(&mut self, from: &Path, to: &Path) -> Res<()> {
         self.safe(from)?; let m = io!(fs::symlink_metadata(from));
         // 대문자와 소문자만 바꾼 이름은 "이미 있음"이 아닙니다.
-        if exists(to) && real(from) != real(to) { return Err("exists".into()) }
+        if exists(to) && real(from) != real(to) { return Err("exists".into()) } self.guard.lands(to)?;
         if let Some(d) = to.parent() { io!(fs::create_dir_all(d)) }
         match self.rename(from, to) { Err(w) if w == "cross" && m.is_file() => self.copy(from, to, &m, true, false), r => r }
     }

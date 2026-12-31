@@ -1236,6 +1236,14 @@ dependencies = [
 ]
 
 [[package]]
+name = "filebrook-shell"
+version = "1.0.1"
+dependencies = [
+ "windows",
+ "windows-core",
+]
+
+[[package]]
 name = "filetime"
 version = "0.2.30"
 source = "registry+https://github.com/rust-lang/crates.io-index"

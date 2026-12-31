@@ -38,4 +38,4 @@ pub fn overview(st: State<App>) -> Res<Value> { Ok(json!(lock(&st.index).as_ref(
 #[tauri::command(async)]
 pub fn usage_log(app: AppHandle, d: State<Drives>, id: String) -> Value { note(&app, HashMap::new()); json!(lock(&d.usage).0.get(&id)) }
 #[tauri::command(async)]
-pub fn usage_save(to: PathBuf, name: String, rows: Vec<Vec<String>>) -> Res<PathBuf> { usage::csv(&to, &name, &rows) }
+pub fn usage_save(st: State<App>, to: PathBuf, name: String, rows: Vec<Vec<String>>) -> Res<PathBuf> { lock(&st.queue.guard).lands(&to.join(&name))?; usage::csv(&to, &name, &rows) }

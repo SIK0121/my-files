@@ -102,7 +102,10 @@ pub fn version() -> String {
     [name, s("DisplayVersion"), format!("({build}.{})", k.get_u32("UBR").unwrap_or(0))].into_iter().filter(|x| !x.is_empty()).collect::<Vec<_>>().join(" ")
 }
 /// 이 프로그램이 오류로 멈춰도 Windows 오류 보고가 Microsoft로 보내지 않게 합니다. 이 사용자의 설정에만 적습니다.
-pub fn no_reports() { if let Some(n) = std::env::current_exe().ok().as_deref().and_then(Path::file_name) { let _ = unsafe { WerAddExcludedApplication(PCWSTR(wide(n).as_ptr()), false) }; } }
+pub fn no_reports() {
+    // Store 버전이 레지스트리에 적은 제외 목록은 Windows에 보이지 않습니다. 오류 보고에 메모리 내용이 들어가지 않게만 합니다.
+    #[cfg(feature = "store")] unsafe { let _ = windows::Win32::System::ErrorReporting::WerSetFlags(windows::Win32::System::ErrorReporting::WER_FAULT_REPORTING_FLAG_NOHEAP); }
+    if let Some(n) = std::env::current_exe().ok().as_deref().and_then(Path::file_name) { let _ = unsafe { WerAddExcludedApplication(PCWSTR(wide(n).as_ptr()), false) }; } }
 
 /** Windows 표시 언어. 설치 프로그램도 같은 값을 따릅니다(국가별 형식 설정이 아님). */
 pub fn language() -> String { let mut b = [0u16; 85]; unsafe { if LCIDToLocaleName(GetUserDefaultUILanguage() as u32, Some(&mut b), 0) == 0 { GetUserDefaultLocaleName(&mut b); } } text(&b) }

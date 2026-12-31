@@ -1,0 +1,94 @@
+name: store
+# Microsoft Store 버전의 패키지를 만들고 실제 Windows에서 시험합니다. 이 브랜치들에 올릴 때만 돕니다. Store 제출은 파트너 센터에서 직접 합니다.
+on:
+  push:
+    branches: [store, claude/project-thread-diz1ai]
+permissions:
+  contents: read
+  actions: read
+concurrency: { group: "store-${{ contains(github.event.head_commit.message, '[사진]') }}", cancel-in-progress: true }
+# 커밋 메시지에 [시험만]이 있으면 마지막으로 만든 패키지로 시험만 하고, [사진]이 있으면 Store에 등록할 스크린샷만 캡처합니다.
+jobs:
+  build:
+    if: ${{ !contains(github.event.head_commit.message, '[시험만]') && !contains(github.event.head_commit.message, '[사진]') }}
+    runs-on: windows-latest
+    timeout-minutes: 45
+    env: { CARGO_TERM_COLOR: never }
+    defaults: { run: { shell: bash } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache/restore@v4
+        id: cache
+        with:
+          path: |
+            ~/.cargo/registry
+            target
+          key: store-${{ hashFiles('Cargo.lock') }}-${{ github.run_id }}
+          restore-keys: store-${{ hashFiles('Cargo.lock') }}-
+      - run: node app/lang-check.js && node app/licenses.js --check && rm -rf target/store && mkdir -p target/store
+      - name: core
+        env: { TMP: 'D:\t', TEMP: 'D:\t' }
+        run: mkdir -p /d/t && cargo test -p filebrook-core --features store --test ops 2>&1 | tail -30; exit ${PIPESTATUS[0]}
+      # 시험하는 동안에는 [가볍게]로 빌드 시간을 줄입니다. 제출할 패키지는 이 말을 빼고 올려서 만듭니다.
+      - name: build
+        env: { CARGO_PROFILE_RELEASE_LTO: "${{ contains(github.event.head_commit.message, '[가볍게]') && 'off' || 'true' }}", CARGO_PROFILE_RELEASE_CODEGEN_UNITS: "${{ contains(github.event.head_commit.message, '[가볍게]') && '16' || '1' }}" }
+        run: |
+          set -o pipefail; (cd app && npx --yes @tauri-apps/cli@2 build --no-bundle --features store --config tauri.store.conf.json 2>&1 | tail -8)
+          cargo build --release -p filebrook-shell --lib --example menu 2>&1 | tail -3; cp target/release/examples/menu.exe target/store/
+      - name: pack
+        shell: pwsh
+        run: ./store/pack.ps1 -Test; Remove-Item target/store/package -Recurse
+      - uses: actions/upload-artifact@v4
+        with: { name: store, path: target/store, retention-days: 14, compression-level: 0 }
+      # 파트너 센터에 올릴 파일만 따로 둡니다.
+      - uses: actions/upload-artifact@v4
+        if: ${{ !contains(github.event.head_commit.message, '[가볍게]') }}
+        with: { name: Filebrook-Store, path: target/store/Filebrook_*.msix, retention-days: 90, compression-level: 0 }
+      - uses: actions/cache/save@v4
+        with:
+          path: |
+            ~/.cargo/registry
+            target
+          key: store-${{ hashFiles('Cargo.lock') }}-${{ github.run_id }}
+  test:
+    needs: build
+    if: ${{ !cancelled() && needs.build.result != 'failure' && !contains(github.event.head_commit.message, '[사진]') }}
+    runs-on: windows-latest
+    timeout-minutes: 40
+    env: { OUT: '${{ github.workspace }}\out', STORE: '${{ github.workspace }}\pkg', REAL: 1 }
+    defaults: { run: { shell: bash } }
+    steps:
+      - uses: actions/checkout@v4
+      - name: package
+        env: { GH_TOKEN: '${{ github.token }}', RUN: "${{ needs.build.result == 'success' && github.run_id || '' }}" }
+        run: |
+          for r in ${RUN:-$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/store.yml/runs?branch=$GITHUB_REF_NAME&per_page=30" --jq '.workflow_runs[].id')}; do if gh run download "$r" -R "$GITHUB_REPOSITORY" -n store -D pkg 2>/dev/null; then echo "package from run $r"; break; fi; done; ls -l pkg
+      - shell: pwsh
+        run: foreach ($s in 'TrustedPeople', 'Root') { Import-Certificate -FilePath pkg/test.cer -CertStoreLocation "Cert:\LocalMachine\$s" | Out-Null }; New-Item out -ItemType Directory | Out-Null
+      - name: app
+        run: npm i --no-save --prefix out/n playwright-core@1.56.1 >/dev/null && NODE_PATH="$PWD/out/n/node_modules" node store/test/run.js
+      - if: always()
+        run: rm -rf out/n; true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: out, path: out, retention-days: 7 }
+  shots:
+    if: contains(github.event.head_commit.message, '[사진]')
+    strategy: { fail-fast: false, matrix: { lang: [ko, en, ja, th, es, id] } }
+    name: shots ${{ matrix.lang }}
+    runs-on: windows-latest
+    timeout-minutes: 30
+    env: { OUT: '${{ github.workspace }}\out', STORE: '${{ github.workspace }}\pkg', GLANG: '${{ matrix.lang }}' }
+    defaults: { run: { shell: bash } }
+    steps:
+      - uses: actions/checkout@v4
+      - name: package
+        env: { GH_TOKEN: '${{ github.token }}', RUN: '' }
+        run: |
+          for r in ${RUN:-$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/store.yml/runs?branch=$GITHUB_REF_NAME&per_page=30" --jq '.workflow_runs[].id')}; do if gh run download "$r" -R "$GITHUB_REPOSITORY" -n store -D pkg 2>/dev/null; then echo "package from run $r"; break; fi; done; ls -l pkg
+      - shell: pwsh
+        run: foreach ($s in 'TrustedPeople', 'Root') { Import-Certificate -FilePath pkg/test.cer -CertStoreLocation "Cert:\LocalMachine\$s" | Out-Null }; New-Item out -ItemType Directory | Out-Null
+      - run: npm i --no-save --prefix "$RUNNER_TEMP/n" playwright-core@1.56.1 >/dev/null; NODE_PATH="$RUNNER_TEMP/n/node_modules" node store/shots/shoot.js
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: 'shots-${{ matrix.lang }}', path: out, retention-days: 14 }

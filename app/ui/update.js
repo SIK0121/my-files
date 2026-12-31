@@ -2,7 +2,10 @@
 /* 새 버전: 리본 아래 알림 줄, 설정 아이콘의 숫자 배지, 지금 업데이트 */
 const NW = { v: null, show: false, can: false, step: { phase: '' }, hit: 0 };
 const upRuns = () => ['down', 'wait', 'ready', 'go'].includes(NW.step.phase);
+/* Microsoft Store 버전은 업데이트를 Store가 하므로 업데이트 확인을 명령과 리본에서 뺍니다 */
+const noUpdate = () => { delete CMD.update; for (const c of CATS) c[1] = c[1].filter(k => k !== 'update'); if (cfg('ribbon').includes('update')) setCfg('ribbon', cfg('ribbon').filter(k => k !== 'update')) };
 async function newsLook() {
+  if (S.store) return;
   const n = await invoke('news_get'); Object.assign(NW, { v: n.v, can: n.can, step: n.step }); if (n.tell) NW.show = true; if (!n.v) NW.show = false;
   if (n.back) toast(t('up.done', { v: S.version })); if (n.back === false) NW.step = { phase: 'fail', why: 'other' }; drawNews();
 }

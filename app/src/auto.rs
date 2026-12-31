@@ -1,6 +1,6 @@
 //! 알림 영역에서 도는 부분: 예약 시각 지키기, 새로 들어온 파일 알아채기, 규칙과 작업 묶음 실행. 그리고 스냅샷, 빠른 검색, 우클릭 메뉴
 use crate::{enqueue_then, lock, show, App, Res};
-use filebrook_core::{auto::{self, Auto, Bundle, Env, Last, Link, Plan, Snap, Tidy, Work}, bin::now, convert, entry, history::Summary, index::Index, ops::{self, Kind, Step}, sys};
+use filebrook_core::{auto::{self, Auto, Bundle, Env, Last, Link, Plan, Snap, Tidy, Work}, bin::now, convert, entry, history::Summary, index::{self, Index}, ops::{self, Kind, Step}, store, sys};
 use notify::{event::{EventKind, ModifyKind, RenameMode}, RecommendedWatcher, RecursiveMode, Watcher};
 use serde_json::{json, Value};
 use std::{collections::{HashMap, HashSet}, path::{Path, PathBuf}, sync::{atomic::{AtomicU64, Ordering::Relaxed}, mpsc, Arc, Condvar, Mutex}, thread, time::{Duration, Instant}};
@@ -172,15 +172,21 @@ pub fn quick_go(app: AppHandle, path: PathBuf, dir: bool, reveal: bool) -> Res<(
 fn hand(app: &AppHandle, what: &str, l: Vec<PathBuf>) { *lock(&app.state::<Robot>().shell) = Some((what.into(), l)); show(app); let _ = app.emit("shell", ()); }
 /// 여러 파일을 고르면 파일마다 한 번씩 불리므로 잠깐 모았다가 넘깁니다.
 pub fn args(app: &AppHandle, l: &[String]) -> bool {
-    let Some(i) = l.iter().position(|a| a == "--do") else { return false }; let (Some(what), Some(p)) = (l.get(i + 1), l.get(i + 2)) else { return false }; if !["open", "tag", "rename", "convert", "zip", "prot"].contains(&&**what) { return false }
-    let r = app.state::<Robot>(); let my = r.seq.fetch_add(1, Relaxed) + 1; { let mut s = lock(&r.shell); match &mut *s { Some((w, l)) if w == what => l.push(p.into()), _ => *s = Some((what.clone(), vec![p.into()])) } }
+    let Some(i) = l.iter().position(|a| a == "--do") else { return false }; let (Some(what), Some(p)) = (l.get(i + 1), l.get(i + 2..).filter(|p| !p.is_empty())) else { return false }; if !["open", "tag", "rename", "convert", "zip", "prot"].contains(&&**what) { return false }
+    let r = app.state::<Robot>(); let my = r.seq.fetch_add(1, Relaxed) + 1; { let mut s = lock(&r.shell); match &mut *s { Some((w, l)) if w == what => l.extend(p.iter().map(PathBuf::from)), _ => *s = Some((what.clone(), p.iter().map(PathBuf::from).collect())) } }
     let a = app.clone(); thread::spawn(move || { thread::sleep(Duration::from_millis(400)); let r = a.state::<Robot>(); if r.seq.load(Relaxed) == my && lock(&r.shell).is_some() { show(&a); let _ = a.emit("shell", ()); } }); true
 }
 #[tauri::command(async)]
 pub fn shell_take(r: State<Robot>) -> Option<(String, Vec<PathBuf>)> { lock(&r.shell).take() }
+/// Store 버전의 메뉴(shell)는 menu.txt를 읽어 보여 줍니다: 첫 줄은 제목, 다음 줄부터 "하는 일<탭>보일 말"
 #[tauri::command(async)]
-pub fn menu_set(title: String, items: Vec<(String, String)>) -> Res<()> { sys::menu_set(&title, &items) }
+pub fn menu_set(st: State<App>, title: String, items: Vec<(String, String)>) -> Res<()> {
+    if store::ON { let s: String = std::iter::once(title).chain(items.iter().map(|(a, b)| format!("{a}\t{b}"))).map(|x| x.replace(['\r', '\n'], " ") + "\n").collect(); let f = st.dir.join("menu.txt"); return if std::fs::read_to_string(&f).is_ok_and(|x| x == s) { Ok(()) } else { index::write_safely(&f, s.as_bytes()).map_err(|e| ops::why(&e)) } }
+    sys::menu_set(&title, &items)
+}
+/// 시작 작업에는 실행 인수를 줄 수 없으므로, 창 없이 시작할지는 설정 폴더에 적습니다(Store 버전).
+pub fn boot_quiet(dir: &Path) -> bool { filebrook_core::settings::load(&dir.join("boot.json"))["quiet"] != json!(false) }
 #[tauri::command(async)]
-pub fn boot_get() -> (bool, bool) { sys::boot_get() }
+pub fn boot_get(st: State<App>) -> (bool, bool) { if store::ON { (store::boot_get(), boot_quiet(&st.dir)) } else { sys::boot_get() } }
 #[tauri::command(async)]
-pub fn boot_set(on: bool, quiet: bool) -> Res<()> { sys::boot_set(on, quiet) }
+pub fn boot_set(st: State<App>, on: bool, quiet: bool) -> Res<()> { if !store::ON { return sys::boot_set(on, quiet) } store::boot_set(on)?; filebrook_core::settings::save(&st.dir.join("boot.json"), &json!({ "quiet": quiet })).map_err(|e| ops::why(&e)) }

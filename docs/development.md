@@ -59,6 +59,7 @@ Windows 통합 테스트(`app/test/win/run.js`)는 `windows-test` 브랜치에 �
 | `app/src/drive.rs`, `about.rs` | 개요, 정보 창과 외부 전송 기록 |
 | `app/ui`, `app/ui/lang` | 화면, 언어 파일. `lang` 폴더에 파일을 추가하면 언어가 추가됩니다. |
 | `app/licenses.js` | 오픈 소스 라이선스 목록(`app/ui/licenses.json`) 생성. 구성 요소나 버전을 변경한 후 다시 실행합니다. |
+| `core/src/store.rs`, `app/src/update_store.rs`, `shell`, `store` | Microsoft Store 버전. [Microsoft Store 버전](#microsoft-store-버전)을 참조하세요. |
 | `app/installer.nsh` | 사용권 계약의 언어별 표시, My Files 1.0.0 설치의 교체, 제거 시 우클릭 메뉴, 자동 실행, 오류 보고 제외 등록 삭제 |
 
 `net.rs` 이외의 코드에서 네트워크에 연결하면 `core/tests/net.rs` 테스트가 실패합니다.
@@ -95,6 +96,29 @@ Windows 통합 테스트(`app/test/win/run.js`)는 `windows-test` 브랜치에 �
 
 개인 키는 별도의 안전한 위치에도 보관하고 저장소에는 포함하지 마세요. **개인 키를 분실하면 이미 설치된 프로그램에 업데이트를 제공할 수 없습니다.** 공개 키가 비어 있으면 "지금 업데이트" 버튼은 다운로드 페이지를 엽니다.
 
+## Microsoft Store 버전
+
+Microsoft Store 버전은 `store` 기능을 켜고 빌드하는 MSIX 패키지입니다. 이 기능은 기본적으로 꺼져 있으며, GitHub 버전의 동작에는 영향을 주지 않습니다.
+
+| 항목 | GitHub 버전과의 차이 | 위치 |
+|---|---|---|
+| 업데이트 | Microsoft Store에서 설치합니다. 프로그램에는 새 버전 확인과 업데이트 기능이 없습니다. | `app/src/update_store.rs` |
+| 네트워크 연결 | FFmpeg를 다운로드할 때만 연결합니다. 다운로드 방법은 GitHub 버전과 같습니다. | `core/src/convert.rs` |
+| 우클릭 메뉴 | 레지스트리 대신 패키지에 등록한 DLL이 설정 폴더의 `menu.txt`를 읽어 표시합니다. | `shell` |
+| 자동 실행 | Windows의 시작 작업(StartupTask)을 사용합니다. | `core/src/store.rs` |
+| AppData | Local, Roaming, 각 폴더의 Microsoft, 시작 메뉴의 바로 아래에는 새 항목을 만들지 않습니다. MSIX에서는 이러한 항목이 패키지 전용 위치에 저장되고 프로그램을 제거할 때 삭제되기 때문입니다. | `core/src/store.rs`, `ops.rs` |
+| WebView2 | 설치되어 있지 않으면 Microsoft 다운로드 페이지를 안내합니다. | `app/src/web.rs` |
+
+`.github/workflows/store.yml`은 `store` 브랜치에 푸시하면 패키지를 빌드하고, 테스트용 인증서로 서명한 패키지를 설치하여 `store/test/run.js`를 실행합니다. 제출 파일은 실행 결과의 `Filebrook-Store`에 들어 있는 `Filebrook_<버전>_x64.msix`이며, 제출한 후 Microsoft가 서명합니다. 커밋 메시지에 다음 표시를 넣으면 일부만 실행합니다.
+
+| 표시 | 설명 |
+|---|---|
+| `[가볍게]` | 최적화하지 않은 테스트용 패키지를 빌드합니다. 제출하지 마세요. |
+| `[시험만]` | 마지막으로 빌드한 패키지로 테스트만 실행합니다. |
+| `[사진]` | 마지막으로 빌드한 패키지로 Store에 등록할 스크린샷을 6개 언어로 캡처합니다(`store/shots`). |
+
+패키지 버전은 `Cargo.toml`의 `version` 뒤에 `.0`을 붙인 번호입니다. Store에 다시 제출하려면 이전보다 높은 버전이 필요합니다.
+
 ## English summary
 
 This document is for developers who build, test, or release Filebrook. To install and use the program, see the [README](../README.md#english).
@@ -103,4 +127,5 @@ This document is for developers who build, test, or release Filebrook. To instal
 - Build: Run `npx @tauri-apps/cli@2 build` in the `app` folder.
 - Test: Run the commands listed under [테스트](#테스트). Do not run `app/test/win/run.js` on a PC that you use, because it installs the program and empties the Recycle Bin.
 - Structure: `core` handles files and data, and `app` contains the window and the user interface. All network connections go through `core/src/net.rs`.
+- Microsoft Store edition: Built with the `store` feature as an MSIX package. It has no update feature and connects to the internet only to download FFmpeg after the user confirms.
 - Update signing key: Used only by the publisher of Filebrook to sign releases. It is not needed to use or build the program.

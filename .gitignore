@@ -2,3 +2,4 @@ target/
 app/gen/
 node_modules/
 *.tmp
+app/test/win/*.tmp.js
