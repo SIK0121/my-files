@@ -56,6 +56,8 @@ one('자동 실행 등록과 숨겨서 시작', `
 from("  // 업데이트: 이 시험에서만", "  await test('초기화: 목록과", '');
 swap("assert.equal(reg(M), 'no'); assert.match(auto(), /filebrook/); ", "assert.match(menu('-', path.join(T, 'a.txt')), /상태 2/); "); swap("await until(() => reg(M) === 'yes'); assert.equal(auto(), '');", "await until(() => /상태 0/.test(menu('-', path.join(T, 'a.txt')))); assert.deepEqual((await cmd('boot_get', {}))[0], false);"); swap("setCfg('shell', false); await menuSync(); await setBoot(true, true);", "setCfg('shell', false); await menuSync();");
 from("    const seen = [...new Set(heads)]", "    const ago = ", "    const log = await cmd('net_list', {}); assert.ok(log.length && log.every(c => c.why === 'tool'), JSON.stringify(log));\n"); swap("await start(); assert.equal(await w(), was - 16)", "await start(); assert.equal(await w(), was - 16)");
+// GitHub 버전의 시험과 달리 이 컴퓨터 안의 업데이트 서버에 연결하지 않으므로, FFmpeg를 받은 연결이 잡혔는지로 잴 수 있었는지를 봅니다.
+swap("assert.ok(ev.length > out.length && mine.length,", "assert.ok(mine.length,");
 from("  await test('제거하면 등록도 사라짐", "  for (const x of ['about', 'net',", '');
 swap("  for (const x of ['about', 'net',", `  await test('제거: 등록, 전용 위치, 메뉴가 남지 않고 사용자의 파일은 그대로', async () => { await quit(); assert.equal(gone(), ''); await sleep(3000); assert.ok(!fs.existsSync(PRI)); assert.doesNotMatch(menu('-', path.join(T, 'a.txt')), /항목/); assert.equal(task(), ''); assert.ok(has('a.txt') && fs.existsSync(path.join(RO, '있던 앱/속/보낼 것 2.txt'))) });
   for (const x of ['ffmpeg', 'appdata', 'store-about', 'store-net', 'store-set', 'about', 'net',`);
